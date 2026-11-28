@@ -1,104 +1,392 @@
 {
-  "updated_at_utc": "2026-11-28T12:17:23.360707+00:00",
-  "checked_at_utc": "2026-11-28T12:17:48.549731+00:00",
+  "updated_at_utc": "2026-11-28T20:20:31.858815+00:00",
+  "checked_at_utc": "2026-11-28T20:20:31.858815+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 6,
+      "items": 3,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 29
+      "items": 30
     },
     "FOX Sports NFL": {
-      "ok": false,
-      "items": 0,
-      "error": "ReadTimeout",
+      "ok": true,
+      "items": 18,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
     {
-      "title": "NFL Week 12 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-      "url": "https://www.espn.com/nfl/story/_/id/50595037/week-12-predictions-upsets-fantasy-sleepers-stats-2026",
-      "summary": "Touchdown for Justin Jefferson? Upset over the Giants for the Colts? Big day for Bucky Irving? Let's predict 15 things for the Sunday and Monday matchups.",
-      "published": "2026-11-28T11:37:45Z",
-      "source": "ESPN NFL",
+      "title": "Falcons Release Statement After Cutting QB Tua Tagovailoa",
+      "url": "https://www.foxsports.com/stories/nfl/falcons-release-tua-tagovailoa-statement-stats",
+      "summary": "The Atlanta Falcons have cut quarterback Tua Tagovailoa, who appeared in only one game this season.",
+      "published": "Sat, 28 Nov 2026 14:41:56 -0500",
+      "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "IND",
-        "NYG"
-      ]
-    },
-    {
-      "title": "Five unsung heroes of the Bears' 6-game win streak",
-      "url": "https://www.espn.com/nfl/story/_/id/50616158/bears-win-streak-tj-edwards-dillon-thieneman",
-      "summary": "The Bears' stars get the headlines, but these five players have been just as important for the NFC North leaders.",
-      "published": "2026-11-28T11:00:11Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI"
-      ]
-    },
-    {
-      "title": "Cam Skattebo remains Giants' 'best back'",
-      "url": "https://www.espn.com/nfl/story/_/id/50612320/cam-skattebo-remains-giants-best-running-back",
-      "summary": "Ahead of playing Colts' Jonathan Taylor, the Giants could wonder about what could have been -- but the team is trusting in Skattebo.",
-      "published": "2026-11-28T11:00:00Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "IND",
-        "NYG"
-      ]
-    },
-    {
-      "title": "'Give him the ball': Falcons focus on feeding Bijan Robinson",
-      "url": "https://www.espn.com/nfl/story/_/id/50614599/falcons-focus-bijan-robinson",
-      "summary": "The Falcons know how getting away from feeding Bijan reflects in the win-loss column, and they vow changes.",
-      "published": "2026-11-28T11:00:01Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
+      "category": "transaction",
       "teams": [
         "ATL"
       ]
     },
     {
-      "title": "How has Fernando Mendoza played in his first two starts?",
-      "url": "https://www.espn.com/nfl/story/_/id/50596874/las-vegas-raiders-quarterback-fernando-mendoza-first-two-starts",
-      "summary": "We took a look at what Raiders' Fernando Mendoza did well -- and not so well -- in his first two starts.",
-      "published": "2026-11-28T11:00:10Z",
-      "source": "ESPN NFL",
+      "title": "2026 NFL Odds Week 12: Lines, Spreads, Results For All 16 Games",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games",
+      "summary": "Check out the lines for every NFL Week 12 game, including a tantalizing Thanksgiving Day slate.",
+      "published": "Sat, 28 Nov 2026 11:19:46 -0500",
+      "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Chargers QB Justin Herbert Set To Miss Sunday's Game vs. Patriots",
+      "url": "https://www.foxsports.com/stories/nfl/chargers-qb-justin-herbert-set-miss-sundays-game-vs-patriots",
+      "summary": "The Los Angeles Chargers' struggles continue as a key player will miss Sunday's game against the New England Patriots.",
+      "published": "Fri, 27 Nov 2026 20:20:40 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
       "teams": [
-        "LV"
+        "LAC",
+        "NE"
       ]
     },
     {
-      "title": "A must-listen: KC Concepcion's powerful message on stuttering",
-      "url": "https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering",
-      "summary": "There's more to the story for this Browns rookie receiver: \"Me being able to inspire people all over the world, it just means everything.\"",
-      "published": "2026-11-28T11:00:04Z",
-      "source": "ESPN NFL",
+      "title": "Ohio State-Michigan All-22 Roster: Top Buckeyes And Wolverines Since 2000",
+      "url": "https://www.foxsports.com/stories/college-football/ohio-state-michigan-all-22-roster",
+      "summary": "Here are the best players at each position to play in the Ohio State-Michigan rivalry since 2000.",
+      "published": "Fri, 27 Nov 2026 19:09:37 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": []
+    },
+    {
+      "title": "Brock Purdy Out, Sam Darnold Back As 49ers And Seahawks Head Into Pivotal Matchup",
+      "url": "https://www.foxsports.com/stories/nfl/injuries-quarterback-impacting-49ers-seahawks-matchup",
+      "summary": "Quarterback injuries are impacting Sunday's matchup between the San Francisco 49ers and Seattle Seahawks.",
+      "published": "Fri, 27 Nov 2026 18:16:23 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA",
+        "SF"
+      ]
+    },
+    {
+      "title": "Steelers Overwhelm Broncos In Post-Aaron Rodgers Era: 3 Takeaways From Pittsburgh's Win",
+      "url": "https://www.foxsports.com/stories/nfl/steelers-overwhelm-broncos-post-aaron-rodgers-era-3-takeaways-from-pittsburgh-win",
+      "summary": "The Steelers defense stole the show and got the team its first win without Aaron Rodgers. Here are Ben Arthur's takeaways.",
+      "published": "Fri, 27 Nov 2026 17:55:16 -0500",
+      "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "CLE"
+        "DEN",
+        "PIT"
+      ]
+    },
+    {
+      "title": "2026 NFL, CFB Odds: Best Bets For Louisville-Kentucky, Falcons-Vikings",
+      "url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfb-odds-best-bets-falcons-vikings",
+      "summary": "Sammy P has his eyes on four college football tilts, as well as an NFC battle. Dive in.",
+      "published": "Fri, 27 Nov 2026 16:09:03 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "ATL",
+        "MIN"
+      ]
+    },
+    {
+      "title": "Cardinals QB Carson Beck Out Against Commanders, Josh Johnson To Start Again",
+      "url": "https://www.foxsports.com/stories/nfl/arizona-cardinals-carson-beck-back-injury-washington-commanders",
+      "summary": "Arizona Cardinals rookie quarterback Carson Beck will miss a second straight game on Sunday with a back injury.",
+      "published": "Fri, 27 Nov 2026 14:35:50 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "ARI",
+        "WAS"
+      ]
+    },
+    {
+      "title": "Demario Davis Explains Why Aaron Glenn Is Right Coach For Jets",
+      "url": "https://www.foxsports.com/stories/nfl/demario-davis-aaron-glenn-quote-jets-head-coaches",
+      "summary": "New York Jets linebacker Demario Davis gave a strong public backing for head coach Aaron Glenn.",
+      "published": "Fri, 27 Nov 2026 12:55:20 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "NYJ"
+      ]
+    },
+    {
+      "title": "Jerry Jones Believes In Brian Schottenheimer Even After Latest Cowboys' Loss",
+      "url": "https://www.foxsports.com/stories/nfl/dallas-cowboys-philadelphia-eagles-thanksgiving-loss-jerry-jones",
+      "summary": "Jerry Jones says he still believes Brian Schottenheimer is the right coach for the Dallas Cowboys, even after losing to the Eagles on Thanksgiving.",
+      "published": "Fri, 27 Nov 2026 12:39:05 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "PHI"
+      ]
+    },
+    {
+      "title": "How To Bet Today's Best Games: Broncos-Steelers, Lakers-Spurs, More \u2014 Nov. 27",
+      "url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-broncos-steelers-lakers-spurs-more-nov-27",
+      "summary": "Check out how to bet today's best games, including Broncos-Steelers, Lakers-Spurs and more.",
+      "published": "Fri, 27 Nov 2026 11:12:15 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DEN",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Jaguars Determine WR Parker Washington's Week 12 Status",
+      "url": "https://www.foxsports.com/stories/nfl/parker-washington-injury-news-jaguars-titans-liam-coen-presser",
+      "summary": "Jacksonville Jaguars star receiver Parker Washington won\u2019t play Sunday against the Tennessee Titans after injuring a shoulder in practice.",
+      "published": "Fri, 27 Nov 2026 11:08:31 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "JAX",
+        "TEN"
+      ]
+    },
+    {
+      "title": "How to Watch Broncos vs. Steelers: TV Channel, Live Stream, Time",
+      "url": "https://www.foxsports.com/stories/nfl/how-to-watch-broncos-vs-steelers-tv-channel-live-stream-time-nov-27-2026",
+      "summary": "Broncos vs. Steelers kicks off Friday, Nov. 27, at 3 p.m. ET on Amazon Prime Video. Get the TV channel, streaming options and players to watch for this game in Pittsburgh.",
+      "published": "Fri, 27 Nov 2026 09:06:57 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DEN",
+        "PIT"
+      ]
+    },
+    {
+      "title": "NFL Thanksgiving Takeaways: Bears, Eagles, Bills Prevail In Day Of Instant Classics",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-thanksgiving-takeaways-lions-bears-cowboys-eagles-bills-chiefs",
+      "summary": "NFL fans had three Thanksgiving classics to feast on. Here are our takeaways from Bears-Lions, Eagles-Cowboys and Chiefs-Bills",
+      "published": "Thu, 26 Nov 2026 23:50:06 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "CHI",
+        "DAL",
+        "DET",
+        "KC",
+        "PHI"
+      ]
+    },
+    {
+      "title": "Tom Brady Admits He Wasn't Great Friends With Peyton Manning During Playing Career",
+      "url": "https://www.foxsports.com/stories/nfl/tom-brady-admits-he-wasnt-great-friends-peyton-manning-during-playing-career",
+      "summary": "Tom Brady described the relationship of him and Peyton Manning on and off the field in the newest edition of #AskTom.",
+      "published": "Thu, 26 Nov 2026 23:26:42 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Eagles' Joe Milton Torches Former Team, But He Was Just As Excited To Meet Tom Brady",
+      "url": "https://www.foxsports.com/stories/nfl/joe-milton-tom-brady-eagles-cowboys",
+      "summary": "Six weeks ago, Joe Milton was on the Dallas Cowboys' practice squad. On Thursday, he beat them on Thanksgiving and earned Tom Brady's LFG Player of the Game.",
+      "published": "Thu, 26 Nov 2026 22:56:34 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "DAL",
+        "PHI"
+      ]
+    },
+    {
+      "title": "Mike Tomlin: Steelers Are A 'Dumpster Fire' Amid Aaron Rodgers-Mike McCarthy Drama",
+      "url": "https://www.foxsports.com/stories/nfl/mike-tomlin-steelers-dumpster-fire-amid-aaron-rodgers-mike-mccarthy-drama",
+      "summary": "Mike Tomlin doesn't like what he's seeing with the team he used to coach.",
+      "published": "Thu, 26 Nov 2026 22:40:56 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "PIT"
+      ]
+    },
+    {
+      "title": "Tom Brady Didn't Like Aaron Rodgers' Outburst: 'Nobody Wins When The Family Feuds'",
+      "url": "https://www.foxsports.com/stories/nfl/tom-brady-aaron-rodgers-steelers-mike-mccarthy",
+      "summary": "During FOX's Thanksgiving broadcast, Tom Brady praised Aaron Rodgers' Hall of Fame career, but said the blowup in Pittsburgh is a reminder that an NFL locker room is \"a sacred place.\"",
+      "published": "Thu, 26 Nov 2026 20:33:11 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers",
+      "url": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
+      "summary": "Panthers outside linebacker Patrick Jones II has been ruled out for Monday's game against the Bucs because of an ankle injury.",
+      "published": "2026-11-28T19:22:54Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "CAR",
+        "TB"
+      ]
+    },
+    {
+      "title": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
+      "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
+      "summary": "The Falcons have released Tua Tagovailoa, ending the veteran quarterback's time in Atlanta after less than nine months.",
+      "published": "2026-11-28T19:02:41Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "ATL"
+      ]
+    },
+    {
+      "title": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50622799/rams-te-davis-allen-ir-tyler-higbee-chest-injury",
+      "summary": "The injuries to the Rams' tight end room continue, with Davis Allen heading to IR after hurting his ankle and Tyler Higbee dealing with a pulmonary contusion.",
+      "published": "2026-11-28T19:36:49Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "LA"
+      ]
+    },
+    {
+      "title": "Tua Tagovailoa landing spots: Patriots among possible destinations after Falcons release QB",
+      "url": "https://www.cbssports.com/nfl/news/falcons-release-tua-tagovailoa-landing-spots/",
+      "summary": "The veteran quarterback heads to waivers after appearing in just one game for Atlanta following an offseason deal to compete with Michael Penix Jr.",
+      "published": "Sat, 28 Nov 2026 19:32:01 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "ATL",
+        "NE"
+      ]
+    },
+    {
+      "title": "Steelers' Mason Rudolph appears to pick side in Aaron Rodgers-Mike McCarthy clash",
+      "url": "https://www.cbssports.com/nfl/news/steelers-mason-rudolph-appears-to-pick-side-aaron-rodgers-mike-mccarthy-clash/",
+      "summary": "Pittsburgh's new starting quarterback is defending the captain of the ship",
+      "published": "Sat, 28 Nov 2026 19:03:46 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "PIT"
+      ]
+    },
+    {
+      "title": "Colston Loveland expected to avoid IR with sprained MCL, Bears reportedly consider TE week-to-week",
+      "url": "https://www.cbssports.com/nfl/news/bears-te-colston-loveland-second-opinion-knee-injury-thanksgiving-win/",
+      "summary": "The second-year tight end injured his knee early in Chicago's Thanksgiving win against Detroit",
+      "published": "Sat, 28 Nov 2026 18:24:41 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "CHI"
+      ]
+    },
+    {
+      "title": "NFL week 12 anytime TD best bets: Justin Jefferson is due for a trip to the end zone",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-anytime-td-best-bets-justin-jefferson/",
+      "summary": "Skip the low-payout chalk and target profitable touchdown scorers, including Anthony Richardson's rushing ability and Justin Jefferson in a bounce-back spot",
+      "published": "Sat, 28 Nov 2026 18:23:04 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Aaron Rodgers' NFL career may be over: Has bitter ending with Steelers tarnished QB's legacy?",
+      "url": "https://www.cbssports.com/nfl/news/aaron-rodgers-nfl-career-may-be-over-bitter-ending-steelers-tarnished-legacy/",
+      "summary": "No suitors emerged after the four-time MVP cleared waivers, with league sources indicating teams will only consider signing him in a dire emergency",
+      "published": "Sat, 28 Nov 2026 17:53:10 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "PIT"
+      ]
+    },
+    {
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday's Week 12 games",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sundays-week-12-games/",
+      "summary": "Target a Kirk Cousins revenge spot against Atlanta, catch points with Indianapolis and Miami, and bet on a Quinshon Judkins breakout",
+      "published": "Sat, 28 Nov 2026 16:45:08 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "NFL Week 12 best bets, last-minute picks: Can Aaron Glenn finally get a division win? Do Vikings bounce back?",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-last-minute-picks-best-bets-vikings-bounce-back/",
+      "summary": "Need some last-minute advice on how to bet the Week 12 slate? Allow us to be of assistance",
+      "published": "Sat, 28 Nov 2026 16:11:47 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "MIN"
       ]
     },
     {
@@ -142,7 +430,7 @@
       "title": "Black Friday scorigami: Steelers-Broncos ends with final score that's never happened before in NFL history",
       "url": "https://www.cbssports.com/nfl/news/black-friday-scorigami-steelers-broncos-final-score-nfl-history/",
       "summary": "The Broncos and Steelers combined to make NFL history on Black Friday",
-      "published": "Fri, 27 Nov 2026 23:27:44 +0000",
+      "published": "Sat, 28 Nov 2026 16:03:49 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -191,19 +479,6 @@
       ]
     },
     {
-      "title": "Bears feared to lose another TE long-term as Colston Loveland looks for second opinion on knee injury",
-      "url": "https://www.cbssports.com/nfl/news/bears-te-colston-loveland-second-opinion-knee-injury-thanksgiving-win/",
-      "summary": "The second-year tight end ihurt his knee on Thanksgiving. as Chicago pushes for the NFC's top seed",
-      "published": "Fri, 27 Nov 2026 19:15:33 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CHI"
-      ]
-    },
-    {
       "title": "Cowboys coach Brian Schottenheimer on job security after latest disastrous loss: 'I don't worry about that'",
       "url": "https://www.cbssports.com/nfl/news/cowboys-brian-schottenheimer-job-security-after-disaster-loss-i-dont-worry-about-that/",
       "summary": "Schottenheimer is once again under fire in the wake of another brutal defeat",
@@ -215,17 +490,6 @@
       "teams": [
         "DAL"
       ]
-    },
-    {
-      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday's Week 12 games",
-      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sundays-week-12-games/",
-      "summary": "Target a Kirk Cousins revenge spot against Atlanta, catch points with Indianapolis and Miami, and bet on a Quinshon Judkins breakout",
-      "published": "Fri, 27 Nov 2026 18:56:07 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
     },
     {
       "title": "Jerry Jones, Brian Schottenheimer refute Aaron Rodgers' accusations: Mike McCarthy 'was outstanding'",
@@ -284,7 +548,7 @@
       "title": "A premature, unauthorized, tiered ranking of every possible Dallas Cowboys coach -- should Jerry Jones need it",
       "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-candidates-if-jerry-jones-fires-brian-schottenheimer/",
       "summary": "With Brian Schottenheimer on the hot seat after a disastrous 5-7 start, here is a look at who Jerry Jones could target, from big names like Bill Belichick to proven winners like Mike Tomlin",
-      "published": "Fri, 27 Nov 2026 17:08:36 +0000",
+      "published": "Sat, 28 Nov 2026 14:35:12 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -304,33 +568,6 @@
       "category": "injury",
       "teams": [
         "JAX"
-      ]
-    },
-    {
-      "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for NFL Black Friday",
-      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-black-friday/",
-      "summary": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "published": "Fri, 27 Nov 2026 16:22:15 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Week 12 NFL odds, lines, totals, spreads for every game, including Broncos-Steelers, 49ers-Seahawks",
-      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-lines-spreads-odds-totals/",
-      "summary": "A look at the latest Week 12 NFL odds, spreads, and totals for all 16 games, including Steelers vs. Broncos on Black Friday",
-      "published": "Fri, 27 Nov 2026 16:15:25 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DEN",
-        "PIT",
-        "SEA",
-        "SF"
       ]
     },
     {
@@ -450,35 +687,6 @@
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "PIT"
-      ]
-    },
-    {
-      "title": "NFL Thanksgiving overreactions: Bears a shoo-in for NFC North title? Should Joe Milton be a full-time QB1?",
-      "url": "https://www.cbssports.com/nfl/news/nfl-thanksgiving-overreactions-bears-a-shoo-in-nfc-north-title-joe-milton-full-time-qb1/",
-      "summary": "Plus, is Jahmyr Gibbs truly an MVP candidate?",
-      "published": "Fri, 27 Nov 2026 05:07:38 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI"
-      ]
-    },
-    {
-      "title": "Prisco's Week 12 NFL picks: Browns over Raiders, Steelers overcome issues to upset Broncos",
-      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-12-nfl-picks-odds-expert-picks/",
-      "summary": "Pete Prisco reveals all of his Week 12 picks, including the Steelers to upset the Broncos on Black Friday",
-      "published": "Fri, 27 Nov 2026 03:42:14 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CLE",
-        "DEN",
-        "LV",
         "PIT"
       ]
     }
