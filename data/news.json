@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-11-28T20:20:31.858815+00:00",
-  "checked_at_utc": "2026-11-28T20:20:31.858815+00:00",
+  "updated_at_utc": "2026-11-29T01:26:42.291094+00:00",
+  "checked_at_utc": "2026-11-29T01:26:42.291094+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 3,
+      "items": 2,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
@@ -15,11 +15,24 @@
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 18,
+      "items": 19,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
+    {
+      "title": "What We Know About Patriots Placing A.J. Brown On Injured Reserve",
+      "url": "https://www.foxsports.com/stories/nfl/patriots-place-aj-brown-injured-reserve-hamstring-injury",
+      "summary": "The Patriots placed wide receiver A.J. Brown on injured reserve with a hamstring injury; he'll miss at least the next four games.",
+      "published": "Sat, 28 Nov 2026 16:44:49 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "NE"
+      ]
+    },
     {
       "title": "Falcons Release Statement After Cutting QB Tua Tagovailoa",
       "url": "https://www.foxsports.com/stories/nfl/falcons-release-tua-tagovailoa-statement-stats",
@@ -262,43 +275,42 @@
       "teams": []
     },
     {
-      "title": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers",
-      "url": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
-      "summary": "Panthers outside linebacker Patrick Jones II has been ruled out for Monday's game against the Bucs because of an ankle injury.",
-      "published": "2026-11-28T19:22:54Z",
+      "title": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
+      "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
+      "summary": "Andrei Iosivas was officially activated from injured reserve Saturday, the team announced.",
+      "published": "2026-11-29T00:24:41Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
       "teams": [
-        "CAR",
-        "TB"
+        "CIN"
       ]
     },
     {
-      "title": "Falcons release Tua Tagovailoa, ending veteran QB's brief Atlanta stint",
-      "url": "https://www.espn.com/nfl/story/_/id/50623183/sources-falcons-agree-part-ways-qb-tua-tagovailoa",
-      "summary": "The Falcons have released Tua Tagovailoa, ending the veteran quarterback's time in Atlanta after less than nine months.",
-      "published": "2026-11-28T19:02:41Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": [
-        "ATL"
-      ]
-    },
-    {
-      "title": "Rams TE Davis Allen to IR; Tyler Higbee has chest injury",
-      "url": "https://www.espn.com/nfl/story/_/id/50622799/rams-te-davis-allen-ir-tyler-higbee-chest-injury",
-      "summary": "The injuries to the Rams' tight end room continue, with Davis Allen heading to IR after hurting his ankle and Tyler Higbee dealing with a pulmonary contusion.",
-      "published": "2026-11-28T19:36:49Z",
+      "title": "Patriots star WR A.J. Brown placed on IR in latest setback",
+      "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
+      "summary": "The New England Patriots placed WR A.J. Brown on injured reserve Saturday, meaning he will miss at least the next four games.",
+      "published": "2026-11-28T22:00:46Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
       "teams": [
-        "LA"
+        "NE"
+      ]
+    },
+    {
+      "title": "Texans' Blake Fisher accused of assaulting a woman in viral video",
+      "url": "https://www.cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video/",
+      "summary": "The team says it is gathering more information on the situation",
+      "published": "Sat, 28 Nov 2026 22:42:40 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU"
       ]
     },
     {
@@ -675,19 +687,6 @@
       "teams": [
         "DAL",
         "PHI"
-      ]
-    },
-    {
-      "title": "NFL Week 12 grades for Black Friday and Thanksgiving: Steelers ace post Aaron Rodgers test",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-thanksgiving-bears-earn-b-packers-get-d/",
-      "summary": "Caleb Williams delivers late magic to Rome Odunze in a wild shootout, while Detroit's defense collapses and Jordan Love struggles without Christian Watson",
-      "published": "Fri, 27 Nov 2026 22:58:05 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "PIT"
       ]
     }
   ],
