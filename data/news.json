@@ -1,25 +1,67 @@
 {
-  "updated_at_utc": "2026-11-29T01:26:42.291094+00:00",
-  "checked_at_utc": "2026-11-29T01:26:42.291094+00:00",
+  "updated_at_utc": "2026-11-29T09:16:04.335104+00:00",
+  "checked_at_utc": "2026-11-29T09:16:04.335104+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 2,
+      "items": 1,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 30
+      "items": 31
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 19,
+      "items": 22,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
+    {
+      "title": "Colts vs. Giants Prediction, Odds, Pick For NFL Week 12",
+      "url": "https://www.foxsports.com/stories/nfl/colts-vs-giants-prediction-odds-pick-nfl-week-12",
+      "summary": "Get the latest odds, prediction and pick for the Week 12 Colts vs. Giants game, as well as information on how to watch.",
+      "published": "Sun, 29 Nov 2026 01:00:42 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "IND",
+        "NYG"
+      ]
+    },
+    {
+      "title": "Vikings vs. Falcons Prediction, Odds, Pick For NFL Week 12",
+      "url": "https://www.foxsports.com/stories/nfl/vikings-vs-falcons-prediction-odds-pick-nfl-week-12",
+      "summary": "Get the latest odds, prediction and pick for the Week 12 Vikings vs. Falcons game, as well as information on how to watch.",
+      "published": "Sun, 29 Nov 2026 01:00:40 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "ATL",
+        "MIN"
+      ]
+    },
+    {
+      "title": "Jaguars vs. Titans Prediction, Odds, Pick For NFL Week 12",
+      "url": "https://www.foxsports.com/stories/nfl/jaguars-vs-titans-prediction-odds-pick-nfl-week-12",
+      "summary": "Get the latest odds, prediction and pick for the Week 12 Jaguars vs. Titans game, as well as information on how to watch.",
+      "published": "Sun, 29 Nov 2026 01:00:23 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "JAX",
+        "TEN"
+      ]
+    },
     {
       "title": "What We Know About Patriots Placing A.J. Brown On Injured Reserve",
       "url": "https://www.foxsports.com/stories/nfl/patriots-place-aj-brown-injured-reserve-hamstring-injury",
@@ -275,29 +317,16 @@
       "teams": []
     },
     {
-      "title": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-      "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
-      "summary": "Andrei Iosivas was officially activated from injured reserve Saturday, the team announced.",
-      "published": "2026-11-29T00:24:41Z",
+      "title": "David Bailey on cusp on breaking Hugh Douglas' Jets rookie sack record",
+      "url": "https://www.espn.com/nfl/story/_/id/50613461/jets-hugh-douglas-record-rookie-david-bailey",
+      "summary": "Douglas, a self-described fan of pass rushing, said he follows Bailey closely and admires his game.",
+      "published": "2026-11-29T07:48:47Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "injury",
+      "category": "game",
       "teams": [
-        "CIN"
-      ]
-    },
-    {
-      "title": "Patriots star WR A.J. Brown placed on IR in latest setback",
-      "url": "https://www.espn.com/nfl/story/_/id/50625118/patriots-star-wr-aj-brown-placed-ir-latest-setback",
-      "summary": "The New England Patriots placed WR A.J. Brown on injured reserve Saturday, meaning he will miss at least the next four games.",
-      "published": "2026-11-28T22:00:46Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "NE"
+        "NYJ"
       ]
     },
     {
@@ -687,6 +716,19 @@
       "teams": [
         "DAL",
         "PHI"
+      ]
+    },
+    {
+      "title": "NFL Week 12 grades for Black Friday and Thanksgiving: Steelers ace post Aaron Rodgers test",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-thanksgiving-bears-earn-b-packers-get-d/",
+      "summary": "Caleb Williams delivers late magic to Rome Odunze in a wild shootout, while Detroit's defense collapses and Jordan Love struggles without Christian Watson",
+      "published": "Fri, 27 Nov 2026 22:58:05 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "PIT"
       ]
     }
   ],
