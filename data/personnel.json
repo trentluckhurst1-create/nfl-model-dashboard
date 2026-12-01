@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
   "status": "PARTIAL",
-  "updated_at_utc": "2026-11-30T12:16:14.116088+00:00",
+  "updated_at_utc": "2026-12-01T03:07:14.114054+00:00",
   "source": "ESPN_PUBLIC_TEAM_ENDPOINTS",
   "coverage": {
     "rosters": 32,
@@ -49,7 +49,7 @@
   ],
   "teams": {
     "ARI": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "5151948",
@@ -700,14 +700,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4250935.png"
         },
         {
-          "id": "4427985",
-          "name": "Bub Means",
-          "position": "WR",
-          "jersey": "",
-          "status": "Practice Squad",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427985.png"
-        },
-        {
           "id": "4570084",
           "name": "Jerrick Reed II",
           "position": "S",
@@ -770,7 +762,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/22/depthcharts"
     },
     "ATL": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4568510",
@@ -851,6 +843,14 @@
           "jersey": "81",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043275.png"
+        },
+        {
+          "id": "3917792",
+          "name": "Daniel Jones",
+          "position": "QB",
+          "jersey": "",
+          "status": "Active",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917792.png"
         },
         {
           "id": "2973637",
@@ -1173,14 +1173,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361510.png"
         },
         {
-          "id": "4360287",
-          "name": "Delarrin Turner-Yell",
-          "position": "S",
-          "jersey": "32",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360287.png"
-        },
-        {
           "id": "4685597",
           "name": "Jalon Walker",
           "position": "LB",
@@ -1301,6 +1293,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5150660.png"
         },
         {
+          "id": "4360287",
+          "name": "Delarrin Turner-Yell",
+          "position": "S",
+          "jersey": "32",
+          "status": "Day-To-Day",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360287.png"
+        },
+        {
           "id": "4869816",
           "name": "Vinny Anthony II",
           "position": "WR",
@@ -1403,7 +1403,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/depthcharts"
     },
     "BAL": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4690013",
@@ -2044,7 +2044,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/33/depthcharts"
     },
     "BUF": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "3918298",
@@ -2629,7 +2629,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/2/depthcharts"
     },
     "CAR": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4576075",
@@ -2646,14 +2646,6 @@
           "jersey": "18",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4695883.png"
-        },
-        {
-          "id": "4239934",
-          "name": "AJ Dillon",
-          "position": "RB",
-          "jersey": "28",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239934.png"
         },
         {
           "id": "4685350",
@@ -2920,6 +2912,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431551.png"
         },
         {
+          "id": "4714157",
+          "name": "Thomas Incoom",
+          "position": "LB",
+          "jersey": "48",
+          "status": "Active",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714157.png"
+        },
+        {
           "id": "3917853",
           "name": "Mike Jackson",
           "position": "CB",
@@ -3136,14 +3136,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362847.png"
         },
         {
-          "id": "4714157",
-          "name": "Thomas Incoom",
-          "position": "LB",
-          "jersey": "48",
-          "status": "Day-To-Day",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4714157.png"
-        },
-        {
           "id": "4687513",
           "name": "Cam Jackson",
           "position": "DT",
@@ -3302,7 +3294,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/29/depthcharts"
     },
     "CHI": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4434153",
@@ -3343,14 +3335,6 @@
           "jersey": "88",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3948283.png"
-        },
-        {
-          "id": "5065495",
-          "name": "Kaden Davis",
-          "position": "WR",
-          "jersey": "81",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5065495.png"
         },
         {
           "id": "3930040",
@@ -3716,7 +3700,7 @@
           "id": "3122797",
           "name": "Isaac Yiadom",
           "position": "CB",
-          "jersey": "",
+          "jersey": "16",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3122797.png"
         },
@@ -3836,7 +3820,7 @@
           "id": "4241611",
           "name": "Nephi Sewell",
           "position": "LB",
-          "jersey": "45",
+          "jersey": "46",
           "status": "Day-To-Day",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241611.png"
         },
@@ -3879,6 +3863,22 @@
           "jersey": "",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929814.png"
+        },
+        {
+          "id": "5065495",
+          "name": "Kaden Davis",
+          "position": "WR",
+          "jersey": "81",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5065495.png"
+        },
+        {
+          "id": "4769880",
+          "name": "KC Eziomume",
+          "position": "CB",
+          "jersey": "20",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4769880.png"
         },
         {
           "id": "4696723",
@@ -3967,7 +3967,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/3/depthcharts"
     },
     "CIN": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4879478",
@@ -4560,7 +4560,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/4/depthcharts"
     },
     "CLE": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4597310",
@@ -5193,16 +5193,8 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/5/depthcharts"
     },
     "DAL": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
-        {
-          "id": "4429202",
-          "name": "Israel Abanikanda",
-          "position": "RB",
-          "jersey": "37",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429202.png"
-        },
         {
           "id": "4685120",
           "name": "T.J. Bass",
@@ -5266,14 +5258,6 @@
           "jersey": "16",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426875.png"
-        },
-        {
-          "id": "4685409",
-          "name": "Jordan Hudson",
-          "position": "WR",
-          "jersey": "18",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685409.png"
         },
         {
           "id": "4428990",
@@ -5508,14 +5492,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685400.png"
         },
         {
-          "id": "4360307",
-          "name": "Derion Kendrick",
-          "position": "CB",
-          "jersey": "15",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360307.png"
-        },
-        {
           "id": "4427816",
           "name": "Marist Liufau",
           "position": "LB",
@@ -5578,14 +5554,6 @@
           "jersey": "28",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5095865.png"
-        },
-        {
-          "id": "4044448",
-          "name": "Curtis Robinson",
-          "position": "LB",
-          "jersey": "42",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4044448.png"
         },
         {
           "id": "4259546",
@@ -5716,6 +5684,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4702577.png"
         },
         {
+          "id": "4429202",
+          "name": "Israel Abanikanda",
+          "position": "RB",
+          "jersey": "37",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429202.png"
+        },
+        {
           "id": "4372519",
           "name": "Jashaun Corbin",
           "position": "RB",
@@ -5740,12 +5716,28 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4367330.png"
         },
         {
+          "id": "4685409",
+          "name": "Jordan Hudson",
+          "position": "WR",
+          "jersey": "18",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685409.png"
+        },
+        {
           "id": "4363547",
           "name": "Marcellus Johnson",
           "position": "OT",
           "jersey": "79",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4363547.png"
+        },
+        {
+          "id": "4360307",
+          "name": "Derion Kendrick",
+          "position": "CB",
+          "jersey": "15",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360307.png"
         },
         {
           "id": "4383405",
@@ -5778,6 +5770,14 @@
           "jersey": "96",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5066095.png"
+        },
+        {
+          "id": "4044448",
+          "name": "Curtis Robinson",
+          "position": "LB",
+          "jersey": "42",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4044448.png"
         },
         {
           "id": "4685110",
@@ -5818,7 +5818,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/6/depthcharts"
     },
     "DEN": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4383440",
@@ -6467,7 +6467,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/7/depthcharts"
     },
     "DET": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4241217",
@@ -6604,14 +6604,6 @@
           "jersey": "58",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373825.png"
-        },
-        {
-          "id": "4432545",
-          "name": "Jabari Small",
-          "position": "RB",
-          "jersey": "26",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432545.png"
         },
         {
           "id": "4374302",
@@ -6812,14 +6804,6 @@
           "jersey": "95",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039020.png"
-        },
-        {
-          "id": "4567219",
-          "name": "Owen Pappoe",
-          "position": "LB",
-          "jersey": "51",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567219.png"
         },
         {
           "id": "4566092",
@@ -7148,6 +7132,30 @@
           "jersey": "63",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4693332.png"
+        },
+        {
+          "id": "4567219",
+          "name": "Owen Pappoe",
+          "position": "LB",
+          "jersey": "51",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567219.png"
+        },
+        {
+          "id": "4432545",
+          "name": "Jabari Small",
+          "position": "RB",
+          "jersey": "26",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432545.png"
+        },
+        {
+          "id": "4361114",
+          "name": "Taki Taimani",
+          "position": "DT",
+          "jersey": "74",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361114.png"
         }
       ],
       "depth_chart": {},
@@ -7156,7 +7164,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/8/depthcharts"
     },
     "GB": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4242390",
@@ -7197,14 +7205,6 @@
           "jersey": "52",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569661.png"
-        },
-        {
-          "id": "4429466",
-          "name": "Drake Dabney",
-          "position": "TE",
-          "jersey": "49",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429466.png"
         },
         {
           "id": "4361904",
@@ -7703,6 +7703,22 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572261.png"
         },
         {
+          "id": "4429466",
+          "name": "Drake Dabney",
+          "position": "TE",
+          "jersey": "49",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429466.png"
+        },
+        {
+          "id": "4683128",
+          "name": "Jack Dingle",
+          "position": "LB",
+          "jersey": "48",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683128.png"
+        },
+        {
           "id": "4746099",
           "name": "Kenny Fletcher Jr.",
           "position": "TE",
@@ -7813,7 +7829,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/9/depthcharts"
     },
     "HOU": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4362732",
@@ -8392,14 +8408,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428989.png"
         },
         {
-          "id": "4362910",
-          "name": "Jaden Crumedy",
-          "position": "DT",
-          "jersey": "95",
-          "status": "Practice Squad",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362910.png"
-        },
-        {
           "id": "4426435",
           "name": "Jaden Davis",
           "position": "CB",
@@ -8510,7 +8518,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/34/depthcharts"
     },
     "IND": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "5153650",
@@ -9143,7 +9151,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/11/depthcharts"
     },
     "JAX": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "2576336",
@@ -9816,7 +9824,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/30/depthcharts"
     },
     "KC": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4912218",
@@ -9955,14 +9963,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567747.png"
         },
         {
-          "id": "4682626",
-          "name": "Pete Nygra",
-          "position": "C",
-          "jersey": "50",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682626.png"
-        },
-        {
           "id": "4685489",
           "name": "Jaydn Ott",
           "position": "RB",
@@ -10017,14 +10017,6 @@
           "jersey": "9",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567048.png"
-        },
-        {
-          "id": "3118892",
-          "name": "Justin Watson",
-          "position": "WR",
-          "jersey": "84",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3118892.png"
         },
         {
           "id": "4683062",
@@ -10342,7 +10334,7 @@
           "id": "4430723",
           "name": "Jared Wiley",
           "position": "TE",
-          "jersey": "12",
+          "jersey": "89",
           "status": "Day-To-Day",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430723.png"
         },
@@ -10382,7 +10374,7 @@
           "id": "4912338",
           "name": "Aiden Fisher",
           "position": "LB",
-          "jersey": "",
+          "jersey": "59",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912338.png"
         },
@@ -10390,7 +10382,7 @@
           "id": "4379401",
           "name": "John FitzPatrick",
           "position": "TE",
-          "jersey": "",
+          "jersey": "82",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379401.png"
         },
@@ -10398,9 +10390,25 @@
           "id": "4705926",
           "name": "Michael Heldman",
           "position": "LB",
-          "jersey": "",
+          "jersey": "49",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4705926.png"
+        },
+        {
+          "id": "4682626",
+          "name": "Pete Nygra",
+          "position": "C",
+          "jersey": "50",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4682626.png"
+        },
+        {
+          "id": "4363554",
+          "name": "Thomas Odukoya",
+          "position": "TE",
+          "jersey": "81",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4363554.png"
         },
         {
           "id": "2977740",
@@ -10417,6 +10425,14 @@
           "jersey": "19",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4880312.png"
+        },
+        {
+          "id": "4837252",
+          "name": "Jack Pyburn",
+          "position": "LB",
+          "jersey": "54",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4837252.png"
         },
         {
           "id": "4569001",
@@ -10446,9 +10462,17 @@
           "id": "15683",
           "name": "Justin Tucker",
           "position": "PK",
-          "jersey": "",
+          "jersey": "42",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15683.png"
+        },
+        {
+          "id": "3118892",
+          "name": "Justin Watson",
+          "position": "WR",
+          "jersey": "84",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3118892.png"
         }
       ],
       "depth_chart": {},
@@ -10457,7 +10481,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/12/depthcharts"
     },
     "LAC": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4683487",
@@ -11106,7 +11130,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/24/depthcharts"
     },
     "LA": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4360797",
@@ -11280,7 +11304,7 @@
           "id": "4034862",
           "name": "Jack Stoll",
           "position": "TE",
-          "jersey": "",
+          "jersey": "43",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4034862.png"
         },
@@ -11379,14 +11403,6 @@
           "jersey": "94",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362294.png"
-        },
-        {
-          "id": "2510863",
-          "name": "Eric Kendricks",
-          "position": "LB",
-          "jersey": "",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2510863.png"
         },
         {
           "id": "4596363",
@@ -11499,14 +11515,6 @@
           "jersey": "30",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572371.png"
-        },
-        {
-          "id": "4567480",
-          "name": "Damarion Williams",
-          "position": "CB",
-          "jersey": "26",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567480.png"
         },
         {
           "id": "4875196",
@@ -11685,6 +11693,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4690182.png"
         },
         {
+          "id": "3919510",
+          "name": "Alex Bachman",
+          "position": "WR",
+          "jersey": "11",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3919510.png"
+        },
+        {
           "id": "4426752",
           "name": "Jack Bouwmeester",
           "position": "P",
@@ -11723,6 +11739,14 @@
           "jersey": "34",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361651.png"
+        },
+        {
+          "id": "2510863",
+          "name": "Eric Kendricks",
+          "position": "LB",
+          "jersey": "54",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2510863.png"
         },
         {
           "id": "4046536",
@@ -11787,6 +11811,14 @@
           "jersey": "32",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428803.png"
+        },
+        {
+          "id": "4567480",
+          "name": "Damarion Williams",
+          "position": "CB",
+          "jersey": "26",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567480.png"
         }
       ],
       "depth_chart": {},
@@ -11795,7 +11827,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/depthcharts"
     },
     "LV": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4603186",
@@ -12310,14 +12342,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875295.png"
         },
         {
-          "id": "5150999",
-          "name": "David Blay Jr.",
-          "position": "DT",
-          "jersey": "",
-          "status": "Practice Squad",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5150999.png"
-        },
-        {
           "id": "4693208",
           "name": "Patrick Gurd",
           "position": "TE",
@@ -12404,7 +12428,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/13/depthcharts"
     },
     "MIA": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4685246",
@@ -13029,7 +13053,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/15/depthcharts"
     },
     "MIN": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4708049",
@@ -13664,14 +13688,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431584.png"
         },
         {
-          "id": "4361114",
-          "name": "Taki Taimani",
-          "position": "DT",
-          "jersey": "94",
-          "status": "Practice Squad",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361114.png"
-        },
-        {
           "id": "3115914",
           "name": "Jihad Ward",
           "position": "LB",
@@ -13686,7 +13702,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/16/depthcharts"
     },
     "NE": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4362890",
@@ -14257,6 +14273,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4690606.png"
         },
         {
+          "id": "4360413",
+          "name": "Shaka Heyward",
+          "position": "LB",
+          "jersey": "",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360413.png"
+        },
+        {
           "id": "4877877",
           "name": "Xavier Holmes",
           "position": "LB",
@@ -14287,14 +14311,6 @@
           "jersey": "11",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4369466.png"
-        },
-        {
-          "id": "4428098",
-          "name": "Elias Neal",
-          "position": "LB",
-          "jersey": "",
-          "status": "Practice Squad",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428098.png"
         },
         {
           "id": "4259186",
@@ -14335,7 +14351,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts"
     },
     "NO": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4685260",
@@ -14960,7 +14976,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/18/depthcharts"
     },
     "NYG": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4570296",
@@ -15641,7 +15657,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/19/depthcharts"
     },
     "NYJ": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4685247",
@@ -16314,7 +16330,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/20/depthcharts"
     },
     "PHI": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "3929630",
@@ -16368,7 +16384,7 @@
           "id": "4696203",
           "name": "Ajani Cornelius",
           "position": "OT",
-          "jersey": "65",
+          "jersey": "74",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4696203.png"
         },
@@ -16451,14 +16467,6 @@
           "jersey": "14",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360698.png"
-        },
-        {
-          "id": "4241555",
-          "name": "Elijah Mitchell",
-          "position": "RB",
-          "jersey": "38",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241555.png"
         },
         {
           "id": "4372414",
@@ -16590,7 +16598,7 @@
         },
         {
           "id": "4240585",
-          "name": "AJ Epenesa",
+          "name": "A.J. Epenesa",
           "position": "DE",
           "jersey": "57",
           "status": "Active",
@@ -16627,14 +16635,6 @@
           "jersey": "58",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4571162.png"
-        },
-        {
-          "id": "5165139",
-          "name": "Keyshawn James-Newby",
-          "position": "LB",
-          "jersey": "50",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5165139.png"
         },
         {
           "id": "2971027",
@@ -16691,14 +16691,6 @@
           "jersey": "97",
           "status": "Active",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362116.png"
-        },
-        {
-          "id": "4567535",
-          "name": "Anfernee Orji",
-          "position": "LB",
-          "jersey": "45",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567535.png"
         },
         {
           "id": "4428992",
@@ -16832,9 +16824,17 @@
           "id": "4883090",
           "name": "Kiran Amegadjie",
           "position": "OT",
-          "jersey": "",
+          "jersey": "73",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4883090.png"
+        },
+        {
+          "id": "4572675",
+          "name": "Evan Beerntsen",
+          "position": "G",
+          "jersey": "64",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4572675.png"
         },
         {
           "id": "5344966",
@@ -16848,7 +16848,7 @@
           "id": "4257580",
           "name": "Christian Braswell",
           "position": "CB",
-          "jersey": "",
+          "jersey": "21",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4257580.png"
         },
@@ -16864,17 +16864,41 @@
           "id": "4035666",
           "name": "Leki Fotu",
           "position": "DT",
-          "jersey": "",
+          "jersey": "77",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035666.png"
+        },
+        {
+          "id": "5165139",
+          "name": "Keyshawn James-Newby",
+          "position": "LB",
+          "jersey": "50",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5165139.png"
+        },
+        {
+          "id": "4241555",
+          "name": "Elijah Mitchell",
+          "position": "RB",
+          "jersey": "38",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241555.png"
         },
         {
           "id": "4567134",
           "name": "Evan Neal",
           "position": "G",
-          "jersey": "",
+          "jersey": "79",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567134.png"
+        },
+        {
+          "id": "4567535",
+          "name": "Anfernee Orji",
+          "position": "LB",
+          "jersey": "45",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567535.png"
         },
         {
           "id": "4691903",
@@ -16888,7 +16912,7 @@
           "id": "4428396",
           "name": "Hayden Rucci",
           "position": "TE",
-          "jersey": "",
+          "jersey": "47",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428396.png"
         },
@@ -16896,7 +16920,7 @@
           "id": "4613050",
           "name": "Quentin Skinner",
           "position": "WR",
-          "jersey": "",
+          "jersey": "84",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4613050.png"
         },
@@ -16931,7 +16955,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/depthcharts"
     },
     "PIT": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4714771",
@@ -17564,7 +17588,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/23/depthcharts"
     },
     "SEA": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4576297",
@@ -18079,14 +18103,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432525.png"
         },
         {
-          "id": "4430818",
-          "name": "Cole Brevard",
-          "position": "DT",
-          "jersey": "",
-          "status": "Practice Squad",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430818.png"
-        },
-        {
           "id": "4570075",
           "name": "Logan Brown",
           "position": "OT",
@@ -18229,7 +18245,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/26/depthcharts"
     },
     "SF": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "15818",
@@ -18832,6 +18848,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/16731.png"
         },
         {
+          "id": "3914151",
+          "name": "Josiah Deguara",
+          "position": "TE",
+          "jersey": "",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3914151.png"
+        },
+        {
           "id": "4699678",
           "name": "Khalil Dinkins",
           "position": "TE",
@@ -18918,7 +18942,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/25/depthcharts"
     },
     "TB": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4429251",
@@ -19281,6 +19305,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3054857.png"
         },
         {
+          "id": "3909013",
+          "name": "Christian Rozeboom",
+          "position": "LB",
+          "jersey": "52",
+          "status": "Active",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3909013.png"
+        },
+        {
           "id": "5093694",
           "name": "Keionte Scott",
           "position": "CB",
@@ -19393,14 +19425,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4816107.png"
         },
         {
-          "id": "3909013",
-          "name": "Christian Rozeboom",
-          "position": "LB",
-          "jersey": "52",
-          "status": "Day-To-Day",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3909013.png"
-        },
-        {
           "id": "4596545",
           "name": "CJ Dippre",
           "position": "TE",
@@ -19511,7 +19535,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/27/depthcharts"
     },
     "TEN": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "4883647",
@@ -20176,7 +20200,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/10/depthcharts"
     },
     "WAS": {
-      "as_of": "2026-11-30T12:16:14.116088+00:00",
+      "as_of": "2026-12-01T03:07:14.114054+00:00",
       "roster": [
         {
           "id": "3115922",
