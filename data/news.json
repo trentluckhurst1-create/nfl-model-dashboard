@@ -1,52 +1,95 @@
 {
-  "updated_at_utc": "2026-12-01T09:36:09.925174+00:00",
-  "checked_at_utc": "2026-12-01T09:36:09.925174+00:00",
+  "updated_at_utc": "2026-12-02T07:15:18.594792+00:00",
+  "checked_at_utc": "2026-12-02T07:15:18.594792+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 5,
+      "items": 14,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 31
+      "items": 30
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 24,
+      "items": 18,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
     {
-      "title": "2026-27 NFL Playoff Odds: Which Teams Are Favored To Make The Playoffs?",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-playoffs-odds",
-      "summary": "Carolina\u2019s playoff odds surged on Monday night, while the defending Super Bowl champs took a hit. See the latest NFL playoff odds after Week 12.",
-      "published": "Mon, 30 Nov 2026 23:50:51 -0500",
+      "title": "Cowboys Waive DE Von Miller Amid Defensive Struggles",
+      "url": "https://www.foxsports.com/stories/nfl/cowboys-waive-active-nfl-sacks-leader-von-miller-in-latest-shakeup-of-woeful-defense",
+      "summary": "The Dallas Cowboys have waived active NFL sacks leader Von Miller as part of the latest shake-up of one of the league\u2019s worst defenses",
+      "published": "Tue, 01 Dec 2026 22:49:31 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "DAL"
+      ]
+    },
+    {
+      "title": "Seahawks Place QB Drew Lock On IR With Elbow Injury, Sam Darnold Remains Starter",
+      "url": "https://www.foxsports.com/stories/nfl/seahawks-place-qb-drew-lock-on-ir-with-elbow-injury",
+      "summary": "The Seattle Seahawks placed quarterback Drew Lock on injured reserve on Tuesday with an elbow injury.",
+      "published": "Tue, 01 Dec 2026 22:44:29 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA"
+      ]
+    },
+    {
+      "title": "Nick Wright Believes Aaron Rodgers \u2018Quit\u2019 On Steelers After Failed Coup Attempt",
+      "url": "https://www.foxsports.com/stories/nfl/nick-wright-believes-aaron-rodgers-quit-steelers-after-failed-coup-attempt",
+      "summary": "During an appearance on The Herd with Colin Cowherd, Nick Wright didn't hold back on the fallout between Rodgers and the Steelers.",
+      "published": "Tue, 01 Dec 2026 19:41:16 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
-      "teams": []
+      "teams": [
+        "PIT"
+      ]
     },
     {
-      "title": "2026 NFL Power Rankings Week 13: Examining The Biggest Question Facing Each Team",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-13",
-      "summary": "Ralph Vacchiano sorts out the NFL hierarchy after Week 12 while identifying each team's biggest question moving forward.",
-      "published": "Mon, 30 Nov 2026 23:43:34 -0500",
+      "title": "The Panthers Are Running Away With The NFC South, Thanks To Chuba Hubbard's Breakout",
+      "url": "https://www.foxsports.com/stories/nfl/chuba-hubbard-panthers-buccaneers-michael-penix-falcons",
+      "summary": "The Panthers have a strong lead in the NFC South race, and they have a developing star in the backfield.",
+      "published": "Tue, 01 Dec 2026 19:24:11 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
-      "teams": []
+      "teams": [
+        "CAR"
+      ]
     },
     {
-      "title": "2026-27 Super Bowl Odds: 49ers, Bills Still On Top; Cowboys Plummet",
-      "url": "https://www.foxsports.com/stories/nfl/2026-super-bowl-odds",
-      "summary": "The 49ers and Bills are 10-1, the Bears lead the NFC North and Dallas\u2019 playoff hopes took a big hit. See the Super Bowl odds after Week 12.",
-      "published": "Mon, 30 Nov 2026 23:35:23 -0500",
+      "title": "Inside Baker Mayfield's 2026 Struggles: Are The Bucs Stuck With A Regressing QB?",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-week-12-qb-notebook-baker-mayfield-sam-darnold-joe-milton",
+      "summary": "Are the Buccaneers stuck with a declining Baker Mayfield? Inside his 2026 struggles and more in this week's Quarterback Notebook.",
+      "published": "Tue, 01 Dec 2026 19:16:45 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "TB"
+      ]
+    },
+    {
+      "title": "Herd Hierarchy: Bengals Return, Rams Climb, Broncos Fall, Who Is No. 1?",
+      "url": "https://www.foxsports.com/stories/nfl/herd-hierarchy-bengals-return-rams-climb-broncos-drop-who-no-1",
+      "summary": "Colin Cowherd ranks the top 10 NFL teams in his Week 13 Herd Hierarchy, with the 49ers still No. 1, the Bears and Bills rising and the Broncos tumbling.",
+      "published": "Tue, 01 Dec 2026 18:02:05 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -54,124 +97,17 @@
       "teams": [
         "BUF",
         "CHI",
-        "DAL",
+        "CIN",
+        "DEN",
+        "LA",
         "SF"
       ]
     },
     {
-      "title": "NFL Week 12 All-Stars: Joe Milton, Jahmyr Gibbs Headline The Holiday Lineup",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-week-12-all-stars-joe-milton-leads-holiday-lineup",
-      "summary": "Two Thanksgiving thrillers for the Bears and Eagles feature prominently in our weekly look at the league's best.",
-      "published": "Mon, 30 Nov 2026 23:24:12 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "PHI"
-      ]
-    },
-    {
-      "title": "NFL Best & Worst: From Caleb Williams\u2019 Holiday Heroics To Sam Darnold\u2019s Meltdown",
-      "url": "https://www.foxsports.com/stories/nfl/caleb-williams-steelers-dominance-post-aaron-rodgers-sam-darnold-struggles",
-      "summary": "Week 12 superlatives: Caleb Williams puts on his cape, the Steelers bounce back, the Browns lose their QB and Sam Darnold loses his way.",
-      "published": "Mon, 30 Nov 2026 23:17:06 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "CLE",
-        "PIT"
-      ]
-    },
-    {
-      "title": "NFL Week 12 Play That Stood Out: The 49ers Defense Makes A Championship Statement",
-      "url": "https://www.foxsports.com/stories/nfl/week-12-plays-stood-out-how-49ers-defense-made-championship-statement",
-      "summary": "The 49ers' defense sacked Sam Darnold nine times in a statement win over Seattle, plus why Patrick Mahomes isn't scrambling like he was before, a costly Ravens play call and the Bears' Thanksgiving hero.",
-      "published": "Mon, 30 Nov 2026 23:17:02 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "BAL",
-        "CHI",
-        "SF"
-      ]
-    },
-    {
-      "title": "Carolina Is In Pole Position: 3 Takeaways From The Panthers' Win",
-      "url": "https://www.foxsports.com/stories/nfl/carolina-panthers-vs-buccaneers-nfl-takeaways-november-30-2026",
-      "summary": "The Carolina Panthers are in pole position in the NFC South. Here are Greg Auman's takeaways from their win over the Buccaneers.",
-      "published": "Mon, 30 Nov 2026 23:16:46 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR",
-        "TB"
-      ]
-    },
-    {
-      "title": "Sam Darnold Will Remain Seahawks' Starting QB In Week 13 vs. Cowboys",
-      "url": "https://www.foxsports.com/stories/nfl/seahawks-sticking-sam-darnold-qb-week-13-against-cowboys",
-      "summary": "Despite growing calls for a switch under center, the Seattle Seahawks are sticking with starting quarterback Sam Darnold\u2014at least for this week.",
-      "published": "Mon, 30 Nov 2026 19:32:38 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Big Bets Report: $1 Million Wager Vaporized With Bears' Big Win Over Lions",
-      "url": "https://www.foxsports.com/stories/nfl/big-bets-report-1-million-wager-vaporized-bears-big-win-over-lions",
-      "summary": "Chicago's thrilling win over Detroit vaporized one bettor's million-dollar wager but helped another pocket $200k. Patrick Everson has the latest.",
-      "published": "Mon, 30 Nov 2026 19:17:53 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "DET"
-      ]
-    },
-    {
-      "title": "Best NFL Betting Sites: Top Sportsbook Apps (2026)",
-      "url": "https://www.foxsports.com/stories/betting/best-nfl-betting-sites",
-      "summary": "Compare the best NFL betting sites for the 2026 season. See top sportsbooks, sign-up bonuses, and betting features to help you bet smarter this season.",
-      "published": "Mon, 30 Nov 2026 18:03:51 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": []
-    },
-    {
-      "title": "Broncos Announce Sudden Death Of Defensive Line Coach Jamar Cain At 46",
-      "url": "https://www.foxsports.com/stories/nfl/broncos-mourn-the-death-of-defensive-line-coach-jamar-cain-at-46",
-      "summary": "Denver Broncos defensive line coach Jamar Cain has died at age 46, the team announced Monday.",
-      "published": "Mon, 30 Nov 2026 15:42:11 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DEN"
-      ]
-    },
-    {
-      "title": "Inside Aaron Rodgers\u2019 Unprecedented Ultimatum That Resulted In His Departure",
-      "url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
-      "summary": "Lost among the drama in Pittsburgh was the most fascinating detail of the whole Aaron Rodgers situation: his unprecedented ultimatum.",
-      "published": "Mon, 30 Nov 2026 15:40:25 -0500",
+      "title": "2026-27 NFL DROY Odds: David Bailey, Arvell Reese Battle For Top Spot",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-defensive-rookie-year-odds",
+      "summary": "Two of New York\u2019s young stars are battling for Defensive Rookie of the Year. See where Arvell Reese and David Bailey stand after Week 12.",
+      "published": "Tue, 01 Dec 2026 16:50:12 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -179,37 +115,92 @@
       "teams": []
     },
     {
-      "title": "Falcons Add Former Colts QB Daniel Jones After Releasing Tua Tagovailoa",
-      "url": "https://www.foxsports.com/stories/nfl/falcons-add-former-colts-qb-daniel-jones-after-releasing-tua-tagovailoa",
-      "summary": "Former Indianapolis Colts quarterback Daniel Jones is signing with the Atlanta Falcons, according to multiple reports Monday, just 10 days after Indianapolis released him.",
-      "published": "Mon, 30 Nov 2026 15:07:51 -0500",
+      "title": "Favorite 'Dogs: Back Wake Forest Over Miami, Jaguars At Bears",
+      "url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-wake-forest-over-miami-jaguars-bears",
+      "summary": "Find out which underdog Will Hill is backing in college football conference championship weekend and who he's betting on in NFL Week 13.",
+      "published": "Tue, 01 Dec 2026 16:27:38 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "transaction",
+      "category": "game",
       "teams": [
-        "ATL",
-        "IND"
+        "CHI",
+        "JAX"
       ]
     },
     {
-      "title": "Jaguars Lose LT Walker Little, CB Jarrian Jones To Season-Ending Knee Injuries",
-      "url": "https://www.foxsports.com/stories/nfl/jaguars-lose-lt-walker-little-and-cb-jarrian-jones-to-seasonending-knee-injuries",
-      "summary": "The Jacksonville Jaguars will be without left tackle Walker Little and cornerback Jarrian Jones for the rest of the season",
-      "published": "Mon, 30 Nov 2026 14:55:09 -0500",
+      "title": "2026-27 NFL Odds: Which Teams Are Favored To Win Their Divisions After Week 12?",
+      "url": "https://www.foxsports.com/stories/nfl/2026-2027-nfl-odds-division-winner",
+      "summary": "Check out the latest NFL division odds, as a few surprises continue to unfurl with the regular season creeping toward its end.",
+      "published": "Tue, 01 Dec 2026 16:23:39 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026-27 NFL DPOY Odds: Houston's Will Anderson Jr. Favored",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-defensive-player-year-odds",
+      "summary": "Check out the latest odds for the 2026 NFL Defensive Player of the Year award.",
+      "published": "Tue, 01 Dec 2026 15:29:10 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026-27 NFL OPOY Odds: Clear Favorite Jahmyr Gibbs Separating From Field",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-offensive-player-of-the-year",
+      "summary": "Detroit's Jahmyr Gibbs is the clear favorite to win 2026 NFL Offensive Player of the Year. Find out who's near the top of the oddsboard.",
+      "published": "Tue, 01 Dec 2026 14:43:35 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "What We Know About Saints QB Tyler Shough's Shoulder Injury",
+      "url": "https://www.foxsports.com/stories/nfl/tyler-shough-injury-news-saints-schedule-quarterbacks",
+      "summary": "New Orleans Saints quarterback Tyler Shough has reportedly suffered a significant injury to his throwing shoulder.",
+      "published": "Tue, 01 Dec 2026 14:29:00 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
       "teams": [
-        "JAX"
+        "NO"
       ]
+    },
+    {
+      "title": "2026-27 NFL OROY Odds: Fernando Mendoza Back On Top As Favorite",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-offensive-rookie-year-odds",
+      "summary": "A Raider is at the top of the NFL OROY oddsboard. Here's the latest.",
+      "published": "Tue, 01 Dec 2026 12:51:59 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026-27 NFL MVP Odds: Burrow, Purdy Favored; Gibbs Skyrockets",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-mvp-odds",
+      "summary": "Two QBs are leading the board, but Detroit's star running back is making a late run at the award. See the latest.",
+      "published": "Tue, 01 Dec 2026 10:38:11 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
     },
     {
       "title": "2026-27 NFL Odds Week 13: Lines, Spreads, Results For All 14 Games",
       "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games",
       "summary": "Check out the odds for every NFL Week 13 game, beginning with Thursday' Chiefs-Rams tilt.",
-      "published": "Mon, 30 Nov 2026 14:25:41 -0500",
+      "published": "Tue, 01 Dec 2026 10:14:57 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -220,186 +211,409 @@
       ]
     },
     {
-      "title": "Browns QB Deshaun Watson To Undergo Season-Ending Knee Surgery",
-      "url": "https://www.foxsports.com/stories/nfl/cleveland-browns-deshaun-watson-injury-shedeur-sanders",
-      "summary": "Browns quarterback Deshaun Watson suffered a knee injury that could end his 2026 season.",
-      "published": "Mon, 30 Nov 2026 13:58:49 -0500",
+      "title": "Twelve NFL Teams Most Likely To Feature A New Starting QB In 2027",
+      "url": "https://www.foxsports.com/stories/nfl/twelve-nfl-teams-could-feature-new-starting-qb-2027",
+      "summary": "Several teams are certain to start a new QB next year. Another several might have to. Here are 12 clubs to watch in free agency and the draft.",
+      "published": "Tue, 01 Dec 2026 10:07:33 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CLE"
-      ]
+      "category": "qb",
+      "teams": []
     },
     {
-      "title": "How to Watch Panthers vs. Buccaneers: TV Channel, Live Stream, Time",
-      "url": "https://www.foxsports.com/stories/nfl/how-to-watch-panthers-vs-buccaneers-tv-channel-live-stream-time-nov-30-2026",
-      "summary": "Panthers vs. Buccaneers kicks off Monday, Nov. 30, at 8:15 p.m. ET on ESPN. Get the TV channel, streaming options and players to watch for this game in Tampa.",
-      "published": "Mon, 30 Nov 2026 12:17:12 -0500",
+      "title": "QB Stock Market Week 13: It's A Thin (Clutch) Line Between Love And Williams",
+      "url": "https://www.foxsports.com/stories/nfl/qb-stock-market-week-13-its-thin-clutch-line-between-love-williams",
+      "summary": "Jordan Love struggled in another big game. Caleb Williams excelled. Sam Darnold imploded. Here are Henry McKenna's latest QB rankings.",
+      "published": "Tue, 01 Dec 2026 09:45:44 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": []
+    },
+    {
+      "title": "2026-27 NFL Playoff Odds: Which Teams Are Favored To Make The Playoffs?",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-playoffs-odds",
+      "summary": "Carolina\u2019s playoff odds surged on Monday night, while the defending Super Bowl champs took a hit. See the latest NFL playoff odds after Week 12.",
+      "published": "Tue, 01 Dec 2026 09:38:01 -0500",
       "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Warren Sapp arrested, accused of shoving officer after records request",
+      "url": "https://www.espn.com/nfl/story/_/id/50658525/warren-sapp-arrested-accused-shoving-officer-records-request",
+      "summary": "Former NFL star Warren Sapp was arrested Tuesday in Florida for alleged battery on a law enforcement officer, resisting an officer with violence and trespass in an occupied structure or conveyance.",
+      "published": "2026-12-02T02:00:49Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "With Tyler Shough out, pressure mounts for coach Kellen Moore, Saints",
+      "url": "https://www.espn.com/nfl/story/_/id/50657304/tyler-shough-heat-coach-kellen-moore-new-orleans-saints",
+      "summary": "With an underperforming offense and now a backup QB set to start the remainder of the season, scrutiny abounds in New Orleans.",
+      "published": "2026-12-01T23:54:32Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
       "teams": [
+        "NO"
+      ]
+    },
+    {
+      "title": "Seahawks put QB Drew Lock on IR due to lingering elbow injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury",
+      "summary": "The Seahawks placed quarterback Drew Lock on injured reserve Tuesday due to an elbow injury that has had him on the injury list since Week 6.",
+      "published": "2026-12-01T23:51:53Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA"
+      ]
+    },
+    {
+      "title": "Ngata suffered medical emergency at home before his death",
+      "url": "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
+      "summary": "Former Baltimore Ravens player Haloti Ngata suffered a medical emergency and died at his Utah home, according to the Summit County Sheriff's Department.",
+      "published": "2026-12-01T22:57:27Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BAL"
+      ]
+    },
+    {
+      "title": "Cowboys waive pass rusher Von Miller, NFL's active sacks leader",
+      "url": "https://www.espn.com/nfl/story/_/id/50656723/cowboys-waive-pass-rusher-miller-nfl-active-sacks-leader",
+      "summary": "The Cowboys have waived eight-time Pro Bowler Von Miller, who had signed a one-year contract with the team in the offseason.",
+      "published": "2026-12-01T23:37:56Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "DAL"
+      ]
+    },
+    {
+      "title": "How active NFL players continue to redefine all-time sack list",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "published": "2026-12-01T21:11:45Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Week-by-week tracker of Aaron Rodgers' final season before it took a turn",
+      "url": "https://www.espn.com/nfl/story/_/id/49907062/aaron-rodgers-2026-nfl-season-steelers-packers-jets-tracking-records-milestones",
+      "summary": "The veteran quarterback ranks third in career passing TDs and fifth in passing yardage all-time. Here's the latest on Rodgers.",
+      "published": "2026-12-01T20:53:12Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": []
+    },
+    {
+      "title": "Sources: Saints QB Tyler Shough out indefinitely due to separated shoulder",
+      "url": "https://www.espn.com/nfl/story/_/id/50656167/saints-shough-expected-miss-weeks-least",
+      "summary": "Saints quarterback Tyler Shough is out indefinitely because of a separated shoulder he suffered in Sunday's loss to the Bengals, sources said.",
+      "published": "2026-12-01T23:54:03Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "CIN",
+        "NO"
+      ]
+    },
+    {
+      "title": "Panthers planning to activate RB Jonathon Brooks (groin) from injured reserve",
+      "url": "https://www.espn.com/nfl/story/_/id/50656072/panthers-plan-activate-rb-jonathon-brooks-groin-ir",
+      "summary": "The Panthers plan to activate RB Jonathon Brooks (groin) from injured reserve before his 21-day practice window closes Wednesday, according to coach Dave Canales.",
+      "published": "2026-12-01T21:15:07Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "CAR"
+      ]
+    },
+    {
+      "title": "Todd Bowles backs Baker Mayfield as QB1, Zac Robinson as playcaller",
+      "url": "https://www.espn.com/nfl/story/_/id/50655351/buccaneers-bowles-not-mulling-qb-playcaller-changes",
+      "summary": "Buccaneers coach Todd Bowles said Tuesday he's not considering a quarterback change or who is calling the offensive plays a day after his team was routed 38-20.",
+      "published": "2026-12-01T18:34:48Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "TB"
+      ]
+    },
+    {
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 12",
+      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "summary": "As we enter Week 13, we're looking ahead to how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "published": "2026-12-01T21:24:38Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Steelers DT Derrick Harmon headed back to IR with nagging foot injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50654889/steelers-dt-derrick-harmon-headed-back-ir",
+      "summary": "Steelers defensive lineman Derrick Harmon is heading back to injured reserve with a nagging foot injury.",
+      "published": "2026-12-01T17:59:07Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "PIT"
+      ]
+    },
+    {
+      "title": "ESPN, NFL announce Alicia Keys as pregame performer for Super Bowl LXI",
+      "url": "https://www.espn.com/nfl/story/_/id/50654457/super-bowl-xli-pregame-alicia-keys",
+      "summary": "The 17-time Grammy-winning artist will be the Super Bowl's opening act Feb. 14, 2027.",
+      "published": "2026-12-01T17:04:56Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Giants waive safety Jason Pinnock after he was healthy scratch Sunday",
+      "url": "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
+      "summary": "The Giants waived safety Jason Pinnock after he was a healthy scratch for Sunday's win over the Colts.",
+      "published": "2026-12-01T21:52:34Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "IND",
+        "NYG"
+      ]
+    },
+    {
+      "title": "Drew Lock placed on IR with elbow injury after pushing Sam Darnold for Seahawks QB1 job",
+      "url": "https://www.cbssports.com/nfl/news/drew-lock-injury-sam-darnold-seahawks-starting-qb/",
+      "summary": "Lock must miss at least four games after landing on injured reserve with an elbow issue, temporarily ending any push to replace Darnold as Seattle's starter",
+      "published": "Tue, 01 Dec 2026 22:31:11 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA"
+      ]
+    },
+    {
+      "title": "Dallas defensive woes: Cowboys waives veteran pass rusher Von Miller as struggles continue",
+      "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-waive-veteran-von-miller-as-defensive-struggles-continue/",
+      "summary": "The former Super Bowl MVP played just 12 games in Dallas after signing with the Cowboys this past offseason",
+      "published": "Tue, 01 Dec 2026 21:23:13 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "DAL"
+      ]
+    },
+    {
+      "title": "NFL coaches hot seat rankings: Is Mike McCarthy's job really safe? Are Cowboys looking for new HC?",
+      "url": "https://www.cbssports.com/nfl/news/nfl-coaches-hot-seat-rankings-mike-mccarthys-steelers-cowboys/",
+      "summary": "McCarthy is one of several coaches who are under the microscope",
+      "published": "Tue, 01 Dec 2026 19:26:59 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL"
+      ]
+    },
+    {
+      "title": "Tyler Shough injury update: Saints QB reportedly out indefinitely, Spencer Rattler to start",
+      "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/",
+      "summary": "Shough sustained a significant AC joint injury in his throwing shoulder, leaving Rattler to take over for the 3-8 Saints",
+      "published": "Tue, 01 Dec 2026 19:21:43 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "NO"
+      ]
+    },
+    {
+      "title": "NFL Week 14 schedule change: Chiefs-Bengals surprisingly flexed out of prime afternoon slot",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-schedule-change-chiefs-bengals-flex/",
+      "summary": "Patrick Mahomes and Joe Burrow will now face off at 1 p.m. ET as the NFL reshuffles a crowded Fox late-afternoon schedule in Week 14",
+      "published": "Tue, 01 Dec 2026 18:26:27 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CIN",
+        "KC"
+      ]
+    },
+    {
+      "title": "NFL makes three massive changes to 'NFL Honors' awards show, tabs Academy Award winner to host",
+      "url": "https://www.cbssports.com/nfl/news/nfl-2026-award-show-changes/",
+      "summary": "The NFL's annual awards show will move to Saturday, stream exclusively on Netflix and welcome ticketed fans for the first time, with Jamie Foxx serving as host",
+      "published": "Tue, 01 Dec 2026 17:01:36 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Best under-the-radar offseason addition for every NFL contender: Deebo Samuel shines in reunion",
+      "url": "https://www.cbssports.com/nfl/news/best-under-the-radar-offseason-addition-nfl-contender-deebo-samuel/",
+      "summary": "Plus, one undrafted rookie makes the list",
+      "published": "Tue, 01 Dec 2026 16:38:15 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "NFL Week 13 picks, score predictions: Rams shock Chiefs on 'TNF,' Steelers finally lose at home",
+      "url": "https://www.cbssports.com/nfl/news/breech-nfl-week-13-picks-score-predictions-rams-chiefs-steelers/",
+      "summary": "Here's your weekly dose of John Breech's NFL picks",
+      "published": "Tue, 01 Dec 2026 16:05:25 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "KC",
+        "LA",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Will Bucs stick with Baker Mayfield as starter? QB cites field conditions for 'MNF' struggles",
+      "url": "https://www.cbssports.com/nfl/news/bucs-todd-bowles-to-keep-baker-mayfield-as-star-jalon-daniels/",
+      "summary": "Mayfield has been one of the NFL's worst starters this season but will remain in the role",
+      "published": "Tue, 01 Dec 2026 14:56:36 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "TB"
+      ]
+    },
+    {
+      "title": "2026 NFL playoff picture: Ranking NFC wild card contenders, from roaring Lions to sliding Seahawks",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-ranking-nfc-contenders-seahawks-rams-lions/",
+      "summary": "Which teams in the NFC wild card race are on pace to qualify for the postseason through the side door?",
+      "published": "Tue, 01 Dec 2026 16:27:58 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DET",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Panthers deliver knockout blow to NFC South rival Buccaneers; grading first-year college football coaches",
+      "url": "https://www.cbssports.com/nfl/news/panthers-deliver-knockout-blow-to-nfc-south-rival-buccaneers-grading-first-year-college-football-coaches/",
+      "summary": "Plus, the Falcons signed Daniel Jones as their QB conundrum intensifies",
+      "published": "Tue, 01 Dec 2026 13:56:19 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "ATL",
         "CAR",
         "TB"
       ]
     },
     {
-      "title": "Aaron Glenn Optimistic Jets Rookie David Bailey Avoided Serious Knee Injury",
-      "url": "https://www.foxsports.com/stories/nfl/aaron-glenn-optimistic-jets-rookie-sacks-king-david-bailey-wont-miss-next-game-after-knee-scare",
-      "summary": "New York Jets coach Aaron Glenn says he's optimistic about rookie edge rusher David Bailey's knee injury.",
-      "published": "Mon, 30 Nov 2026 12:02:26 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "NYJ"
-      ]
-    },
-    {
-      "title": "NFL, CFB Weekend Recap: 'We Got Beat Up In November'",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-cfb-weekend-recap-books-get-beat-up-public-finishes-november-strong",
-      "summary": "For bookmakers, November ended as poorly as it began. Patrick Everson breaks it down, including a give-and-take Thanksgiving.",
-      "published": "Mon, 30 Nov 2026 11:57:48 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Early predictions for top 2027 NFL free agents: Potential landing spots for Puka Nacua, George Pickens, more",
+      "url": "https://www.cbssports.com/nfl/news/early-predictions-top-2027-nfl-free-agents-landing-spots-puka-nacua-george-pickens/",
+      "summary": "Where these standouts land will define the free agency cycle",
+      "published": "Tue, 01 Dec 2026 12:48:25 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": []
     },
     {
-      "title": "Week 12 Playoff Picture: AFC & NFC Seeds Following The Holiday Weekend",
-      "url": "https://www.foxsports.com/stories/nfl/week-11-nfl-playoff-bracket-whos-in-whos-out-key-tiebreakers",
-      "summary": "Here's what the NFL playoff picture looks like after Week 10 of the regular season.",
-      "published": "Mon, 30 Nov 2026 11:38:01 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "How To Bet Today's Best Games: Panthers-Bucs, Lakers-Rockets, More \u2014 Nov. 30",
-      "url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-panthers-bucs-lakers-rockets-more-nov-30",
-      "summary": "Check out how to bet Monday's best games, including Panthers-Buccaneers and Nuggets-Pistons.",
-      "published": "Mon, 30 Nov 2026 10:39:16 -0500",
-      "source": "FOX Sports NFL",
+      "title": "6 lessons learned in NFL Week 12: Underrated rookie to keep eye on, plus messy AFC playoff hunt",
+      "url": "https://www.cbssports.com/nfl/news/6-lessons-learned-nfl-week-12-malachi-fields-giants-afc-playoff-hunt/",
+      "summary": "The Giants finding a mid-round gem who looks like a big-time contributor for their offense is among the many things we learned in Week 12",
+      "published": "Tue, 01 Dec 2026 15:44:38 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "CAR",
-        "TB"
+        "NYG"
       ]
     },
     {
-      "title": "2026-27 NFL Odds: JSN Now Favored To Break Megatron's Receiving Record",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-will-jaxon-smith-njigba-break-calvin-johnson-record",
-      "summary": "The reigning OPOY is on pace to become the NFL's first 2,000-yard receiver. Can he pass Calvin Johnson? See the odds.",
-      "published": "Mon, 30 Nov 2026 10:28:24 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "2026 NFL Odds Week 12: Lines, Spreads, Results For All 16 Games",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-12-lines-spreads-results-all-16-games",
-      "summary": "Check out the lines for every NFL Week 12 game, including a tantalizing Thanksgiving Day slate.",
-      "published": "Mon, 30 Nov 2026 10:11:22 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Monday Morning NFL Top 10 Rankings: We Have A New No. 1; Bears Move Into Top 3",
-      "url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-12-2026",
-      "summary": "The 49ers dominated on Sunday night, but was it enough for them to overtake the Bills in Bucky Brooks' top-10 rankings?",
-      "published": "Mon, 30 Nov 2026 09:44:33 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Worry meter for AFC contenders hitting midseason slumps: Broncos, Jaguars have big concerns",
+      "url": "https://www.cbssports.com/nfl/news/worry-meter-for-afc-contenders-hitting-midseason-slumps-broncos-jaguars/",
+      "summary": "The Bills have put some distance between themselves and the rest of the pack",
+      "published": "Tue, 01 Dec 2026 14:56:47 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
         "BUF",
-        "CHI",
+        "DEN",
+        "JAX"
+      ]
+    },
+    {
+      "title": "Prisco's NFL Week 13 Power Rankings: Bills retain top spot, but 49ers a very close second",
+      "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-13-power-rankings-bills-retain-top-spot-49ers-second/",
+      "summary": "Pete Prisco shares his Week 13 Power Rankings for the 2026 NFL season, including the Packers falling three spots",
+      "published": "Tue, 01 Dec 2026 15:34:38 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "GB",
         "SF"
-      ]
-    },
-    {
-      "title": "Chuba Hubbard continues career year as Panthers beat Bucs, extend division lead",
-      "url": "https://www.espn.com/nfl/story/_/id/50651265/chuba-hubbard-runs-away-bucs-panthers-increase-nfc-south-lead",
-      "summary": "Chuba Hubbard, who has been the face of a midseason turnaround for the Panthers, rushed for a career-high 198 yards and three touchdowns Monday night against the Bucs as Carolina upped its lead in the division race.",
-      "published": "2026-12-01T07:52:25Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR",
-        "TB"
-      ]
-    },
-    {
-      "title": "Buccaneers lose again, but Mayfield's struggles 'not injury-related at all'",
-      "url": "https://www.espn.com/nfl/story/_/id/50650999/mayfield-refuses-blame-injuries-buccaneers-loss",
-      "summary": "Tampa Bay quarterback Baker Mayfield had another uneven performance in the Buccaneers' 38-20 loss to the Carolina Panthers on Monday, but the veteran was adamant that missing throws had nothing to do with the right thumb dislocation he suffered in Week 3.",
-      "published": "2026-12-01T07:17:35Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CAR",
-        "TB"
-      ]
-    },
-    {
-      "title": "Panthers poke fun at Buccaneers multiple times after MNF to lead NFL trolls",
-      "url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls",
-      "summary": "NFL teams around the league stayed petty during the holiday week, led by the Carolina Panthers.",
-      "published": "2026-12-01T04:57:09Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR",
-        "TB"
-      ]
-    },
-    {
-      "title": "Panthers, Chuba Hubbard run over Bucs in NFC South showdown",
-      "url": "https://www.espn.com/nfl/story/_/id/50649382/carolina-panthers-tampa-bay-buccaneers-mnf-week-12",
-      "summary": "The 27-year-old running back helped guide Carolina's first win in Tampa since Oct. 29, 2017, and he did it in style.",
-      "published": "2026-12-01T06:24:12Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR",
-        "TB"
-      ]
-    },
-    {
-      "title": "Chuba Hubbard runs for 198 yards and 3 touchdowns, leading the Panthers to a 38-20 rout of the Bucs",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873094",
-      "summary": "\u2014 Chuba Hubbard, Bryce Young and Jalen Coker had their way against a top defense to give the Carolina Panthers a stranglehold in the NFC South.",
-      "published": "2026-12-01T04:27:32Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR",
-        "TB"
       ]
     },
     {
@@ -451,7 +665,7 @@
       "title": "Haloti Ngata dies at 42: Former Ravens star DT won Super Bowl XLVII with Baltimore",
       "url": "https://www.cbssports.com/nfl/news/haloti-ngata-former-ravens-star-defensive-tackle-super-bowl-champion-dies-at-42/",
       "summary": "Ngata entered the NFL in 2006 and helped Baltimore to the Super Bowl XLVII title",
-      "published": "Tue, 01 Dec 2026 03:14:14 +0000",
+      "published": "Tue, 01 Dec 2026 23:46:10 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -533,7 +747,7 @@
       "title": "Broncos players, coaches mourn the loss of DL coach Jamar Cain",
       "url": "https://www.cbssports.com/nfl/news/broncos-players-coaches-mourn-loss-dl-coach-jamar-cain/",
       "summary": "Denver announced the death of Cain on Monday, saying he died unexpectedly at 46-years-old",
-      "published": "Mon, 30 Nov 2026 22:14:44 +0000",
+      "published": "Tue, 01 Dec 2026 13:35:12 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -604,204 +818,6 @@
       "category": "qb",
       "teams": [
         "TEN"
-      ]
-    },
-    {
-      "title": "Deshaun Watson injury: Browns QB out for the season with knee injury, requires multiple surgeries",
-      "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/",
-      "summary": "A replay angle appears to show Deshaun Watson's left knee hyperextending before the Browns quarterback was carted off during Sunday's loss to the Las Vegas Raiders",
-      "published": "Mon, 30 Nov 2026 19:31:24 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CLE",
-        "LV"
-      ]
-    },
-    {
-      "title": "Falcons signing Daniel Jones, per report: Former Colts starter finds new home after being released",
-      "url": "https://www.cbssports.com/nfl/news/falcons-signing-daniel-jones-report-former-colts-starter-new-home-being-released/",
-      "summary": "Michael Penix Jr. remains the starter but has struggled of late",
-      "published": "Mon, 30 Nov 2026 19:36:57 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": [
-        "ATL",
-        "IND"
-      ]
-    },
-    {
-      "title": "Commanders expected to lose one of their top WRs to injury as Washington challenges for NFC East",
-      "url": "https://www.cbssports.com/nfl/news/commanders-antonio-williams-expected-to-have-surgery-miss-few-weeks/",
-      "summary": "Rookie Antonio Williams could miss just a few weeks or the rest of the year, depending on the procedure, leaving Jayden Daniels without a key target in the middle of Washington's NFC East chase",
-      "published": "Mon, 30 Nov 2026 18:57:20 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "WAS"
-      ]
-    },
-    {
-      "title": "Jaguars' playoff run in peril: Walker Little, Brenton Strange among latest hurt as injuries pile up",
-      "url": "https://www.cbssports.com/nfl/news/jaguars-playoff-run-jeopardy-walker-little-brenton-strange-hurt-injuries-pile-up/",
-      "summary": "Jacksonville was already without Parker Washington and Bhayshul Tuten on Sunday",
-      "published": "Mon, 30 Nov 2026 18:36:10 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "JAX"
-      ]
-    },
-    {
-      "title": "Pick Six: NFL Week 12 losers, plus Deshaun Watson injury details and Panthers-Buccaneers picks for MNF",
-      "url": "https://www.cbssports.com/nfl/news/pick-six-nfl-week-12-losers-deshaun-watson-injury-details-panthers-buccaneers-picks-mnf/",
-      "summary": "Here's everything you need to know about the NFL for Nov. 30",
-      "published": "Mon, 30 Nov 2026 18:11:37 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CAR",
-        "TB"
-      ]
-    },
-    {
-      "title": "Highs and lows of Fernando Mendoza's first NFL win: Efficient passing effort outweighs struggles",
-      "url": "https://www.cbssports.com/nfl/news/evaluating-fernano-mendozas-first-nfl-win-raiders-browns/",
-      "summary": "Mendoza is off to a terrific start to his career but has ample room for development",
-      "published": "Mon, 30 Nov 2026 17:52:54 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Texans announce Will Anderson Jr.'s Week 13 outlook after eye injury against Ravens",
-      "url": "https://www.cbssports.com/nfl/news/texans-will-anderson-jr-ruled-out-eye-vs-ravens/",
-      "summary": "Anderson is among the Defensive Player of the Year favorites",
-      "published": "Mon, 30 Nov 2026 17:44:16 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "BAL",
-        "HOU"
-      ]
-    },
-    {
-      "title": "Week 12 NFL betting promos: Get nearly $4,000 in bonuses from betting apps, sportsbooks for Panthers-Bucs MNF",
-      "url": "https://www.cbssports.com/betting/news/week-12-nfl-betting-promos-get-nearly-4000-in-bonuses-from-betting-apps-sportsbooks-panthers-bucs-mnf/",
-      "summary": "Top Week 12 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "published": "Mon, 30 Nov 2026 15:46:37 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR",
-        "TB"
-      ]
-    },
-    {
-      "title": "NFL Week 13 early odds: No place like home? 9 road favorites on deck, including Chiefs at Rams",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-early-odds-spreads-road-favorites-chiefs-rams/",
-      "summary": "Buffalo, Houston and Washington are among the road favorites",
-      "published": "Mon, 30 Nov 2026 14:42:47 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "Can Shedeur Sanders save the Browns season? Examining Cleveland's playoff chances after Deshaun Watson injury",
-      "url": "https://www.cbssports.com/nfl/news/can-shedeur-sanders-save-browns-season-clevelands-playoff-chances-deshaun-watson-injury/",
-      "summary": "After flashing star potential with a 297-yard outing in Week 9, the second-year passer inherits a 6-5 squad",
-      "published": "Mon, 30 Nov 2026 14:19:57 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CLE"
-      ]
-    },
-    {
-      "title": "After loss to 49ers, Seahawks might have a Sam Darnold problem; upsets alter CFP picture",
-      "url": "https://www.cbssports.com/nfl/news/after-loss-to-49ers-seahawks-might-have-a-sam-darnold-problem-upsets-alter-cfp-picture/",
-      "summary": "Plus, the MLB hot stove is scorching for Yankees and Padres",
-      "published": "Mon, 30 Nov 2026 13:54:21 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "SEA",
-        "SF"
-      ]
-    },
-    {
-      "title": "Browns' QB options after Deshaun Watson injury: Aaron Rodgers headlines list of available candidates",
-      "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-options-aaron-rodgers/",
-      "summary": "Cleveland may be in the market for a QB if Shadeur Sanders seems in over his head",
-      "published": "Mon, 30 Nov 2026 19:12:34 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CLE"
-      ]
-    },
-    {
-      "title": "49ers' Kyle Juszczyk says Nick Emmanwori 'crossed the line' with comments about his wife",
-      "url": "https://www.cbssports.com/nfl/news/49ers-seahawks-kyle-juszczyk-nick-emmanwori-comments-wife/",
-      "summary": "Juszczyk alleged that Emmanwori made vulgar remarks about his wife during a postgame confrontation",
-      "published": "Mon, 30 Nov 2026 02:43:25 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "SF"
-      ]
-    },
-    {
-      "title": "NFL Week 12 overreactions: Joe Milton, Anthony Richardson to start in 2027? Sam Darnold should be benched?",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-12-overreactions-joe-milton-anthony-richardson-broncos-playoffs/",
-      "summary": "With a record 57 starting quarterbacks already used this season, Joe Milton, Anthony Richardson Sr. and several emerging stars headline this week's biggest NFL overreactions and reality checks",
-      "published": "Mon, 30 Nov 2026 02:37:54 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": []
-    },
-    {
-      "title": "Mike Macdonald won't reveal if Seahawks will replace Sam Darnold with Drew Lock after loss: 'Need to evaluate'",
-      "url": "https://www.cbssports.com/nfl/news/mike-macdonald-wont-reveal-seahawks-replace-sam-darnold-drew-lock-loss/",
-      "summary": "Darnold threw two interceptions as the Seahawks blew a 14-point lead in the second half",
-      "published": "Mon, 30 Nov 2026 01:56:32 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "SEA"
       ]
     }
   ],
