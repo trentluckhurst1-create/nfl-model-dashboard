@@ -1,25 +1,67 @@
 {
-  "updated_at_utc": "2026-12-04T06:58:17.758837+00:00",
-  "checked_at_utc": "2026-12-04T06:58:17.758837+00:00",
+  "updated_at_utc": "2026-12-04T15:49:10.955035+00:00",
+  "checked_at_utc": "2026-12-04T15:49:10.955035+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 6,
+      "items": 1,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 30
+      "items": 29
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 20,
+      "items": 21,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
+    {
+      "title": "2026-27 NFL Odds Week 13: Lines, Spreads, Results For All 14 Games",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games",
+      "summary": "Check out the odds for every NFL Week 13 game, beginning with Thursday' Chiefs-Rams tilt.",
+      "published": "Fri, 04 Dec 2026 10:47:43 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "KC",
+        "LA"
+      ]
+    },
+    {
+      "title": "Tom Brady Reacts To Viral Impersonation Of Wild Eagles-Cowboys Finish",
+      "url": "https://www.foxsports.com/stories/nfl/tom-brady-impersonation-reaction-eagles-cowboys-finish",
+      "summary": "FOX Sports' Tom Brady reacted to a viral impersonation of his screaming call to the end of the Eagles-Cowboys Thanksgiving thriller.",
+      "published": "Fri, 04 Dec 2026 10:47:01 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "PHI"
+      ]
+    },
+    {
+      "title": "2026-27 NFL Week 13 Expert Picks: Back Steelers To Struggle Against Texans",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-13-expert-picks-back-steelers-struggle-against-texans",
+      "summary": "Geoff Schwartz delivers his NFL best bets for Week 13, including taking the Texans against a deflated Steelers squad.",
+      "published": "Fri, 04 Dec 2026 10:36:35 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU",
+        "PIT"
+      ]
+    },
     {
       "title": "Patrick Mahomes, K.C. Grind Out A W: 3 Takeaways From Chiefs' Victory Over Rams",
       "url": "https://www.foxsports.com/stories/nfl/chiefs-rams-takeaways",
@@ -154,20 +196,6 @@
       ]
     },
     {
-      "title": "2026-27 NFL Odds Week 13: Lines, Spreads, Results For All 14 Games",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games",
-      "summary": "Check out the odds for every NFL Week 13 game, beginning with Thursday' Chiefs-Rams tilt.",
-      "published": "Thu, 03 Dec 2026 09:50:45 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
       "title": "How To Bet Today's Best Games: Chiefs-Rams, South Carolina-Duke, More \u2014 Dec. 3",
       "url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-chiefs-rams-south-carolina-duke-more-dec-3",
       "summary": "Check out how to bet the best games of the day, including Chiefs-Rams and South Carolina-Duke in women's hoops.",
@@ -256,52 +284,10 @@
       "teams": []
     },
     {
-      "title": "Brandon Aiyuk Has 'No Regrets' Over 49ers Exit, Preparing For Commanders Debut",
-      "url": "https://www.foxsports.com/stories/nfl/brandon-aiyuk-has-no-regrets-over-49ers-exit-preparing-commanders-debut",
-      "summary": "Signed to the Washington Commanders' practice squad last week, Brandon Aiyuk is already pushing for game action.",
-      "published": "Wed, 02 Dec 2026 18:59:58 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "SF",
-        "WAS"
-      ]
-    },
-    {
-      "title": "Rams' Myles Garrett, Matthew Stafford downplay injury concerns after loss",
-      "url": "https://www.espn.com/nfl/story/_/id/50682233/rams-myles-garrett-matthew-stafford-not-sweating-injuries",
-      "summary": "Myles Garrett and Matthew Stafford downplayed any injury concerns after Thursday night's loss to the Chiefs.",
-      "published": "2026-12-04T06:18:06Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "Week 13 TNF highlights: Kenneth Walker III leads Chiefs over Rams with late TD",
-      "url": "https://www.espn.com/nfl/story/_/id/50677152/week-13-thursday-night-football-chiefs-rams-highlights",
-      "summary": "Catch up on all of the touchdowns and from the Chiefs win over the Rams on Thursday Night Football.",
-      "published": "2026-12-04T05:04:06Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "Who are the winningest NFL coaches of all time?",
-      "url": "https://www.espn.com/nfl/story/_/id/39286200/best-nfl-coaches-all-ranked-wins",
-      "summary": "From Belichick to Reid, there are many iconic coaches in NFL history. Who has the best career record? Check out the stat breakdown now.",
-      "published": "2026-12-04T04:48:01Z",
+      "title": "The strange case of the NFL player who never was",
+      "url": "https://www.espn.com/nfl/story/_/id/50656073/uras-agee-iv-ruse-nfl-player-social-media",
+      "summary": "For years, Uras Agee IV portrayed himself as an NFL player. He had the helmet, the ring, the playbook. There was just one problem: He wasn't an NFL player.",
+      "published": "2026-12-04T12:41:39Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -309,25 +295,53 @@
       "teams": []
     },
     {
-      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "published": "2026-12-04T04:41:29Z",
-      "source": "ESPN NFL",
+      "title": "NFL Week 13 bold predictions: Micah Parsons records three sacks, Joe Burrow dominates Browns",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-bold-predictions-micah-parsons-joe-burrow-browns/",
+      "summary": "Patrick Mahomes and the Chiefs opened Week 13 with an improbable victory, but Sunday's schedule could produce even more surprising results",
+      "published": "Fri, 04 Dec 2026 14:37:31 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "CHI",
-        "PIT"
+        "CLE",
+        "KC"
       ]
     },
     {
-      "title": "Patrick Mahomes, Kenneth Walker lead Chiefs to 17-10 win over Rams",
-      "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford",
-      "summary": "Despite throwing two interceptions, Patrick Mahomes and the defense pulled off a fourth-quarter win over the Rams.",
-      "published": "2026-12-04T05:03:02Z",
-      "source": "ESPN NFL",
+      "title": "Broncos OC delivers stern message to Bo Nix after not chasing down Jalen Ramsey on pick-six",
+      "url": "https://www.cbssports.com/nfl/news/broncos-oc-bo-nix-pick-six/",
+      "summary": "Offensive coordinator Davis Webb said Nix has \"definitely heard it\" from him after the quarterback failed to pursue Jalen Ramsey following a costly pick-six",
+      "published": "Fri, 04 Dec 2026 14:12:56 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "DEN"
+      ]
+    },
+    {
+      "title": "Hopium Index: Rating future hope for Titans, Chargers, Dolphins and more of the NFL's worst teams",
+      "url": "https://www.cbssports.com/nfl/news/hopium-index-rating-future-hope-titans-chargers-dolphins-nfls-worst-teams/",
+      "summary": "There's not much left to play for with these teams, but some do have hope moving forward",
+      "published": "Fri, 04 Dec 2026 13:42:55 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "LAC",
+        "MIA",
+        "TEN"
+      ]
+    },
+    {
+      "title": "Chiefs' defense shuts down Rams; college football championship picks; MLB offseason grades",
+      "url": "https://www.cbssports.com/nfl/news/chiefs-defense-rams-nfl-tnf-college-football-championship-picks-mlb-offseason-grades/",
+      "summary": "Plus, Tiger Woods is back on the golf course",
+      "published": "Fri, 04 Dec 2026 13:31:34 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
@@ -337,17 +351,42 @@
       ]
     },
     {
-      "title": "Kenneth Walker's 4th-quarter TD run and a strong defense send Chiefs to 17-10 win over Rams",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873096",
-      "summary": "\u2014 When the Kansas City Chiefs absolutely needed a fourth-down completion deep in Rams territory in the fourth quarter of a defensive battle, Patrick Mahomes got the ball to Travis Kelce.",
-      "published": "2026-12-04T04:14:31Z",
-      "source": "ESPN NFL",
+      "title": "Kyler Murray breaks silence on Vikings' trade for Kirk Cousins",
+      "url": "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/",
+      "summary": "Murray attributed the quarterback change to his injuries, though career-low production also contributed to Minnesota's decision to turn to Cousins",
+      "published": "Fri, 04 Dec 2026 13:28:37 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "MIN"
+      ]
+    },
+    {
+      "title": "NFL Week 13 picks, odds, best bets: Shedeur Sanders covers vs. Joe Burrow, Joe Milton remains hot for Eagles",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-picks-odds-best-bets-shedeur-sanders-joe-burrow-eagles/",
+      "summary": "Jordan Dajani gives his picks for Week 13 of the 2026 NFL season",
+      "published": "Fri, 04 Dec 2026 12:58:52 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "KC",
-        "LA"
+        "PHI"
+      ]
+    },
+    {
+      "title": "Week 13 NFL best bets: Back Vikings, Justin Jefferson to have big days, plus another big NFC North winner",
+      "url": "https://www.cbssports.com/nfl/news/week-13-nfl-best-bets-vikings-justin-jefferson-nfc-north-winner/",
+      "summary": "These are the five best bets for NFL Week 13 action",
+      "published": "Fri, 04 Dec 2026 12:46:55 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "MIN"
       ]
     },
     {
@@ -659,114 +698,6 @@
       "category": "transaction",
       "teams": [
         "NYG"
-      ]
-    },
-    {
-      "title": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
-      "url": "https://www.cbssports.com/nfl/news/an-agents-take-deshaun-watson-expensive-exit-cleveland-browns-contract/",
-      "summary": "Watson's knee injury ends any chance of returning to Cleveland in 2027, but a post-June 1 release leaves the Browns with an $86 million dead cap hit",
-      "published": "Wed, 02 Dec 2026 23:02:06 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CLE"
-      ]
-    },
-    {
-      "title": "Cardinals could make NFL history at QB: Kedon Slovis preparing to be Arizona's fifth starter in six weeks",
-      "url": "https://www.cbssports.com/nfl/news/cardinals-could-join-nfl-history-kedon-slovis-arizona-fifth-starting-qb-six-weeks/",
-      "summary": "No roster in NFL history has seen this many different starting quarterbacks over this small a period.",
-      "published": "Fri, 04 Dec 2026 06:36:27 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": [
-        "ARI"
-      ]
-    },
-    {
-      "title": "NFL playoff clinching scenarios: How the 49ers can secure a postseason berth this week",
-      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/",
-      "summary": "San Francisco is the only NFL team that can clinch a playoff berth this week, but it must beat the Giants and receive help in several other games",
-      "published": "Wed, 02 Dec 2026 19:59:57 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "NYG",
-        "SF"
-      ]
-    },
-    {
-      "title": "Mike Tomlin warns Steelers' issues will linger after Aaron Rodgers-Mike McCarthy split",
-      "url": "https://www.cbssports.com/nfl/news/mike-tomlin-steelers-aaron-rodgers-mike-mccarthy-split/",
-      "summary": "The former Steelers coach says Pittsburgh must continue winning while addressing the lingering fallout from Aaron Rodgers' public split with Mike McCarthy",
-      "published": "Wed, 02 Dec 2026 19:01:25 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "PIT"
-      ]
-    },
-    {
-      "title": "Revisiting the Commanders' 2026 NFL Draft: Is Sonny Styles a building block for Washington's defense?",
-      "url": "https://www.cbssports.com/nfl/news/revisiting-commanders-2026-nfl-draft-sonny-styles-building-block-washingtons-defense/",
-      "summary": "The No. 7 overall pick is building a legitimate Defensive Rookie of the Year case and emerging as the centerpiece of a rebuilt front",
-      "published": "Wed, 02 Dec 2026 18:34:42 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "WAS"
-      ]
-    },
-    {
-      "title": "NFL Week 13 upset alert: Why these five home underdogs could pull shockers, including Steelers and Giants",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-upset-alert-home-underdogs-steelers-and-giants/",
-      "summary": "Plus, Tennessee could shock the Commanders in Nashville",
-      "published": "Wed, 02 Dec 2026 15:46:01 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "NYG",
-        "PIT",
-        "WAS"
-      ]
-    },
-    {
-      "title": "Cowboys' Jerry Jones says Brian Schottenheimer will finish season, won't guarantee 2027 return",
-      "url": "https://www.cbssports.com/nfl/news/cowboys-jerry-jones-brian-schottenheimer-hot-seat-2026/",
-      "summary": "Jones said Schottenheimer gives Dallas its best chance over the final five games, but he stopped short of guaranteeing the coach will return in 2027",
-      "published": "Wed, 02 Dec 2026 16:44:13 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL"
-      ]
-    },
-    {
-      "title": "Predicting full 14-team NFL playoff field heading into Week 13: Patriots sneak in, Seahawks out",
-      "url": "https://www.cbssports.com/nfl/news/predicting-nfl-playoff-field-bracket-week-13-2026/",
-      "summary": "Here are the 14 teams projected to make the NFL playoffs this year",
-      "published": "Thu, 03 Dec 2026 03:50:32 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "NE",
-        "SEA"
       ]
     }
   ],
