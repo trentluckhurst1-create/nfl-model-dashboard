@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-05T03:54:20.536229+00:00",
-  "checked_at_utc": "2026-12-05T03:54:45.726129+00:00",
+  "updated_at_utc": "2026-12-05T12:57:46.674665+00:00",
+  "checked_at_utc": "2026-12-05T12:57:46.674665+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 1,
+      "items": 6,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
@@ -14,24 +14,267 @@
       "items": 30
     },
     "FOX Sports NFL": {
-      "ok": false,
-      "items": 0,
-      "error": "ReadTimeout",
+      "ok": true,
+      "items": 14,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
     {
-      "title": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-      "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
-      "summary": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-      "published": "2026-12-05T00:22:21Z",
+      "title": "Brock Purdy, Cam Skattebo Injury Updates Ahead Of 49ers, Giants Matchup",
+      "url": "https://www.foxsports.com/stories/nfl/brock-purdy-cleared-to-play-for-the-49ers-rb-cam-skattebo-is-out-for-the-giants",
+      "summary": "Status for San Francisco 49ers quarterback Brock Purdy and New York Giants running back Cameron Skattebo ahead of Sunday's matchup.",
+      "published": "Fri, 04 Dec 2026 19:35:34 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "NYG",
+        "SF"
+      ]
+    },
+    {
+      "title": "2026 NFL, CFB Odds: Best Bets For UCLA-Indiana, Jaguars-Bears",
+      "url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfb-odds-best-bets-ucla-indiana-jaguars-bears",
+      "summary": "Find out how Sammy P is wagering on this weekend's slate of games, including the huge Big Ten showdown between UCLA and Indiana.",
+      "published": "Fri, 04 Dec 2026 18:56:43 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CHI",
+        "JAX"
+      ]
+    },
+    {
+      "title": "Will NFL Reformat Playoffs? Is An 18-Game Schedule On The Horizon? Execs Weigh In",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-reformat-playoffs-18-game-schedule",
+      "summary": "Will the NFL change its playoff format? We asked around the league, and here's what we learned.",
+      "published": "Fri, 04 Dec 2026 16:56:08 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "'The Game Has Changed': QB Matthew Stafford Limiting Rams, 'Creative' Sean McVay",
+      "url": "https://www.foxsports.com/stories/nfl/colin-cowherd-los-angeles-rams-chiefs-loss-sean-mcvay",
+      "summary": "Colin Cowherd made the case for why Matthew Stafford is holding back Sean McVay and the Los Angeles Rams on \"The Herd.\"",
+      "published": "Fri, 04 Dec 2026 16:13:02 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "LA"
+      ]
+    },
+    {
+      "title": "Seahawks QB Drew Lock Reportedly Having Season-Ending Elbow Surgery",
+      "url": "https://www.foxsports.com/stories/nfl/seahawks-place-qb-drew-lock-on-ir-with-elbow-injury",
+      "summary": "The Seattle Seahawks will reportedly be without quarterback Drew Lock for the rest of the season due to an elbow injury.",
+      "published": "Fri, 04 Dec 2026 15:49:20 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA"
+      ]
+    },
+    {
+      "title": "Titans Lose All-Pro Chimere Dike To Season-Ending Shoulder Surgery",
+      "url": "https://www.foxsports.com/stories/nfl/tennessee-titans-chimere-dike-injury-washington-commanders",
+      "summary": "Coach Robert Saleh said Friday that Tennessee Titans All-Pro kick returner Chimere Dike will have shoulder surgery and miss the remainder of the season.",
+      "published": "Fri, 04 Dec 2026 13:39:50 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "TEN"
+      ]
+    },
+    {
+      "title": "NFL, NFLPA Launch Investigation Into Eagles' Handling Of Jalen Hurts",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-and-players-union-launch-independent-investigation-into-handling-of-jalen-hurts-diagnosis",
+      "summary": "The NFL and the NFL Players Association are officially launching an independent investigation into the Eagles\u2019 handling of Jalen Hurts\u2019 blood clot diagnosis.",
+      "published": "Fri, 04 Dec 2026 12:34:16 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "PHI"
+      ]
+    },
+    {
+      "title": "2026-27 NFL Odds Week 13: Lines, Spreads, Results For All 14 Games",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games",
+      "summary": "Check out the odds for every NFL Week 13 game, beginning with Thursday' Chiefs-Rams tilt.",
+      "published": "Fri, 04 Dec 2026 10:47:43 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "KC",
+        "LA"
+      ]
+    },
+    {
+      "title": "Tom Brady Reacts To Viral Impersonation Of Wild Eagles-Cowboys Finish",
+      "url": "https://www.foxsports.com/stories/nfl/tom-brady-impersonation-reaction-eagles-cowboys-finish",
+      "summary": "FOX Sports' Tom Brady reacted to a viral impersonation of his screaming call to the end of the Eagles-Cowboys Thanksgiving thriller.",
+      "published": "Fri, 04 Dec 2026 10:47:01 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "PHI"
+      ]
+    },
+    {
+      "title": "2026-27 NFL Week 13 Expert Picks: Back Steelers To Struggle Against Texans",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-13-expert-picks-back-steelers-struggle-against-texans",
+      "summary": "Geoff Schwartz delivers his NFL best bets for Week 13, including taking the Texans against a deflated Steelers squad.",
+      "published": "Fri, 04 Dec 2026 10:36:35 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Patrick Mahomes, K.C. Grind Out A W: 3 Takeaways From Chiefs' Victory Over Rams",
+      "url": "https://www.foxsports.com/stories/nfl/chiefs-rams-takeaways",
+      "summary": "It wasn't pretty, but Patrick Mahomes and the Chiefs got it done against the Rams. Here's what we learned.",
+      "published": "Thu, 03 Dec 2026 23:18:59 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "KC",
+        "LA"
+      ]
+    },
+    {
+      "title": "2027 NFL Mock Draft: Jeremiah Smith No. 1 Overall? Arch Manning A First-Rounder?",
+      "url": "https://www.foxsports.com/stories/nfl/2027-nfl-mock-draft-jeremiah-smith-no-1-overall-arch-manning-first-rounder",
+      "summary": "About a dozen teams will be in the market for a QB this offseason. But how many will address that need in the draft? Rob Rang offers his latest first-round projection.",
+      "published": "Thu, 03 Dec 2026 20:57:26 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": []
+    },
+    {
+      "title": "Tom Brady's Scariest NFL Playoff Teams: Which Non-Top 5 Teams To Be Wary Of",
+      "url": "https://www.foxsports.com/stories/nfl/tom-bradys-toughest-nfl-playoff-teams-chiefs-lions-vikings",
+      "summary": "Here are Tom Brady's scariest teams to face come January and the NFL playoffs.",
+      "published": "Thu, 03 Dec 2026 20:41:42 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2027 NFL Draft No. 1 Pick Odds: Drew Mestemaker Closes Gap On Jeremiah Smith",
+      "url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-odds-no-1-pick",
+      "summary": "Drew Mestemaker is closing in on Jeremiah Smith. See the latest odds to go No. 1 in the 2027 NFL Draft.",
+      "published": "Thu, 03 Dec 2026 17:26:34 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
+      "summary": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
+      "published": "2026-12-05T11:34:34Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "SF"
+        "CIN",
+        "CLE"
+      ]
+    },
+    {
+      "title": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+      "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch",
+      "summary": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
+      "published": "2026-12-05T11:41:31Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CAR"
+      ]
+    },
+    {
+      "title": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
+      "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats",
+      "summary": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
+      "published": "2026-12-05T11:00:03Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "LV"
+      ]
+    },
+    {
+      "title": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
+      "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
+      "summary": "The NFL's newest running back rivalry is reminiscent of one of the classics: Barry Sanders vs. Emmitt Smith. And the Hall of Fame RBs agree.",
+      "published": "2026-12-05T11:00:08Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Bengals' Joe Burrow navigates ankle injury like wily vet",
+      "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle",
+      "summary": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
+      "published": "2026-12-05T11:00:10Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "CIN"
+      ]
+    },
+    {
+      "title": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
+      "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
+      "summary": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
+      "published": "2026-12-05T11:00:02Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "NE"
       ]
     },
     {
