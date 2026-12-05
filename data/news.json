@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-04T22:47:44.213485+00:00",
-  "checked_at_utc": "2026-12-04T22:47:44.213485+00:00",
+  "updated_at_utc": "2026-12-05T03:54:20.536229+00:00",
+  "checked_at_utc": "2026-12-05T03:54:45.726129+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 15,
+      "items": 1,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
@@ -14,310 +14,18 @@
       "items": 30
     },
     "FOX Sports NFL": {
-      "ok": true,
-      "items": 18,
+      "ok": false,
+      "items": 0,
+      "error": "ReadTimeout",
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
     {
-      "title": "Will NFL Reformat Playoffs? Is An 18-Game Schedule On The Horizon? Execs Weigh In",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-reformat-playoffs-18-game-schedule",
-      "summary": "Will the NFL change its playoff format? We asked around the league, and here's what we learned.",
-      "published": "Fri, 04 Dec 2026 16:56:08 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "'The Game Has Changed': QB Matthew Stafford Limiting Rams, 'Creative' Sean McVay",
-      "url": "https://www.foxsports.com/stories/nfl/colin-cowherd-los-angeles-rams-chiefs-loss-sean-mcvay",
-      "summary": "Colin Cowherd made the case for why Matthew Stafford is holding back Sean McVay and the Los Angeles Rams on \"The Herd.\"",
-      "published": "Fri, 04 Dec 2026 16:13:02 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "LA"
-      ]
-    },
-    {
-      "title": "Seahawks QB Drew Lock Reportedly Having Season-Ending Elbow Surgery",
-      "url": "https://www.foxsports.com/stories/nfl/seahawks-place-qb-drew-lock-on-ir-with-elbow-injury",
-      "summary": "The Seattle Seahawks will reportedly be without quarterback Drew Lock for the rest of the season due to an elbow injury.",
-      "published": "Fri, 04 Dec 2026 15:49:20 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "SEA"
-      ]
-    },
-    {
-      "title": "Titans Lose All-Pro Chimere Dike To Season-Ending Shoulder Surgery",
-      "url": "https://www.foxsports.com/stories/nfl/tennessee-titans-chimere-dike-injury-washington-commanders",
-      "summary": "Coach Robert Saleh said Friday that Tennessee Titans All-Pro kick returner Chimere Dike will have shoulder surgery and miss the remainder of the season.",
-      "published": "Fri, 04 Dec 2026 13:39:50 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "TEN"
-      ]
-    },
-    {
-      "title": "NFL, NFLPA Launch Investigation Into Eagles' Handling Of Jalen Hurts",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-and-players-union-launch-independent-investigation-into-handling-of-jalen-hurts-diagnosis",
-      "summary": "The NFL and the NFL Players Association are officially launching an independent investigation into the Eagles\u2019 handling of Jalen Hurts\u2019 blood clot diagnosis.",
-      "published": "Fri, 04 Dec 2026 12:34:16 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "PHI"
-      ]
-    },
-    {
-      "title": "2026-27 NFL Odds Week 13: Lines, Spreads, Results For All 14 Games",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games",
-      "summary": "Check out the odds for every NFL Week 13 game, beginning with Thursday' Chiefs-Rams tilt.",
-      "published": "Fri, 04 Dec 2026 10:47:43 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "Tom Brady Reacts To Viral Impersonation Of Wild Eagles-Cowboys Finish",
-      "url": "https://www.foxsports.com/stories/nfl/tom-brady-impersonation-reaction-eagles-cowboys-finish",
-      "summary": "FOX Sports' Tom Brady reacted to a viral impersonation of his screaming call to the end of the Eagles-Cowboys Thanksgiving thriller.",
-      "published": "Fri, 04 Dec 2026 10:47:01 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "PHI"
-      ]
-    },
-    {
-      "title": "2026-27 NFL Week 13 Expert Picks: Back Steelers To Struggle Against Texans",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-13-expert-picks-back-steelers-struggle-against-texans",
-      "summary": "Geoff Schwartz delivers his NFL best bets for Week 13, including taking the Texans against a deflated Steelers squad.",
-      "published": "Fri, 04 Dec 2026 10:36:35 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "HOU",
-        "PIT"
-      ]
-    },
-    {
-      "title": "Patrick Mahomes, K.C. Grind Out A W: 3 Takeaways From Chiefs' Victory Over Rams",
-      "url": "https://www.foxsports.com/stories/nfl/chiefs-rams-takeaways",
-      "summary": "It wasn't pretty, but Patrick Mahomes and the Chiefs got it done against the Rams. Here's what we learned.",
-      "published": "Thu, 03 Dec 2026 23:18:59 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "2027 NFL Mock Draft: Jeremiah Smith No. 1 Overall? Arch Manning A First-Rounder?",
-      "url": "https://www.foxsports.com/stories/nfl/2027-nfl-mock-draft-jeremiah-smith-no-1-overall-arch-manning-first-rounder",
-      "summary": "About a dozen teams will be in the market for a QB this offseason. But how many will address that need in the draft? Rob Rang offers his latest first-round projection.",
-      "published": "Thu, 03 Dec 2026 20:57:26 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": []
-    },
-    {
-      "title": "Tom Brady's Scariest NFL Playoff Teams: Which Non-Top 5 Teams To Be Wary Of",
-      "url": "https://www.foxsports.com/stories/nfl/tom-bradys-toughest-nfl-playoff-teams-chiefs-lions-vikings",
-      "summary": "Here are Tom Brady's scariest teams to face come January and the NFL playoffs.",
-      "published": "Thu, 03 Dec 2026 20:41:42 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "2027 NFL Draft No. 1 Pick Odds: Drew Mestemaker Closes Gap On Jeremiah Smith",
-      "url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-odds-no-1-pick",
-      "summary": "Drew Mestemaker is closing in on Jeremiah Smith. See the latest odds to go No. 1 in the 2027 NFL Draft.",
-      "published": "Thu, 03 Dec 2026 17:26:34 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "2026-27 NFL Week 13 Picks: Best Bets For Every Game \u2014 Will's Wagers",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-13-picks-best-bets-every-game-wills-wagers",
-      "summary": "Will Hill delivers his best bet for EVERY NFL Week 13 game. Dive in.",
-      "published": "Thu, 03 Dec 2026 16:37:00 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "2026 NFL Coach Of The Year Odds: John Harbaugh Gains Ground On Kyle Shanahan",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-coach-of-the-year-odds",
-      "summary": "John Harbaugh is gaining ground on Kyle Shanahan heading into Week 13. See the latest NFL Coach of the Year odds.",
-      "published": "Thu, 03 Dec 2026 15:42:15 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Suffering From Success? How Jaguars Coordinators Became 2 Coveted Head Coach Candidates",
-      "url": "https://www.foxsports.com/stories/nfl/jaguars-offensive-defensive-coordinator-grant-udinski-anthony-campanile-nfl-head-coach-candidates",
-      "summary": "The Jaguars have two hot head coach commodities in OC Grant Udinski and DC Anthony Campanile, but each took completely different paths in their rise to success.",
-      "published": "Thu, 03 Dec 2026 15:35:57 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "JAX"
-      ]
-    },
-    {
-      "title": "Broncos Reportedly Extend DB Ja'Quan McMillan On $52 Million Deal",
-      "url": "https://www.foxsports.com/stories/nfl/broncos-jaquan-mcmillian-extension-stats",
-      "summary": "The Denver Broncos have reportedly agreed to a four-year extension worth up to $52 million with nickel cornerback Ja'Quan McMillian.",
-      "published": "Thu, 03 Dec 2026 15:28:45 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": [
-        "DEN"
-      ]
-    },
-    {
-      "title": "Best NFL Betting Sites: Top Sportsbook Apps (2026)",
-      "url": "https://www.foxsports.com/stories/betting/best-nfl-betting-sites",
-      "summary": "Compare the best NFL betting sites for the 2026 season. See top sportsbooks, sign-up bonuses, and betting features to help you bet smarter this season.",
-      "published": "Thu, 03 Dec 2026 14:41:21 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": []
-    },
-    {
-      "title": "Former Eagles Star DeSean Jackson New Head Coach At Bethune-Cookman",
-      "url": "https://www.foxsports.com/stories/college-football/bethune-cookman-hires-desean-jackson-nfl-coaching-stats",
-      "summary": "Former Philadelphia Eagles star DeSean Jackson is the new head coach at Bethune-Cookman. Here's more on his next coaching venture.",
-      "published": "Thu, 03 Dec 2026 13:45:12 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "PHI"
-      ]
-    },
-    {
-      "title": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
-      "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain",
-      "summary": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
-      "published": "2026-12-04T22:47:12Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
-      "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-      "summary": "The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as questionable.",
-      "published": "2026-12-04T22:13:30Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "NYG",
-        "SF"
-      ]
-    },
-    {
-      "title": "Dolphins DE Chop Robinson hits stride in third year",
-      "url": "https://www.espn.com/nfl/story/_/id/50679283/dolphins-chop-robinson-improvement-pass-rusher",
-      "summary": "Great practice habits, dedication to his game have brought Chop Robinson to verge of stardom.",
-      "published": "2026-12-04T22:17:40Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "MIA"
-      ]
-    },
-    {
-      "title": "Jaguars' Parker Washington, Bhayshul Tuten out vs. Bears",
-      "url": "https://www.espn.com/nfl/story/_/id/50686678/jaguars-parker-washington-bhayshul-tuten-vs-bears",
-      "summary": "Jaguars WR Parker Washington and RB Bhayshul Tuten will not play against the Bears on Sunday as they miss their second consecutive game with injuries.",
-      "published": "2026-12-04T21:37:18Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CHI",
-        "JAX"
-      ]
-    },
-    {
-      "title": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
-      "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-      "summary": "49ers head coach Kyle Shanahan says QB Brock Purdy is \"good to go\" against the Giants after missing last week's game with an ankle injury.",
-      "published": "2026-12-04T22:00:24Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "NYG",
-        "SF"
-      ]
-    },
-    {
       "title": "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
       "url": "https://www.espn.com/nfl/story/_/id/50677030/san-francisco-49ers-red-zone-offense-shanahan-purdy-kittle",
       "summary": "The Niners have elite red zone efficiency, with the NFL's best scoring rates since at least 1978. What makes them so unstoppable inside the 20?",
-      "published": "2026-12-04T21:31:28Z",
+      "published": "2026-12-05T00:22:21Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -327,125 +35,31 @@
       ]
     },
     {
-      "title": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-      "summary": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
-      "published": "2026-12-04T21:01:49Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CIN",
-        "CLE"
-      ]
-    },
-    {
-      "title": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
-      "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
-      "summary": "The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
-      "published": "2026-12-04T20:50:47Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CHI",
-        "JAX"
-      ]
-    },
-    {
-      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "published": "2026-12-04T19:43:09Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "PIT"
-      ]
-    },
-    {
-      "title": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
-      "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
-      "summary": "Drew Lock is scheduled to undergo a season-ending elbow tendon repair next week, sources told ESPN and NFL Network, giving the quarterback a recovery time frame to throw before next season's OTAs.",
-      "published": "2026-12-04T20:14:58Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "SEA"
-      ]
-    },
-    {
-      "title": "Cowboys vs. Seahawks: Where to watch 'Monday Night Football'",
-      "url": "https://www.espn.com/nfl/story/_/id/50686026/cowboys-vs-seahawks-watch-monday-night-football-week-13",
-      "summary": "Here's what to know about the Week 13 matchup.",
-      "published": "2026-12-04T19:35:46Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
-      "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings",
-      "summary": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
-      "published": "2026-12-04T19:30:35Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Falcons' Michael Penix getting MRI on back, iffy vs. Lions",
-      "url": "https://www.espn.com/nfl/story/_/id/50686132/falcons-michael-penix-getting-mri-back-iffy-vs-lions",
-      "summary": "Falcons QB Michael Penix Jr. is getting an MRI for a \"back thing\" and is questionable for Sunday's game vs. Detroit. Andy Dalton will start if Penix can't go.",
-      "published": "2026-12-04T20:23:35Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "ATL",
-        "DET"
-      ]
-    },
-    {
-      "title": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
-      "url": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
-      "summary": "Cardinals coach Mike LaFleur said Friday that rookie quarterback Carson Beck will not play Sunday against the Eagles and that third-year quarterback Kedon Slovis will make his first career start.",
-      "published": "2026-12-04T18:55:12Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "ARI",
-        "PHI"
-      ]
-    },
-    {
-      "title": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
-      "url": "https://www.espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
-      "summary": "Chimere Dike, injured on a punt return last week against the Jaguars, will undergo shoulder surgery and miss the rest of the season, coach Robert Saleh said.",
-      "published": "2026-12-04T17:58:26Z",
-      "source": "ESPN NFL",
+      "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
+      "summary": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
+      "published": "Sat, 05 Dec 2026 01:36:44 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
       "teams": [
         "JAX",
-        "TEN"
+        "NYG",
+        "SF"
+      ]
+    },
+    {
+      "title": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
+      "url": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/",
+      "summary": "The Bengals operated with an abundance of caution after the team's transition to practicing outdoors to indoors.",
+      "published": "Fri, 04 Dec 2026 22:39:01 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "CIN"
       ]
     },
     {
@@ -838,31 +452,6 @@
         "NYG",
         "SF"
       ]
-    },
-    {
-      "title": "It wouldn't shock me if ... for NFL Week 13: Sam Darnold bounces back in big way vs. Cowboys",
-      "url": "https://www.cbssports.com/nfl/news/it-wouldnt-shock-me-if-nfl-week-13-sam-darnold-bounces-back/",
-      "summary": "Our five bold calls for Week 13 include more struggles for Chiefs' kicking game and a sluggish showing from Joe Burrow",
-      "published": "Thu, 03 Dec 2026 13:00:35 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "KC"
-      ]
-    },
-    {
-      "title": "2026 NFL MVP chase: Jahmyr Gibbs looking to make history in more ways than one",
-      "url": "https://www.cbssports.com/nfl/news/2026-nfl-mvp-chase-jahmyr-gibbs-looking-to-make-history-in-more-ways-than-one/",
-      "summary": "Gibbs has a chance to have an historic season that could disrupt the MVP norm",
-      "published": "Thu, 03 Dec 2026 12:15:27 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
     }
   ],
   "reporters": []
