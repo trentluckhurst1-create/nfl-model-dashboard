@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-05T12:57:46.674665+00:00",
-  "checked_at_utc": "2026-12-05T12:57:46.674665+00:00",
+  "updated_at_utc": "2026-12-05T21:14:02.748790+00:00",
+  "checked_at_utc": "2026-12-05T21:14:02.748790+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 6,
+      "items": 5,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
@@ -15,11 +15,48 @@
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 14,
+      "items": 16,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
+    {
+      "title": "Bill Belichick Reportedly Drawing NFL Interest; What Teams Could Hire UNC Coach?",
+      "url": "https://www.foxsports.com/stories/nfl/bill-belichick-nfl-coaching-rumors-north-carolina",
+      "summary": "Could Bill Belichick return to the NFL? A recent report mentions that the North Carolina head coach is drawing interest from the pros.",
+      "published": "Sat, 05 Dec 2026 11:16:24 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "What To Know About Jaguars Reportedly Extending Star Safety Jessie Bates III",
+      "url": "https://www.foxsports.com/stories/nfl/jaguars-jessie-bates-iii-extension-jacksonville-trades",
+      "summary": "The Jacksonville Jaguars have reportedly extended recently acquired safety and one-time Pro Bowler Jessie Bates III on a $66 million deal.",
+      "published": "Sat, 05 Dec 2026 10:27:48 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "JAX"
+      ]
+    },
+    {
+      "title": "Browns QB Deshaun Watson's Knee Surgery Reportedly Puts Him Out For 2027",
+      "url": "https://www.foxsports.com/stories/nfl/cleveland-browns-deshaun-watson-injury-shedeur-sanders",
+      "summary": "Browns quarterback Deshaun Watson suffered a knee injury that could end his 2026 season and keep him off the field in 2027.",
+      "published": "Sat, 05 Dec 2026 09:48:27 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "CLE"
+      ]
+    },
     {
       "title": "Brock Purdy, Cam Skattebo Injury Updates Ahead Of 49ers, Giants Matchup",
       "url": "https://www.foxsports.com/stories/nfl/brock-purdy-cleared-to-play-for-the-49ers-rb-cam-skattebo-is-out-for-the-giants",
@@ -190,90 +227,220 @@
       "teams": []
     },
     {
-      "title": "2027 NFL Draft No. 1 Pick Odds: Drew Mestemaker Closes Gap On Jeremiah Smith",
-      "url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-odds-no-1-pick",
-      "summary": "Drew Mestemaker is closing in on Jeremiah Smith. See the latest odds to go No. 1 in the 2027 NFL Draft.",
-      "published": "Thu, 03 Dec 2026 17:26:34 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-      "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
-      "summary": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
-      "published": "2026-12-05T11:34:34Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CIN",
-        "CLE"
-      ]
-    },
-    {
-      "title": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
-      "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch",
-      "summary": "Playoff-hopeful Carolina needs to find a complement for its do-it-all playmaker in the backfield.",
-      "published": "2026-12-05T11:41:31Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR"
-      ]
-    },
-    {
-      "title": "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'",
-      "url": "https://www.espn.com/nfl/story/_/id/50675566/las-vegas-raiders-gm-john-spytek-daughter-cause-cleats",
-      "summary": "The Las Vegas front office member and his family have been raising awareness for a cause that hits home.",
-      "published": "2026-12-05T11:00:03Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "LV"
-      ]
-    },
-    {
-      "title": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
-      "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
-      "summary": "The NFL's newest running back rivalry is reminiscent of one of the classics: Barry Sanders vs. Emmitt Smith. And the Hall of Fame RBs agree.",
-      "published": "2026-12-05T11:00:08Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Bengals' Joe Burrow navigates ankle injury like wily vet",
-      "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle",
-      "summary": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
-      "published": "2026-12-05T11:00:10Z",
+      "title": "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
+      "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
+      "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
+      "published": "2026-12-05T21:03:13Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
       "teams": [
-        "CIN"
+        "SEA"
       ]
     },
     {
-      "title": "Igbinosun has been one of NFL's best since giving up game-winner vs. Patriots",
-      "url": "https://www.espn.com/nfl/story/_/id/50677208/bills-rookie-cb-davison-igbinosun-thriving",
-      "summary": "Buffalo's second-round pick has used a short memory to help him earn the starting nod and improve over the season.",
-      "published": "2026-12-05T11:00:02Z",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-05T20:17:43Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CHI",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+      "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+      "published": "2026-12-05T20:15:37Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "NO"
+      ]
+    },
+    {
+      "title": "Patriots activate WR Romeo Doubs (scapula) from IR",
+      "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+      "summary": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+      "published": "2026-12-05T21:06:45Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "BUF",
+        "NE"
+      ]
+    },
+    {
+      "title": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
+      "summary": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
+      "published": "2026-12-05T18:49:56Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "qb",
       "teams": [
+        "LAC",
+        "TB"
+      ]
+    },
+    {
+      "title": "NFL week 13 anytime TD best bets: Tony Pollard will score during Tennessee's tornado watch",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-anytime-td-best-bets-tony-pollard-will-score-during-tennessees-tornado-watch/",
+      "summary": "Plus-money value on Kyle Monangai and Nico Collins headlines a five-pick slate featuring stormy weather angles and red-zone workhorses",
+      "published": "Sat, 05 Dec 2026 20:30:52 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "NFL Week 13 picks: Our experts face off on Jaguars vs. Bears, 49ers vs. Giants, and more",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-picks-experts-chiefs-rams-jaguars-browns-49ers-giants/",
+      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
+      "published": "Sat, 05 Dec 2026 18:38:11 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CHI",
+        "JAX",
+        "NYG",
+        "SF"
+      ]
+    },
+    {
+      "title": "Week 13 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Sunday, Dec. 6",
+      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-sunday-dec-6/",
+      "summary": "Top Week 13 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "published": "Sat, 05 Dec 2026 18:06:32 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Is Brock Purdy playing vs. Giants: 49ers QB doesn't travel with team due to personal reasons",
+      "url": "https://www.cbssports.com/nfl/news/is-brock-purdy-playing-vs-giants-49ers-qb-game-status-update/",
+      "summary": "Purdy's wife is expected to give birth soon, which is why he stayed behind",
+      "published": "Sat, 05 Dec 2026 17:39:06 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "NYG",
+        "SF"
+      ]
+    },
+    {
+      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Jaguars-Bears, 49ers-Giants",
+      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-lines-odds-spreads-totals/",
+      "summary": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
+      "published": "Sat, 05 Dec 2026 17:12:37 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CHI",
+        "CIN",
+        "CLE",
+        "DAL",
+        "HOU",
+        "JAX",
+        "NYG",
+        "PIT",
+        "SEA",
+        "SF"
+      ]
+    },
+    {
+      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 13 matchups",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sunday-nfl-week-13-matchups/",
+      "summary": "Back road favorites Detroit and Washington, take Minnesota to roll at home and get value on Bijan Robinson and Josh Jacobs",
+      "published": "Sat, 05 Dec 2026 16:48:00 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "NFL teams have reportedly expressed interest in Bill Belichick: Where former Pats HC could land",
+      "url": "https://www.cbssports.com/nfl/news/nfl-teams-have-expressed-interest-bill-belichick-landing-spots-cowboys-jets-titans/",
+      "summary": "Belichick hasn't been in the NFL since the 2023 season, but could make a return in 2027",
+      "published": "Sat, 05 Dec 2026 16:34:52 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Most important Week 13 NFL matchups for playoff picture: Texans face another must-win, Rams in big spot",
+      "url": "https://www.cbssports.com/nfl/news/important-week-13-nfl-matchups-playoff-picture-texans-rams/",
+      "summary": "Week 13 features several crucial matchups, none more important than Steelers-Texans",
+      "published": "Sat, 05 Dec 2026 15:09:08 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU",
+        "LA",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Week 13 underrated games: 3 under-the-radar games with playoff implications on the line",
+      "url": "https://www.cbssports.com/nfl/news/week-13-underrated-games-playoff-implications-49ers-giants-steelers-texans/",
+      "summary": "A look at three games to keep up with this weekend",
+      "published": "Sat, 05 Dec 2026 14:15:36 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Steelers vs. Texans: Predicting which team will win pivotal AFC showdown with playoffs looming",
+      "url": "https://www.cbssports.com/nfl/news/steelers-vs-texans-preview-how-to-watch-odds-prediction/",
+      "summary": "How to watch and a full preview ahead of the Week 13 matchup",
+      "published": "Sat, 05 Dec 2026 13:24:30 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Patriots vs. Bills: How to watch AFC East matchup as Buffalo looks to even the score",
+      "url": "https://www.cbssports.com/nfl/news/patriots-vs-bills-how-to-watch-odds-spread-prediction-preview/",
+      "summary": "Everything you need to know to catch the game",
+      "published": "Sat, 05 Dec 2026 13:14:28 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
         "NE"
       ]
     },
@@ -368,39 +535,6 @@
       "category": "qb",
       "teams": [
         "PIT"
-      ]
-    },
-    {
-      "title": "NFL odds, picks: Brinson's best bets, player props, anytime TD scorers for Sunday NFL Week 13 matchups",
-      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-best-bets-player-props-anytime-td-scorers-for-sunday-nfl-week-13-matchups/",
-      "summary": "Back road favorites Detroit and Washington, take Minnesota to roll at home and get value on Bijan Robinson and Josh Jacobs",
-      "published": "Fri, 04 Dec 2026 16:02:31 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Bengals-Browns, Jaguars-Bears, 49ers-Giants",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-lines-odds-totals-spreads/",
-      "summary": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
-      "published": "Fri, 04 Dec 2026 15:55:27 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "CIN",
-        "CLE",
-        "DAL",
-        "HOU",
-        "JAX",
-        "NYG",
-        "PIT",
-        "SEA",
-        "SF"
       ]
     },
     {
@@ -565,135 +699,6 @@
       "category": "game",
       "teams": [
         "DEN"
-      ]
-    },
-    {
-      "title": "Five impressive coordinators who could become first-time coaches: Brad Idzik leading Panthers' offensive leap",
-      "url": "https://www.cbssports.com/nfl/news/five-impressive-coordinators-first-time-coaches-brad-idzik-panthers-offensive-leap/",
-      "summary": "Hiring teams are always after the next hotshot coordinator",
-      "published": "Thu, 03 Dec 2026 19:38:47 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR"
-      ]
-    },
-    {
-      "title": "Pick Six: Chiefs-Rams predictions for Thursday night, plus NFL Week 13 picks and playoff projections",
-      "url": "https://www.cbssports.com/nfl/news/pick-six-chiefs-rams-predictions-thursday-night-plus-nfl-week-13-picks-playoff-projections/",
-      "summary": "Here's everything you need to know about the NFL for Dec. 3",
-      "published": "Thu, 03 Dec 2026 19:17:42 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "Will Joey Porter Jr. have to shadow Jaxon Smith-Njigba to keep Cowboys' playoff hopes alive?",
-      "url": "https://www.cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes/",
-      "summary": "Porter Jr. hasn't chased down an individual wide receiver this season in Dallas, but the NFL's best wide receiver might demand it",
-      "published": "Thu, 03 Dec 2026 23:33:44 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL"
-      ]
-    },
-    {
-      "title": "These four NFL teams can be eliminated from the playoff race in Week 13: Ranking who will be knocked out first",
-      "url": "https://www.cbssports.com/nfl/news/four-nfl-teams-can-be-eliminated-from-playoff-race-week-13/",
-      "summary": "Arizona tops the list despite having more wins than the Chargers, Dolphins and Titans, as a simple loss to the Eagles would seal the Cardinals' postseason fate",
-      "published": "Thu, 03 Dec 2026 17:42:07 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "ARI",
-        "LAC",
-        "MIA",
-        "PHI",
-        "TEN"
-      ]
-    },
-    {
-      "title": "Rams vs. Chiefs odds, picks, prediction: NFL Week 13 best bets, player props for Thursday Night Football",
-      "url": "https://www.cbssports.com/betting/news/rams-vs-chiefs-odds-picks-prediction-nfl-week-13-best-bets-player-props-for-thursday-night-football/",
-      "summary": "Will Brinson breaks down his top value plays for Rams vs. Chiefs on Thursday Night Football, including a lean on the total and anytime touchdown scorers",
-      "published": "Thu, 03 Dec 2026 17:15:43 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "Giants' Kayvon Thibodeaux says 49ers' Kyle Juszczyk put target on his back by complaining about trash talk",
-      "url": "https://www.cbssports.com/nfl/news/giants-kayvon-thibodeaux-49ers-kyle-juszczyk-target-on-back-complaining-trash-talk-nick-emmanwori/",
-      "summary": "Thibodeaux says Juszczyk violated a 'code.' Now, players know how to get under his skin",
-      "published": "Thu, 03 Dec 2026 16:02:50 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "NYG",
-        "SF"
-      ]
-    },
-    {
-      "title": "Most important Week 13 NFL matchups for playoff picture: Texans face another must-win, Rams in big spot",
-      "url": "https://www.cbssports.com/nfl/news/important-week-13-nfl-matchups-playoff-picture-texans-rams/",
-      "summary": "Week 13 features several crucial matchups, none more important than Steelers-Texans",
-      "published": "Thu, 03 Dec 2026 14:30:58 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "HOU",
-        "LA",
-        "PIT"
-      ]
-    },
-    {
-      "title": "Mahomes vs. Stafford in NFL Week 13; LeBron heats up from deep; Miami wins National Signing Day",
-      "url": "https://www.cbssports.com/nfl/news/mahomes-stafford-nfl-lebron-nba-miami-national-signing-day/",
-      "summary": "Plus, the Pelicans agree to a late-night NBA trade with the Suns",
-      "published": "Thu, 03 Dec 2026 23:37:00 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": []
-    },
-    {
-      "title": "NFL Week 13 picks: Our experts face off on Chiefs vs. Rams, Jaguars vs. Browns, 49ers vs. Giants, and more",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-picks-experts-chiefs-rams-jaguars-browns-49ers-giants/",
-      "summary": "CBS Sports writers Jordan Dajani and Jared Dubin predict this weekend's top games",
-      "published": "Thu, 03 Dec 2026 13:43:55 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CLE",
-        "JAX",
-        "KC",
-        "LA",
-        "NYG",
-        "SF"
       ]
     }
   ],
