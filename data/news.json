@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-06T02:25:39.901464+00:00",
-  "checked_at_utc": "2026-12-06T02:25:39.901464+00:00",
+  "updated_at_utc": "2026-12-06T10:43:39.373127+00:00",
+  "checked_at_utc": "2026-12-06T10:44:04.569030+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 1,
+      "items": 7,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
@@ -14,230 +14,26 @@
       "items": 30
     },
     "FOX Sports NFL": {
-      "ok": true,
-      "items": 17,
+      "ok": false,
+      "items": 0,
+      "error": "ReadTimeout",
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
     {
-      "title": "Seahawks Rookie RB Jadarian Price Reportedly Suffers Devastating Injury",
-      "url": "https://www.foxsports.com/stories/nfl/jadarian-price-injury-news-seahawks-running-backs",
-      "summary": "Seattle Seahawks rookie running back Jadarian Price reportedly tore his ACL in practice Thursday and will miss the rest of the season.",
-      "published": "Sat, 05 Dec 2026 16:27:19 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "SEA"
-      ]
-    },
-    {
-      "title": "Bill Belichick Reportedly Drawing NFL Interest; What Teams Could Hire UNC Coach?",
-      "url": "https://www.foxsports.com/stories/nfl/bill-belichick-nfl-coaching-rumors-north-carolina",
-      "summary": "Could Bill Belichick return to the NFL? A recent report mentions that the North Carolina head coach is drawing interest from the pros.",
-      "published": "Sat, 05 Dec 2026 11:16:24 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "What To Know About Jaguars Reportedly Extending Star Safety Jessie Bates III",
-      "url": "https://www.foxsports.com/stories/nfl/jaguars-jessie-bates-iii-extension-jacksonville-trades",
-      "summary": "The Jacksonville Jaguars have reportedly extended recently acquired safety and one-time Pro Bowler Jessie Bates III on a $66 million deal.",
-      "published": "Sat, 05 Dec 2026 10:27:48 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "JAX"
-      ]
-    },
-    {
-      "title": "Browns QB Deshaun Watson's Knee Surgery Reportedly Puts Him Out For 2027",
-      "url": "https://www.foxsports.com/stories/nfl/cleveland-browns-deshaun-watson-injury-shedeur-sanders",
-      "summary": "Browns quarterback Deshaun Watson suffered a knee injury that could end his 2026 season and keep him off the field in 2027.",
-      "published": "Sat, 05 Dec 2026 09:48:27 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CLE"
-      ]
-    },
-    {
-      "title": "Brock Purdy, Cam Skattebo Injury Updates Ahead Of 49ers, Giants Matchup",
-      "url": "https://www.foxsports.com/stories/nfl/brock-purdy-cleared-to-play-for-the-49ers-rb-cam-skattebo-is-out-for-the-giants",
-      "summary": "Status for San Francisco 49ers quarterback Brock Purdy and New York Giants running back Cameron Skattebo ahead of Sunday's matchup.",
-      "published": "Fri, 04 Dec 2026 19:35:34 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "NYG",
-        "SF"
-      ]
-    },
-    {
-      "title": "2026 NFL, CFB Odds: Best Bets For UCLA-Indiana, Jaguars-Bears",
-      "url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfb-odds-best-bets-ucla-indiana-jaguars-bears",
-      "summary": "Find out how Sammy P is wagering on this weekend's slate of games, including the huge Big Ten showdown between UCLA and Indiana.",
-      "published": "Fri, 04 Dec 2026 18:56:43 -0500",
-      "source": "FOX Sports NFL",
+      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-06T02:28:13Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
         "CHI",
-        "JAX"
-      ]
-    },
-    {
-      "title": "Will NFL Reformat Playoffs? Is An 18-Game Schedule On The Horizon? Execs Weigh In",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-reformat-playoffs-18-game-schedule",
-      "summary": "Will the NFL change its playoff format? We asked around the league, and here's what we learned.",
-      "published": "Fri, 04 Dec 2026 16:56:08 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "'The Game Has Changed': QB Matthew Stafford Limiting Rams, 'Creative' Sean McVay",
-      "url": "https://www.foxsports.com/stories/nfl/colin-cowherd-los-angeles-rams-chiefs-loss-sean-mcvay",
-      "summary": "Colin Cowherd made the case for why Matthew Stafford is holding back Sean McVay and the Los Angeles Rams on \"The Herd.\"",
-      "published": "Fri, 04 Dec 2026 16:13:02 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "LA"
-      ]
-    },
-    {
-      "title": "Seahawks QB Drew Lock Reportedly Having Season-Ending Elbow Surgery",
-      "url": "https://www.foxsports.com/stories/nfl/seahawks-place-qb-drew-lock-on-ir-with-elbow-injury",
-      "summary": "The Seattle Seahawks will reportedly be without quarterback Drew Lock for the rest of the season due to an elbow injury.",
-      "published": "Fri, 04 Dec 2026 15:49:20 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "SEA"
-      ]
-    },
-    {
-      "title": "Titans Lose All-Pro Chimere Dike To Season-Ending Shoulder Surgery",
-      "url": "https://www.foxsports.com/stories/nfl/tennessee-titans-chimere-dike-injury-washington-commanders",
-      "summary": "Coach Robert Saleh said Friday that Tennessee Titans All-Pro kick returner Chimere Dike will have shoulder surgery and miss the remainder of the season.",
-      "published": "Fri, 04 Dec 2026 13:39:50 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "TEN"
-      ]
-    },
-    {
-      "title": "NFL, NFLPA Launch Investigation Into Eagles' Handling Of Jalen Hurts",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-and-players-union-launch-independent-investigation-into-handling-of-jalen-hurts-diagnosis",
-      "summary": "The NFL and the NFL Players Association are officially launching an independent investigation into the Eagles\u2019 handling of Jalen Hurts\u2019 blood clot diagnosis.",
-      "published": "Fri, 04 Dec 2026 12:34:16 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "PHI"
-      ]
-    },
-    {
-      "title": "2026-27 NFL Odds Week 13: Lines, Spreads, Results For All 14 Games",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games",
-      "summary": "Check out the odds for every NFL Week 13 game, beginning with Thursday' Chiefs-Rams tilt.",
-      "published": "Fri, 04 Dec 2026 10:47:43 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "Tom Brady Reacts To Viral Impersonation Of Wild Eagles-Cowboys Finish",
-      "url": "https://www.foxsports.com/stories/nfl/tom-brady-impersonation-reaction-eagles-cowboys-finish",
-      "summary": "FOX Sports' Tom Brady reacted to a viral impersonation of his screaming call to the end of the Eagles-Cowboys Thanksgiving thriller.",
-      "published": "Fri, 04 Dec 2026 10:47:01 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "PHI"
-      ]
-    },
-    {
-      "title": "2026-27 NFL Week 13 Expert Picks: Back Steelers To Struggle Against Texans",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-13-expert-picks-back-steelers-struggle-against-texans",
-      "summary": "Geoff Schwartz delivers his NFL best bets for Week 13, including taking the Texans against a deflated Steelers squad.",
-      "published": "Fri, 04 Dec 2026 10:36:35 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "HOU",
         "PIT"
       ]
-    },
-    {
-      "title": "Patrick Mahomes, K.C. Grind Out A W: 3 Takeaways From Chiefs' Victory Over Rams",
-      "url": "https://www.foxsports.com/stories/nfl/chiefs-rams-takeaways",
-      "summary": "It wasn't pretty, but Patrick Mahomes and the Chiefs got it done against the Rams. Here's what we learned.",
-      "published": "Thu, 03 Dec 2026 23:18:59 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "KC",
-        "LA"
-      ]
-    },
-    {
-      "title": "2027 NFL Mock Draft: Jeremiah Smith No. 1 Overall? Arch Manning A First-Rounder?",
-      "url": "https://www.foxsports.com/stories/nfl/2027-nfl-mock-draft-jeremiah-smith-no-1-overall-arch-manning-first-rounder",
-      "summary": "About a dozen teams will be in the market for a QB this offseason. But how many will address that need in the draft? Rob Rang offers his latest first-round projection.",
-      "published": "Thu, 03 Dec 2026 20:57:26 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": []
-    },
-    {
-      "title": "Tom Brady's Scariest NFL Playoff Teams: Which Non-Top 5 Teams To Be Wary Of",
-      "url": "https://www.foxsports.com/stories/nfl/tom-bradys-toughest-nfl-playoff-teams-chiefs-lions-vikings",
-      "summary": "Here are Tom Brady's scariest teams to face come January and the NFL playoffs.",
-      "published": "Thu, 03 Dec 2026 20:41:42 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
     },
     {
       "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
@@ -251,6 +47,73 @@
       "teams": [
         "NYG",
         "SF"
+      ]
+    },
+    {
+      "title": "Seahawks rookie RB Price to miss rest of season after tearing ACL in practice",
+      "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
+      "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after suffering what head coach Mike Macdonald called a fluke injury to an ACL in practice.",
+      "published": "2026-12-06T01:08:04Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA"
+      ]
+    },
+    {
+      "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
+      "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
+      "published": "2026-12-06T02:48:14Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "NO"
+      ]
+    },
+    {
+      "title": "Patriots activate WR Romeo Doubs (scapula) from IR",
+      "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
+      "summary": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
+      "published": "2026-12-05T21:26:27Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "BUF",
+        "NE"
+      ]
+    },
+    {
+      "title": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
+      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
+      "summary": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
+      "published": "2026-12-05T18:49:56Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "LAC",
+        "TB"
+      ]
+    },
+    {
+      "title": "Sources: Commanders not adding Brandon Aiyuk off practice squad",
+      "url": "https://www.espn.com/nfl/story/_/id/50693361/sources-commanders-not-adding-brandon-aiyuk-practice-squad",
+      "summary": "Commanders wide receiver Brandon Aiyuk won't be signed off the practice squad in time for Sunday's game at Tennessee, sources told ESPN's Adam Schefter.",
+      "published": "2026-12-05T21:02:16Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "WAS"
       ]
     },
     {
