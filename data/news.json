@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-05T21:14:02.748790+00:00",
-  "checked_at_utc": "2026-12-05T21:14:02.748790+00:00",
+  "updated_at_utc": "2026-12-06T02:25:39.901464+00:00",
+  "checked_at_utc": "2026-12-06T02:25:39.901464+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 5,
+      "items": 1,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
@@ -15,11 +15,24 @@
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 16,
+      "items": 17,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
+    {
+      "title": "Seahawks Rookie RB Jadarian Price Reportedly Suffers Devastating Injury",
+      "url": "https://www.foxsports.com/stories/nfl/jadarian-price-injury-news-seahawks-running-backs",
+      "summary": "Seattle Seahawks rookie running back Jadarian Price reportedly tore his ACL in practice Thursday and will miss the rest of the season.",
+      "published": "Sat, 05 Dec 2026 16:27:19 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA"
+      ]
+    },
     {
       "title": "Bill Belichick Reportedly Drawing NFL Interest; What Teams Could Hire UNC Coach?",
       "url": "https://www.foxsports.com/stories/nfl/bill-belichick-nfl-coaching-rumors-north-carolina",
@@ -227,11 +240,39 @@
       "teams": []
     },
     {
-      "title": "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-      "url": "https://www.espn.com/nfl/story/_/id/50694733/source-seahawks-rookie-rb-jadarian-price-torn-acl",
-      "summary": "Seahawks rookie running back Jadarian Price will miss the rest of the season after he suffered a torn ACL in practice Thursday, a source confirmed to ESPN.",
-      "published": "2026-12-05T21:03:13Z",
+      "title": "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+      "url": "https://www.espn.com/nfl/story/_/id/50697464/49ers-purdy-arrives-new-jersey-play-sun-vs-giants",
+      "summary": "Brock Purdy, listed as questionable for Sunday's game against the Giants as he awaited the birth of his second child, has arrived in N.J. and is set to play.",
+      "published": "2026-12-06T01:29:16Z",
       "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "NYG",
+        "SF"
+      ]
+    },
+    {
+      "title": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
+      "url": "https://www.cbssports.com/nfl/news/nfl-fines-saints-qb-tyler-shough-delaying-game-injury-bengals/",
+      "summary": "Shough hurt his shoulder in Week 12, and the NFL claims he took a knee to delay the game instead of leaving the field",
+      "published": "Sat, 05 Dec 2026 21:29:00 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "CIN",
+        "NO"
+      ]
+    },
+    {
+      "title": "Seahawks RB Jadarian Price suffers season-ending injury in practice, per report",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/",
+      "summary": "Price was drafted No. 32 overall in April's draft",
+      "published": "Sat, 05 Dec 2026 21:14:14 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
@@ -240,65 +281,10 @@
       ]
     },
     {
-      "title": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "published": "2026-12-05T20:17:43Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "PIT"
-      ]
-    },
-    {
-      "title": "Sources: QB Shough fined $50K for taking knee, not leaving field after injury",
-      "url": "https://www.espn.com/nfl/story/_/id/50693489/sources-saints-shough-fined-50k-attempt-delay-game",
-      "summary": "Saints quarterback Tyler Shough was fined $50,000 by the NFL this week for taking a knee instead of leaving the playing field after injuring his shoulder in what the league determined was an attempt to delay the game, according to sources.",
-      "published": "2026-12-05T20:15:37Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "NO"
-      ]
-    },
-    {
-      "title": "Patriots activate WR Romeo Doubs (scapula) from IR",
-      "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
-      "summary": "The Patriots have activated wide receiver Romeo Doubs from injured reserve ahead of Sunday's showdown against the Bills.",
-      "published": "2026-12-05T21:06:45Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "BUF",
-        "NE"
-      ]
-    },
-    {
-      "title": "Sources: Chargers QB Justin Herbert ready for return, to start vs. Buccaneers",
-      "url": "https://www.espn.com/nfl/story/_/id/50693557/sources-chargers-qb-herbert-return-buccaneers",
-      "summary": "Chargers quarterback Justin Herbert will start Sunday's game against the Buccaneers, sources told ESPN and NFL Network.",
-      "published": "2026-12-05T18:49:56Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "LAC",
-        "TB"
-      ]
-    },
-    {
       "title": "NFL week 13 anytime TD best bets: Tony Pollard will score during Tennessee's tornado watch",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-anytime-td-best-bets-tony-pollard-will-score-during-tennessees-tornado-watch/",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-anytime-td-best-bets-titans-tony-pollard-bears-packers/",
       "summary": "Plus-money value on Kyle Monangai and Nico Collins headlines a five-pick slate featuring stormy weather angles and red-zone workhorses",
-      "published": "Sat, 05 Dec 2026 20:30:52 +0000",
+      "published": "Sat, 05 Dec 2026 21:15:11 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -322,17 +308,6 @@
       ]
     },
     {
-      "title": "Week 13 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Sunday, Dec. 6",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-sunday-dec-6/",
-      "summary": "Top Week 13 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "published": "Sat, 05 Dec 2026 18:06:32 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
       "title": "Is Brock Purdy playing vs. Giants: 49ers QB doesn't travel with team due to personal reasons",
       "url": "https://www.cbssports.com/nfl/news/is-brock-purdy-playing-vs-giants-49ers-qb-game-status-update/",
       "summary": "Purdy's wife is expected to give birth soon, which is why he stayed behind",
@@ -343,28 +318,6 @@
       "category": "qb",
       "teams": [
         "NYG",
-        "SF"
-      ]
-    },
-    {
-      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Jaguars-Bears, 49ers-Giants",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-lines-odds-spreads-totals/",
-      "summary": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
-      "published": "Sat, 05 Dec 2026 17:12:37 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "CIN",
-        "CLE",
-        "DAL",
-        "HOU",
-        "JAX",
-        "NYG",
-        "PIT",
-        "SEA",
         "SF"
       ]
     },
