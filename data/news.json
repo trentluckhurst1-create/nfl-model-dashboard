@@ -1,153 +1,281 @@
 {
-  "updated_at_utc": "2026-12-07T09:42:41.285729+00:00",
-  "checked_at_utc": "2026-12-07T09:42:41.285729+00:00",
+  "updated_at_utc": "2026-12-07T23:20:49.839374+00:00",
+  "checked_at_utc": "2026-12-07T23:21:15.007572+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 8,
+      "items": 10,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 23
+      "items": 28
     },
     "FOX Sports NFL": {
-      "ok": true,
-      "items": 10,
+      "ok": false,
+      "items": 0,
+      "error": "ReadTimeout",
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
     {
-      "title": "NFL Shakeout Week 13: Brock Purdy Surges Past Joe Burrow In MVP Race",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-shakeout-week-13-brock-purdy-surges-past-joe-burrow-mvp-race",
-      "summary": "There's a new front-runner for league MVP. The Bears are scary again. The AFC is wide open. Here are Ralph Vacchiano's top takeaways from Week 13.",
-      "published": "Mon, 07 Dec 2026 00:40:29 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
+      "summary": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
+      "published": "2026-12-07T23:17:21Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "game",
+      "category": "injury",
       "teams": [
-        "CHI"
+        "CHI",
+        "JAX"
       ]
     },
     {
-      "title": "Overreaction Monday: Shedeur Sanders Is The Real Deal? Time For Bills To Panic?",
-      "url": "https://www.foxsports.com/stories/nfl/overreaction-monday-shedeur-sanders-browns-josh-allen-bills-bears-49ers-justin-jefferson-vikings",
-      "summary": "Are the Browns playoff-bound with Shedeur Sanders? Do the Bills need to panic? We react to Sunday's top storylines.",
-      "published": "Mon, 07 Dec 2026 00:16:46 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "BUF",
-        "CLE"
-      ]
-    },
-    {
-      "title": "Mason Rudolph Wins Again: 3 Takeaways From The Steelers' Win Over the Texans",
-      "url": "https://www.foxsports.com/stories/nfl/houston-texans-vs-pittsburgh-steelers-takeaways-nfl-sunday-december-6-2026",
-      "summary": "Mason Rudolph is 2-0 this season as the Steelers' starting QB. Here are Steven Ruiz's takeaways from their win over the Texans.",
-      "published": "Mon, 07 Dec 2026 00:05:40 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "HOU",
-        "PIT"
-      ]
-    },
-    {
-      "title": "NFL Week 13 Defining Stats: Purdy Keeps Rolling; Tate Sets Rookie Record",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-week-12-defining-stats-historic-comebacks-highlight-holiday-week",
-      "summary": "The numbers behind Brock Purdy\u2019s unreal stretch, Carnell Tate\u2019s historic first half and the other stats that defined NFL Week 13.",
-      "published": "Sun, 06 Dec 2026 23:43:02 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "published": "2026-12-07T22:32:10Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": []
     },
     {
-      "title": "2026-27 Super Bowl Odds: 49ers Pull Ahead, Bills Slip After Loss To Patriots",
-      "url": "https://www.foxsports.com/stories/nfl/2026-super-bowl-odds",
-      "summary": "San Francisco is the clear favorite after Buffalo's loss in New England. See how else climbed and fell.",
-      "published": "Sun, 06 Dec 2026 23:19:53 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
+      "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
+      "summary": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
+      "published": "2026-12-07T23:16:01Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "game",
+      "category": "qb",
       "teams": [
-        "BUF",
-        "NE",
-        "SF"
+        "PHI"
       ]
     },
     {
-      "title": "2026-27 NFL Odds Week 14: Lines, Spreads, Results For All 15 Games",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-odds-week-14-lines-spreads-results-all-15-games",
-      "summary": "Check out the odds for all 15 NFL Week 14 games, including Vikings-Patriots on Thursday.",
-      "published": "Sun, 06 Dec 2026 22:11:34 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "MIN",
-        "NE"
-      ]
-    },
-    {
-      "title": "Browns LB Carson Schwesinger Suffers Season-Ending Leg Fractures",
-      "url": "https://www.foxsports.com/stories/nfl/browns-announce-season-ending-tibia-fibula-fractures-lb-carson-schwesinger",
-      "summary": "Head coach Todd Monken announced after the game that second-year linebacker Carson Schwesinger suffered a season-ending leg injury.",
-      "published": "Sun, 06 Dec 2026 17:54:56 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
+      "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
+      "summary": "The MRI on Commanders QB Jayden Daniels' injured ankle came back clean, and the plan is for him to practice this week and prepare to play vs. the Texans.",
+      "published": "2026-12-07T20:49:53Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
       "teams": [
-        "CLE"
+        "HOU",
+        "WAS"
       ]
     },
     {
-      "title": "Brock Purdy Caps Memorable Weekend With LFG-Winning Performance In 49ers' Win",
-      "url": "https://www.foxsports.com/stories/nfl/brock-purdy-caps-memorable-weekend-lfg-winning-performance-49ers-win",
-      "summary": "Brock Purdy was named Tom Brady's LFG Player of the Game after leading the 49ers to a 33-23 win over the New York Giants at MetLife Stadium to keep them atop the NFC standings.",
-      "published": "Sun, 06 Dec 2026 17:46:30 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Justin Tucker likely to remain Chiefs' kicker, Andy Reid says",
+      "url": "https://www.espn.com/nfl/story/_/id/50715994/justin-tucker-likely-remain-chiefs-kicker-andy-reid-says",
+      "summary": "Chiefs coach Andy Reid said Monday \"there's a good chance\" kicker Justin Tucker will continue to handle the kicking duties for Sunday's game against the Bengals.",
+      "published": "2026-12-07T19:43:13Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "NYG",
-        "SF"
+        "CIN",
+        "KC"
       ]
     },
     {
-      "title": "Brock Purdy The Clear MVP Frontrunner? 3 Takeaways From 49ers' Win Over Giants",
-      "url": "https://www.foxsports.com/stories/nfl/brock-purdy-mvp-49ers-giants-takeaways",
-      "summary": "Here's what we learned from the 49ers' win over the Giants.",
-      "published": "Sun, 06 Dec 2026 16:42:16 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
+      "url": "https://www.espn.com/nfl/story/_/id/50715988/lions-ot-sewell-knee-chance-return-six-weeks",
+      "summary": "Lions left tackle Penei Sewell (knee) has a \"chance\" to return in six weeks while running back Jahmyr Gibbs is \"sore,\" coach Dan Campbell said Monday.",
+      "published": "2026-12-07T20:06:05Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "NYG",
+        "DET"
+      ]
+    },
+    {
+      "title": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers",
+      "summary": "Rams outside linebacker Myles Garrett (hamstring) is expected to play on Sunday against the San Francisco 49ers, coach Sean McVay said.",
+      "published": "2026-12-07T18:15:55Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "LA",
         "SF"
       ]
     },
     {
-      "title": "Lions RB Jahmyr Gibbs Says 'He'll Be Fine' Following Injury Scare Against Falcons",
-      "url": "https://www.foxsports.com/stories/nfl/lions-rb-jahmyr-gibbs-carted-off-lower-leg-injury-against-falcons",
-      "summary": "Detroit Lions RB Jahmyr Gibbs exits with a lower leg injury against the Atlanta Falcons on Sunday afternoon.",
-      "published": "Sun, 06 Dec 2026 15:50:54 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
+      "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
+      "summary": "Quarterback Michael Penix Jr. has been ruled out for the Falcons' Week 14 game at Cleveland because of an injury to his throwing shoulder.",
+      "published": "2026-12-07T18:36:34Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "ATL"
+      ]
+    },
+    {
+      "title": "Bo Nix flies in Broncos linemen's youth coaches for Sunday's win",
+      "url": "https://www.espn.com/nfl/story/_/id/50714953/bo-nix-denver-broncos-linemen-youth-coaches",
+      "summary": "The linemen believed they were being interviewed for the team's website -- but their QB was finding out which coach meant the most to them.",
+      "published": "2026-12-07T17:58:28Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "DEN"
+      ]
+    },
+    {
+      "title": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
+      "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
+      "summary": "The Chargers have fired offensive coordinator Mike McDaniel, the team announced Monday.",
+      "published": "2026-12-07T22:18:15Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "LAC"
+      ]
+    },
+    {
+      "title": "Cowboys' Joey Porter Jr. to shadow Seahawks' Jaxon Smith-Njigba on 'MNF?'",
+      "url": "https://www.cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes/",
+      "summary": "Porter Jr. hasn't chased down an individual wide receiver this season in Dallas, but the NFL's best wide receiver might demand it",
+      "published": "Mon, 07 Dec 2026 22:39:27 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Jalen Hurts health update: Eagles QB sees decrease in blood clots as independent review of events is underway",
+      "url": "https://www.cbssports.com/nfl/news/jalen-hurts-health-update-eagles-decrease-blood-clots-independent-review-underway/",
+      "summary": "Hurts last played for Philadelphia in Week 5 against the Jaguars",
+      "published": "Mon, 07 Dec 2026 22:28:42 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "JAX",
+        "PHI"
+      ]
+    },
+    {
+      "title": "Austin Simmons set to declare for NFL Draft: Missouri star QB projects as potential first-round pick",
+      "url": "https://www.cbssports.com/college-football/news/austin-simmons-nfl-draft-missouri-qb-first-round-pick/",
+      "summary": "Simmons initially re-signed to stay at Mizzou for 2027, but is now headed off to the NFL as a potential top pick",
+      "published": "Mon, 07 Dec 2026 22:27:53 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": []
+    },
+    {
+      "title": "Cowboys vs. Seahawks odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 13",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-monday-night-football-first-touchdown-scorer-picks-predictions-nfl-week-13/",
+      "summary": "Here are our top picks for first touchdown prediction markets for Cowboys vs. Seahawks on Monday Night Football in NFL Week 13",
+      "published": "Mon, 07 Dec 2026 22:19:59 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Seahawks vs. Cowboys on 'MNF': Who will come out on top as Seattle, Dallas aim to bounce back",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-vs-cowboys-how-to-watch-odds-preview-prediction/",
+      "summary": "Plus, how to watch, a full preview and a prediction before the \"Monday Night Football\" matchup",
+      "published": "Mon, 07 Dec 2026 22:09:47 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
+      "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans/",
+      "summary": "Daniels got hurt on the Commanders' second play from scrimmage on Sunday",
+      "published": "Mon, 07 Dec 2026 20:25:49 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "WAS"
+      ]
+    },
+    {
+      "title": "Which NFL coaches will be fired this offseason? Predicting which teams will move on after 2026 season ends",
+      "url": "https://www.cbssports.com/nfl/news/which-nfl-coaches-fired-offseason-predicting-teams-move-after-2026-season/",
+      "summary": "As the end of the season nears, 'Black Monday' could bring plenty of change across the league.",
+      "published": "Mon, 07 Dec 2026 20:14:28 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Will Chargers fire Jim Harbaugh? Why Mike McDaniel's ouster as OC might save coach's job during lost season",
+      "url": "https://www.cbssports.com/nfl/news/will-chargers-fire-jim-harbaugh-mike-mcdaniels-ouster-oc-save-coach-job-lost-season/",
+      "summary": "After Harbaugh fired McDaniel, all eyes are on his own job security",
+      "published": "Mon, 07 Dec 2026 19:31:59 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "LAC"
+      ]
+    },
+    {
+      "title": "Giants' Malik Nabers explains sideline outburst directed at J.J. McCarthy, teammate downplays incident",
+      "url": "https://www.cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb/",
+      "summary": "The Giants' star receiver was captured demanding the ball during Sunday's loss, but McCarthy defended Nabers as an \"ultimate competitor\" whose intentions were pure",
+      "published": "Mon, 07 Dec 2026 18:36:33 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "NYG"
+      ]
+    },
+    {
+      "title": "Michael Penix Jr. to miss Week 14 with shoulder injury as Falcons' quarterback woes intensify",
+      "url": "https://www.cbssports.com/nfl/news/michael-penix-jr-ruled-out-for-week-13-matchup-vs-lions-with-shoulder-injury/",
+      "summary": "Andy Dalton took over under center after the starter took a hard sideline hit on Atlanta's first play from scrimmage in Sunday's loss to the Detroit Lions",
+      "published": "Mon, 07 Dec 2026 17:47:09 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
@@ -157,116 +285,177 @@
       ]
     },
     {
-      "title": "Texans preach accountability after loss to Steelers further sinks playoff hopes",
-      "url": "https://www.espn.com/nfl/story/_/id/50712092/texans-preach-accountability-late-game-defeat-steelers-sinks-playoff-hopes",
-      "summary": "Texans coach DeMeco Ryans said he doesn't regret having All-Pro defensive end Will Anderson drop into coverage on a pivotal third down in Houston's 13-10 loss to Pittsburgh on Sunday night -- a defeat that all but evaporated the Texans' playoff chances.",
-      "published": "2026-12-07T08:57:00Z",
-      "source": "ESPN NFL",
+      "title": "Pick Six: Breaking down NFL playoff picture, plus Week 13 grades and Cowboys-Seahawks picks for Monday night",
+      "url": "https://www.cbssports.com/nfl/news/pick-six-nfl-playoff-picture-week-13-grades-cowboys-seahawks-picks-monday-night/",
+      "summary": "Here's everything you need to know about the NFL for Dec. 7 in our latest Pick Six newsletter",
+      "published": "Mon, 07 Dec 2026 17:44:44 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "HOU",
-        "PIT"
+        "DAL",
+        "SEA"
       ]
     },
     {
-      "title": "Dominant defense fuels Steelers to second straight win, AFC North lead",
-      "url": "https://www.espn.com/nfl/story/_/id/50711979/defense-fuels-steelers-win-vs-texans-afc-north-lead",
-      "summary": "Behind a dominant effort from their defense, the Steelers gutted out a rainy, muddy 13-10 win against the Texans on Sunday night to reclaim the top spot in the AFC North.",
-      "published": "2026-12-07T07:58:13Z",
-      "source": "ESPN NFL",
+      "title": "Chargers fire offensive coordinator Mike McDaniel: Stint with Justin Herbert ends after 12 games",
+      "url": "https://www.cbssports.com/nfl/news/chargers-fire-offensive-coordinator-mike-mcdaniel/",
+      "summary": "The Chargers are 31st in the NFL in offensive points per game and last in offensive touchdowns",
+      "published": "Mon, 07 Dec 2026 17:52:37 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "HOU",
-        "PIT"
+        "LAC"
       ]
     },
     {
-      "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
-      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
-      "published": "2026-12-07T05:42:45Z",
-      "source": "ESPN NFL",
+      "title": "Broncos honor late coach Jamar Cain with dominant win: 'Wanted to have a special day for him'",
+      "url": "https://www.cbssports.com/nfl/news/broncos-honor-late-coach-jamar-cain-with-dominant-win/",
+      "summary": "Cain died unexpectedly in the middle of the Broncos' season",
+      "published": "Mon, 07 Dec 2026 17:04:28 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DEN"
+      ]
+    },
+    {
+      "title": "J.K. Dobbins signs with Jaguars: Jacksonville adds former Broncos RB with Bhayshul Tuten ailing, per report",
+      "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-signs-jaguars-jacksonville-broncos-rb-bhayshul-tuten-ailing-report/",
+      "summary": "Denver released Dobbins last week after a one-game suspension for conduct detrimental to the team",
+      "published": "Mon, 07 Dec 2026 16:34:20 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "DEN",
+        "JAX"
+      ]
+    },
+    {
+      "title": "Wilson's 2027 NFL mock draft: CJ Carr is QB1, Cards trade up for a passer, Eagles load up on offense",
+      "url": "https://www.cbssports.com/nfl/draft/news/wilsons-2027-nfl-mock-draft-cj-carr-qb1-cards-trade-up-passer-eagles-offense/",
+      "summary": "Jets, Titans, and Browns all have multiple first-round picks, while the Cardinals trades back into the first round to get their quarterback of the future amid historic turnover at the position.",
+      "published": "Mon, 07 Dec 2026 22:26:05 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "ARI",
+        "CLE",
+        "NYJ",
+        "PHI",
+        "TEN"
+      ]
+    },
+    {
+      "title": "Race for No. 1 overall pick: Chargers in control of Jeremiah Smith sweepstakes after Titans' win",
+      "url": "https://www.cbssports.com/nfl/news/race-for-nfl-draft-no-1-overall-pick-chargers-jeremiah-smith-titans/",
+      "summary": "A win over Washington drops Tennessee to third in the draft order, putting the Chargers in prime position to land Ohio State star wide receiver Jeremiah Smith",
+      "published": "Mon, 07 Dec 2026 14:43:43 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "LAC",
+        "TEN"
+      ]
+    },
+    {
+      "title": "Josh Allen turnover woes continue vs. Patriots: Is Bills QB slumping, or is it more worrisome?",
+      "url": "https://www.cbssports.com/nfl/news/josh-allen-turnover-woes-patriots-is-bills-qb-slumping-or-more-worrisome/",
+      "summary": "Only Daniel Jones and Justin Herbert have more turnovers this season",
+      "published": "Mon, 07 Dec 2026 14:29:20 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "BUF",
+        "NE"
+      ]
+    },
+    {
+      "title": "NFL Week 13 grades, winners, losers; CFP bracket set with picks, national title odds",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-winners-losers-cfp-bracket-set-with-picks-national-title-odds/",
+      "summary": "Plus why Michigan is already in the market for a new coach",
+      "published": "Mon, 07 Dec 2026 14:03:06 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": []
     },
     {
-      "title": "Steelers poke fun at Texans after SNF win to headline NFL Week 13 trolls",
-      "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
-      "summary": "NFL teams remained petty in Week 13, led by posts from the Pittsburgh Steelers aimed at the Houston Texans.",
-      "published": "2026-12-07T05:10:43Z",
-      "source": "ESPN NFL",
+      "title": "Cover 32: Commanders in awkward spot with Jayden Daniels, plus Week 13's game balls, biggest gaffes",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-cover-32-commanders-jayden-daniels-game-balls-biggest-gaffes/",
+      "summary": "Tyler Sullivan dives into all of the biggest items from Week 13 in the NFL, including monster outings from Justin Jefferson and Carnell Tate",
+      "published": "Mon, 07 Dec 2026 13:54:38 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "HOU",
-        "PIT"
+        "WAS"
       ]
     },
     {
-      "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
-      "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "published": "2026-12-07T04:34:01Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Rudolph leads Steelers to another win as Boswell hits last-second FG to beat Texans 13-10",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873107",
-      "summary": "\u2014 The Pittsburgh Steelers weren't seeking revenge against Houston on Sunday night, but validation.",
-      "published": "2026-12-07T04:29:32Z",
-      "source": "ESPN NFL",
+      "title": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "published": "Mon, 07 Dec 2026 12:45:58 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "HOU",
-        "PIT"
+        "BUF",
+        "DEN",
+        "KC"
       ]
     },
     {
-      "title": "Steelers now in first in AFC North after topping Texans, who suffer crucial loss",
-      "url": "https://www.espn.com/nfl/story/_/id/50706690/steelers-beat-texans-fourth-quarter-afc-playoff-race",
-      "summary": "The Steelers were able to gut out a low-scoring win over the Texans, whose playoff hopes took a major hit.",
-      "published": "2026-12-07T05:05:52Z",
-      "source": "ESPN NFL",
+      "title": "Has being the NFL's highest-paid kicker changed Cowboys' Brandon Aubrey? Why Dallas doesn't think so",
+      "url": "https://www.cbssports.com/nfl/news/has-being-nfls-highest-paid-kicker-changed-cowboys-brandon-aubrey/",
+      "summary": "Aubrey's six missed field goals are one shy of his career high from 2024, but there's belief in Aubrey's mentality amid field goal team's struggles",
+      "published": "Mon, 07 Dec 2026 17:46:17 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "HOU",
-        "PIT"
+        "DAL"
       ]
     },
     {
-      "title": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers",
-      "url": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers",
-      "summary": "Minnesota receiver Justin Jefferson was relieved after producing his best game in years in the Vikings' victory over the Panthers on Sunday.",
-      "published": "2026-12-07T03:53:13Z",
-      "source": "ESPN NFL",
+      "title": "NFL Week 14 early odds: Packers home underdogs vs. Bills, Chiefs favored at Bengals",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-early-odds-packers-bills-chiefs-bengals-2026/",
+      "summary": "The Packers are getting points at Lambeau Field against the Bills in one of Week 14's marquee matchups",
+      "published": "Mon, 07 Dec 2026 12:16:05 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "CAR",
-        "MIN"
+        "BUF",
+        "CIN",
+        "GB",
+        "KC"
       ]
     },
     {
       "title": "Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-'",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
       "summary": "It was an ugly week for the Bengals",
-      "published": "Mon, 07 Dec 2026 04:37:55 +0000",
+      "published": "Mon, 07 Dec 2026 14:11:12 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -323,7 +512,7 @@
       "title": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
       "url": "https://www.cbssports.com/nfl/news/nfl-week-13-overreactions-shedeur-sanders-browns-packers/",
       "summary": "Plus, the temperature rises on one hot-seat coach",
-      "published": "Mon, 07 Dec 2026 01:48:03 +0000",
+      "published": "Mon, 07 Dec 2026 14:43:26 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -345,249 +534,6 @@
       "teams": [
         "LAC",
         "MIA"
-      ]
-    },
-    {
-      "title": "Texans vs. Steelers odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
-      "url": "https://www.cbssports.com/betting/news/texans-vs-steelers-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
-      "summary": "Best bets and betting preview for Pittsburgh Steelers vs. Houston Texans on Sunday Night Football",
-      "published": "Sun, 06 Dec 2026 23:59:36 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "HOU",
-        "PIT"
-      ]
-    },
-    {
-      "title": "Titans' Cam Ward calls out Commanders defense, says Washington has 'dirty players'",
-      "url": "https://www.cbssports.com/nfl/news/titans-cam-ward-calls-out-commanders-defense-washington-dirty-players/",
-      "summary": "Ward shredded the Commanders defense for 285 passing yards, 2 passing touchdowns and a 3-yard rushing touchdown",
-      "published": "Sun, 06 Dec 2026 23:54:14 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "TEN",
-        "WAS"
-      ]
-    },
-    {
-      "title": "Carson Schwesinger injury: Browns star linebacker suffers season-ending injury in win vs. Bengals",
-      "url": "https://www.cbssports.com/nfl/news/carson-schwesinger-injury-browns-season-ending-injury-win-bengals/",
-      "summary": "Cleveland will have to forge ahead without the reigning Defensive Rookie of the Year",
-      "published": "Sun, 06 Dec 2026 23:53:44 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CIN",
-        "CLE"
-      ]
-    },
-    {
-      "title": "Steelers vs Texans picks, predictions, player props: Brinson's NFL Week 13 best bets for Sunday Night Football",
-      "url": "https://www.cbssports.com/betting/news/steelers-vs-texans-picks-predictions-player-props-brinsons-nfl-week-13-best-bets-for-sunday-night-football/",
-      "summary": "Houston is laying under a field goal on the road in what could be a low-scoring AFC wild-card clash, with high-value targets on Dalton Schultz, Germie Bernard and Nico Collins",
-      "published": "Sun, 06 Dec 2026 23:40:40 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "HOU",
-        "PIT"
-      ]
-    },
-    {
-      "title": "Texans vs. Steelers odds, predictions: NFL Week 13 Sunday Night Football first touchdown scorer picks",
-      "url": "https://www.cbssports.com/prediction/news/texans-vs-steelers-odds-predictions-nfl-week-13-sunday-night-football-first-touchdown-scorer-picks/",
-      "summary": "Here are our top picks for first touchdown prediction markets on Week 13's Houston Texans vs. Pittsburgh Steelers matchup",
-      "published": "Mon, 07 Dec 2026 00:05:45 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "HOU",
-        "PIT"
-      ]
-    },
-    {
-      "title": "Malik Nabers explains sideline outburst directed at Giants QB J.J. McCarthy",
-      "url": "https://www.cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb/",
-      "summary": "The Giants' star receiver was captured demanding the ball during Sunday's loss, but McCarthy defended Nabers as an \"ultimate competitor\" whose intentions were pure",
-      "published": "Sun, 06 Dec 2026 22:52:03 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "NYG"
-      ]
-    },
-    {
-      "title": "NFL Week 13 winners and losers: Cam Ward gives Titans bright future, Jaguars stack injuries and losses",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-winners-and-losers-cam-ward-titans-bright-jaguars/",
-      "summary": "The best and worst from the NFL's Week 13 Sunday slate includes an offensive surge in Tennessee and Jacksonville's mounting issues",
-      "published": "Mon, 07 Dec 2026 00:47:23 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "JAX",
-        "TEN"
-      ]
-    },
-    {
-      "title": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
-      "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs/",
-      "summary": "Sanders kept Cleveland inside the AFC playoff picture in his first start since Deshaun Watson's season-ending leg injury",
-      "published": "Sun, 06 Dec 2026 22:41:50 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CIN",
-        "CLE"
-      ]
-    },
-    {
-      "title": "Lions' Jahmyr Gibbs addresses ankle injury suffered vs. Falcons after being carted off",
-      "url": "https://www.cbssports.com/nfl/news/lions-jahmyr-gibbs-carted-off-ankle-injury-week-13-vs-falcons/",
-      "summary": "The NFL's scrimmage yards leader got his leg trapped awkwardly in the fourth quarter",
-      "published": "Sun, 06 Dec 2026 21:43:11 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "ATL",
-        "DET"
-      ]
-    },
-    {
-      "title": "Bills make WR Keon Coleman inactive vs. Patriots due to coaching decision",
-      "url": "https://www.cbssports.com/nfl/news/bills-keon-coleman-inactive-vs-patriots-coaching-decision/",
-      "summary": "The coach's decision comes amid a steep production slide for the former second-round pick, who has failed to record more than 17 receiving yards in five consecutive games",
-      "published": "Sun, 06 Dec 2026 20:32:30 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "BUF",
-        "NE"
-      ]
-    },
-    {
-      "title": "Jayden Daniels injury: Commanders QB ruled out after exiting game twice vs. Titans, X-rays on ankle negative",
-      "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans/",
-      "summary": "Daniels got hurt on the Commanders' second play from scrimmage",
-      "published": "Sun, 06 Dec 2026 22:53:11 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "TEN",
-        "WAS"
-      ]
-    },
-    {
-      "title": "Eagles vs. Cardinals odds, picks, NFL Week 13 prediction, spread: Betting preview, best bets for Sunday's game",
-      "url": "https://www.cbssports.com/betting/news/eagles-vs-cardinals-odds-picks-nfl-week-13-prediction-spread-betting-preview-best-bets-for-sundays-game/",
-      "summary": "Here's everything bettors need to know for Eagles vs. Cardinals in NFL Week 13",
-      "published": "Sun, 06 Dec 2026 19:35:32 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "ARI",
-        "PHI"
-      ]
-    },
-    {
-      "title": "Panthers vs. Vikings odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
-      "url": "https://www.cbssports.com/betting/news/panthers-vs-vikings-odds-picks-prediction-spread-nfl-week-13-betting-preview-best-bets/",
-      "summary": "Here's everything bettors need to know for Panthers vs. Vikings in NFL Week 13",
-      "published": "Sun, 06 Dec 2026 19:35:30 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR",
-        "MIN"
-      ]
-    },
-    {
-      "title": "Michael Penix Jr. ruled out vs. Lions with shoulder injury, to undergo MRI",
-      "url": "https://www.cbssports.com/nfl/news/michael-penix-jr-ruled-out-for-week-13-matchup-vs-lions-with-shoulder-injury/",
-      "summary": "Andy Dalton took over under center after the starter took a hard sideline hit on Atlanta's first play from scrimmage, adding another setback to a frustrating stretch",
-      "published": "Sun, 06 Dec 2026 22:51:54 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "DET"
-      ]
-    },
-    {
-      "title": "Deshaun Watson injury: Browns QB says he has 'so much left in me' but future is reportedly in doubt",
-      "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-update-browns-qb-future-in-doubt/",
-      "summary": "Watson suffered a season-ending knee injury against the Raiders in Week 12",
-      "published": "Sun, 06 Dec 2026 18:52:40 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CLE",
-        "LV"
-      ]
-    },
-    {
-      "title": "Billboards pop up around New Orleans, call for the firing of Kellen Moore and GM Mickey Loomis",
-      "url": "https://www.cbssports.com/nfl/news/billboards-new-orleans-call-firing-kellen-moore-gm-mickey-loomis/",
-      "summary": "The signs follow an anonymous newspaper ad targeting the front office as the New Orleans Saints sit at 3-8",
-      "published": "Sun, 06 Dec 2026 18:50:35 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": [
-        "NO"
-      ]
-    },
-    {
-      "title": "Week 13 NFL odds, lines, totals, spreads for every game, including Browns-Bengals, Bears-Jaguars, Giants-49ers",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-odds-betting-lines-totals-spreads/",
-      "summary": "See the latest Week 13 NFL odds, spreads, moneylines and totals for every game, including Browns-Bengals, Steelers-Texans and Seahawks-Cowboys.",
-      "published": "Sun, 06 Dec 2026 17:09:45 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "CIN",
-        "CLE",
-        "DAL",
-        "HOU",
-        "JAX",
-        "NYG",
-        "PIT",
-        "SEA",
-        "SF"
       ]
     }
   ],
