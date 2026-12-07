@@ -1,25 +1,106 @@
 {
-  "updated_at_utc": "2026-12-07T00:59:31.710553+00:00",
-  "checked_at_utc": "2026-12-07T00:59:31.710553+00:00",
+  "updated_at_utc": "2026-12-07T09:42:41.285729+00:00",
+  "checked_at_utc": "2026-12-07T09:42:41.285729+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 15,
+      "items": 8,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 18
+      "items": 23
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 6,
+      "items": 10,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
+    {
+      "title": "NFL Shakeout Week 13: Brock Purdy Surges Past Joe Burrow In MVP Race",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-shakeout-week-13-brock-purdy-surges-past-joe-burrow-mvp-race",
+      "summary": "There's a new front-runner for league MVP. The Bears are scary again. The AFC is wide open. Here are Ralph Vacchiano's top takeaways from Week 13.",
+      "published": "Mon, 07 Dec 2026 00:40:29 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CHI"
+      ]
+    },
+    {
+      "title": "Overreaction Monday: Shedeur Sanders Is The Real Deal? Time For Bills To Panic?",
+      "url": "https://www.foxsports.com/stories/nfl/overreaction-monday-shedeur-sanders-browns-josh-allen-bills-bears-49ers-justin-jefferson-vikings",
+      "summary": "Are the Browns playoff-bound with Shedeur Sanders? Do the Bills need to panic? We react to Sunday's top storylines.",
+      "published": "Mon, 07 Dec 2026 00:16:46 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "CLE"
+      ]
+    },
+    {
+      "title": "Mason Rudolph Wins Again: 3 Takeaways From The Steelers' Win Over the Texans",
+      "url": "https://www.foxsports.com/stories/nfl/houston-texans-vs-pittsburgh-steelers-takeaways-nfl-sunday-december-6-2026",
+      "summary": "Mason Rudolph is 2-0 this season as the Steelers' starting QB. Here are Steven Ruiz's takeaways from their win over the Texans.",
+      "published": "Mon, 07 Dec 2026 00:05:40 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "HOU",
+        "PIT"
+      ]
+    },
+    {
+      "title": "NFL Week 13 Defining Stats: Purdy Keeps Rolling; Tate Sets Rookie Record",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-week-12-defining-stats-historic-comebacks-highlight-holiday-week",
+      "summary": "The numbers behind Brock Purdy\u2019s unreal stretch, Carnell Tate\u2019s historic first half and the other stats that defined NFL Week 13.",
+      "published": "Sun, 06 Dec 2026 23:43:02 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026-27 Super Bowl Odds: 49ers Pull Ahead, Bills Slip After Loss To Patriots",
+      "url": "https://www.foxsports.com/stories/nfl/2026-super-bowl-odds",
+      "summary": "San Francisco is the clear favorite after Buffalo's loss in New England. See how else climbed and fell.",
+      "published": "Sun, 06 Dec 2026 23:19:53 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "NE",
+        "SF"
+      ]
+    },
+    {
+      "title": "2026-27 NFL Odds Week 14: Lines, Spreads, Results For All 15 Games",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-odds-week-14-lines-spreads-results-all-15-games",
+      "summary": "Check out the odds for all 15 NFL Week 14 games, including Vikings-Patriots on Thursday.",
+      "published": "Sun, 06 Dec 2026 22:11:34 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "MIN",
+        "NE"
+      ]
+    },
     {
       "title": "Browns LB Carson Schwesinger Suffers Season-Ending Leg Fractures",
       "url": "https://www.foxsports.com/stories/nfl/browns-announce-season-ending-tibia-fibula-fractures-lb-carson-schwesinger",
@@ -76,51 +157,38 @@
       ]
     },
     {
-      "title": "Lions All-Pro Tackle Penei Sewell Carted Off Against Falcons",
-      "url": "https://www.foxsports.com/stories/nfl/lions-all-pro-tackle-penei-sewell-carted-off-against-falcons",
-      "summary": "Early in their game against the Atlanta Falcons, the Detroit Lions lost All-Pro tackle Penei Sewell to a right leg injury.",
-      "published": "Sun, 06 Dec 2026 13:55:03 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "ATL",
-        "DET"
-      ]
-    },
-    {
-      "title": "Jay Glazer: Daniel Jones Rejected Seahawks To Stay With Falcons' Practice Squad",
-      "url": "https://www.foxsports.com/stories/nfl/jay-glazer-reveals-daniel-jones-treating-falcons-stint-mutual-tryout",
-      "summary": "According to FOX Sports insider Jay Glazer, Daniel Jones could be trying out the Falcons just as much as they are trying him out.",
-      "published": "Sun, 06 Dec 2026 13:08:08 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "ATL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Packers' Watson, Golden hit 1,000 yards on Love's big passes",
-      "url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
-      "summary": "Green Bay hadn't had a pair of receivers top 1,000 yards since Jordy Nelson and Randall Cobb in 2014.",
-      "published": "2026-12-07T00:57:03Z",
+      "title": "Texans preach accountability after loss to Steelers further sinks playoff hopes",
+      "url": "https://www.espn.com/nfl/story/_/id/50712092/texans-preach-accountability-late-game-defeat-steelers-sinks-playoff-hopes",
+      "summary": "Texans coach DeMeco Ryans said he doesn't regret having All-Pro defensive end Will Anderson drop into coverage on a pivotal third down in Houston's 13-10 loss to Pittsburgh on Sunday night -- a defeat that all but evaporated the Texans' playoff chances.",
+      "published": "2026-12-07T08:57:00Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "GB"
+        "HOU",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Dominant defense fuels Steelers to second straight win, AFC North lead",
+      "url": "https://www.espn.com/nfl/story/_/id/50711979/defense-fuels-steelers-win-vs-texans-afc-north-lead",
+      "summary": "Behind a dominant effort from their defense, the Steelers gutted out a rainy, muddy 13-10 win against the Texans on Sunday night to reclaim the top spot in the AFC North.",
+      "published": "2026-12-07T07:58:13Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU",
+        "PIT"
       ]
     },
     {
       "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
       "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
       "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
-      "published": "2026-12-07T00:59:25Z",
+      "published": "2026-12-07T05:42:45Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -128,79 +196,24 @@
       "teams": []
     },
     {
-      "title": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873105",
-      "summary": "\u2014 Tommy DeVito threw for two touchdowns, New England's defense stuffed Buffalo's Josh Allen on a fourth-down quarterback sneak with just under two minutes to play, and the Patriots held on to beat the Bills 26-24 on Sunday.",
-      "published": "2026-12-07T00:52:40Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": [
-        "BUF",
-        "NE"
-      ]
-    },
-    {
-      "title": "Packers fans swarm Superdome as Saints' woes worsen in latest loss",
-      "url": "https://www.espn.com/nfl/story/_/id/50709411/saints-fan-frustration-boils-loss-packers",
-      "summary": "Some Saints fans sold their tickets to Sunday's home game, others took out an ad and even bought billboard space to try to get the attention of Gayle Benson.",
-      "published": "2026-12-07T00:44:26Z",
+      "title": "Steelers poke fun at Texans after SNF win to headline NFL Week 13 trolls",
+      "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
+      "summary": "NFL teams remained petty in Week 13, led by posts from the Pittsburgh Steelers aimed at the Houston Texans.",
+      "published": "2026-12-07T05:10:43Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "GB",
-        "NO"
-      ]
-    },
-    {
-      "title": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
-      "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
-      "summary": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
-      "published": "2026-12-07T00:42:38Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "JAX"
-      ]
-    },
-    {
-      "title": "Wilson picks off 2 passes in 4th quarter, Cardinals stun Eagles 39-38",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873104",
-      "summary": "\u2014 Chad Ryland kicked a go-ahead 32-yard field goal, Mack Wilson Sr. picked off two of Joe Milton's passes late in the fourth quarter and the Arizona Cardinals snapped a four-game losing streak with a stunning 39-38 victory over the Philadelphia Eagles...",
-      "published": "2026-12-07T00:32:31Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "ARI",
-        "PHI"
-      ]
-    },
-    {
-      "title": "Broncos push through grief, roll past Dolphins 41-10 as they pay tribute to Jamar Cain",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873103",
-      "summary": "\u2014 The Denver Broncos produced their best all-around game of the season Sunday, powering through heavy hearts and the Miami Dolphins alike for a resounding 41-10 victory while",
-      "published": "2026-12-07T00:10:31Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DEN",
-        "MIA"
+        "HOU",
+        "PIT"
       ]
     },
     {
       "title": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
       "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026",
       "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "published": "2026-12-07T00:09:33Z",
+      "published": "2026-12-07T04:34:01Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -208,95 +221,130 @@
       "teams": []
     },
     {
-      "title": "Brock Purdy caps whirlwind weekend by leading 49ers to win",
-      "url": "https://www.espn.com/nfl/story/_/id/50708996/brock-purdy-whirlwind-weekend-49ers-win-giants",
-      "summary": "Brock Purdy made it from the Bay Area to the East Coast after the birth of his daughter Friday night to lead the Niners to a win over the Giants.",
-      "published": "2026-12-07T00:37:47Z",
+      "title": "Rudolph leads Steelers to another win as Boswell hits last-second FG to beat Texans 13-10",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873107",
+      "summary": "\u2014 The Pittsburgh Steelers weren't seeking revenge against Houston on Sunday night, but validation.",
+      "published": "2026-12-07T04:29:32Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "NYG",
+        "HOU",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Steelers now in first in AFC North after topping Texans, who suffer crucial loss",
+      "url": "https://www.espn.com/nfl/story/_/id/50706690/steelers-beat-texans-fourth-quarter-afc-playoff-race",
+      "summary": "The Steelers were able to gut out a low-scoring win over the Texans, whose playoff hopes took a major hit.",
+      "published": "2026-12-07T05:05:52Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Vikings WR Justin Jefferson delivers vintage performance vs. Panthers",
+      "url": "https://www.espn.com/nfl/story/_/id/50710839/vikings-justin-jefferson-vintage-performance-panthers",
+      "summary": "Minnesota receiver Justin Jefferson was relieved after producing his best game in years in the Vikings' victory over the Panthers on Sunday.",
+      "published": "2026-12-07T03:53:13Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CAR",
+        "MIN"
+      ]
+    },
+    {
+      "title": "Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-'",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
+      "summary": "It was an ugly week for the Bengals",
+      "published": "Mon, 07 Dec 2026 04:37:55 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CHI",
+        "CIN",
         "SF"
       ]
     },
     {
-      "title": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
-      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "published": "2026-12-07T00:04:08Z",
-      "source": "ESPN NFL",
+      "title": "NFL odds, picks: Brinson's NFL Week 13 best bets, player props, anytime TD scorers for Sunday's matchups",
+      "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-nfl-week-13-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/",
+      "summary": "Back road favorites Detroit and Washington, take Minnesota to roll at home and get value on Bijan Robinson and Josh Jacobs",
+      "published": "Mon, 07 Dec 2026 04:30:50 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": []
     },
     {
-      "title": "Shedeur Sanders pays homage to dad, Deion, with high step in Browns' win",
-      "url": "https://www.espn.com/nfl/story/_/id/50708715/shedeur-sanders-pays-homage-dad-deion-high-step-win",
-      "summary": "Shedeur Sanders paid homage to his father, Deion Sanders, with an impromptu high-step as part of his 75-yard rushing effort in the Browns' victory.",
-      "published": "2026-12-07T00:39:09Z",
-      "source": "ESPN NFL",
+      "title": "2027 NFL Draft order, full list of first-round picks: Titans win drops them to third, Eagles slide into Top 10",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
+      "summary": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 13",
+      "published": "Mon, 07 Dec 2026 04:29:51 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "CLE"
-      ]
-    },
-    {
-      "title": "Giants downplay Malik Nabers' sideline outburst in loss to 49ers",
-      "url": "https://www.espn.com/nfl/story/_/id/50708668/giants-downplay-malik-nabers-sideline-outburst-loss-49ers",
-      "summary": "Giants receiver Malik Nabers was seen yelling in the direction of quarterback J.J. McCarthy and quarterbacks coach Brian Callahan during Sunday's loss to the 49ers. Those involved downplayed the situation after the game.",
-      "published": "2026-12-07T00:26:03Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "NYG",
-        "SF"
-      ]
-    },
-    {
-      "title": "Chase Brown, Bengals acknowledge frustration with ground game stuck in neutral",
-      "url": "https://www.espn.com/nfl/story/_/id/50708534/chase-brown-bengals-say-rushing-attack-needs-better",
-      "summary": "After another lackluster rushing game, Bengals running back Chase Brown acknowledged a bit of frustration with his lack of touches.",
-      "published": "2026-12-07T00:27:30Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CIN"
-      ]
-    },
-    {
-      "title": "Titans' Saleh enthused by QB Ward's play, connection with WR Tate",
-      "url": "https://www.espn.com/nfl/story/_/id/50708457/saleh-enthused-qb-ward-play-connection-wr-tate",
-      "summary": "Cam Ward gave something for Titans fans to be excited about after throwing for 285 yards and two TDs while connecting on big plays with rookie Carnell Tate.",
-      "published": "2026-12-06T23:50:32Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
+        "LAC",
+        "MIA",
+        "NYJ",
+        "PHI",
         "TEN"
       ]
     },
     {
-      "title": "Malik Mustapha, C.J. West exit Niners' win with injuries",
-      "url": "https://www.espn.com/nfl/story/_/id/50708134/malik-mustapha-cj-west-exit-niners-win-injuries",
-      "summary": "Malik Mustapha (forearm) and defensive tackle C.J. West (knee) left Sunday's win against the New York Giants because of injuries and did not return.",
-      "published": "2026-12-07T00:12:08Z",
-      "source": "ESPN NFL",
+      "title": "Justin Jefferson answers critics with 219-yard masterpiece in Vikings' win: 'I feel like myself again'",
+      "url": "https://www.cbssports.com/nfl/news/justin-jefferson-stats-vikings-panthers-2026/",
+      "summary": "Justin Jefferson erupted for 13 catches, 219 yards and a touchdown, leading the Vikings past the Panthers and reminding the NFL why he's one of the league's most feared receivers",
+      "published": "Mon, 07 Dec 2026 03:03:22 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "injury",
+      "category": "game",
       "teams": [
-        "NYG",
-        "SF"
+        "CAR",
+        "MIN"
+      ]
+    },
+    {
+      "title": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-overreactions-shedeur-sanders-browns-packers/",
+      "summary": "Plus, the temperature rises on one hot-seat coach",
+      "published": "Mon, 07 Dec 2026 01:48:03 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CLE",
+        "GB"
+      ]
+    },
+    {
+      "title": "Chargers, Dolphins eliminated from NFL playoffs: Biggest offseason questions for both teams",
+      "url": "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/",
+      "summary": "Miami knew it was in for a tough season, but Los Angeles was the NFL's biggest disappointment",
+      "published": "Mon, 07 Dec 2026 01:45:35 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "LAC",
+        "MIA"
       ]
     },
     {
@@ -383,6 +431,20 @@
       ]
     },
     {
+      "title": "NFL Week 13 winners and losers: Cam Ward gives Titans bright future, Jaguars stack injuries and losses",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-winners-and-losers-cam-ward-titans-bright-jaguars/",
+      "summary": "The best and worst from the NFL's Week 13 Sunday slate includes an offensive surge in Tennessee and Jacksonville's mounting issues",
+      "published": "Mon, 07 Dec 2026 00:47:23 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "JAX",
+        "TEN"
+      ]
+    },
+    {
       "title": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
       "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs/",
       "summary": "Sanders kept Cleveland inside the AFC playoff picture in his first start since Deshaun Watson's season-ending leg injury",
@@ -394,20 +456,6 @@
       "teams": [
         "CIN",
         "CLE"
-      ]
-    },
-    {
-      "title": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-overreactions-shedeur-sanders-browns-packers/",
-      "summary": "Plus, the temperature rises on one hot-seat coach",
-      "published": "Sun, 06 Dec 2026 22:36:25 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CLE",
-        "GB"
       ]
     },
     {
@@ -540,20 +588,6 @@
         "PIT",
         "SEA",
         "SF"
-      ]
-    },
-    {
-      "title": "Bengals vs. Browns NFL Week 13 odds, picks, prediction, spread: Betting preview, best bets for Sunday",
-      "url": "https://www.cbssports.com/betting/news/bengals-vs-browns-nfl-week-13-odds-picks-prediction-spread-betting-preview-best-bets-for-sunday/",
-      "summary": "Here's everything bettors need to know for Bengals vs. Browns in NFL Week 13",
-      "published": "Sun, 06 Dec 2026 16:25:26 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CIN",
-        "CLE"
       ]
     }
   ],
