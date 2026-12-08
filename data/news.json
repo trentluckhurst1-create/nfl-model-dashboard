@@ -1,111 +1,245 @@
 {
-  "updated_at_utc": "2026-12-07T23:20:49.839374+00:00",
-  "checked_at_utc": "2026-12-07T23:21:15.007572+00:00",
+  "updated_at_utc": "2026-12-08T08:22:24.450176+00:00",
+  "checked_at_utc": "2026-12-08T08:22:24.450176+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 10,
+      "items": 7,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 28
+      "items": 29
     },
     "FOX Sports NFL": {
-      "ok": false,
-      "items": 0,
-      "error": "ReadTimeout",
+      "ok": true,
+      "items": 23,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
     {
-      "title": "Bears coach Ben Johnson unconcerned about Caleb Williams' finger injury",
-      "url": "https://www.espn.com/nfl/story/_/id/50717005/bears-johnson-unconcerned-caleb-williams-finger-injury",
-      "summary": "Caleb Williams played through the injury on his right hand in Sunday's win against the Jaguars but had his lowest completion percentage of the season.",
-      "published": "2026-12-07T23:17:21Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "CHI",
-        "JAX"
-      ]
-    },
-    {
-      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-      "published": "2026-12-07T22:32:10Z",
-      "source": "ESPN NFL",
+      "title": "NFL Playoff Picture: AFC & NFC Seeds Heading Into Final Stretch",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-heading-final-month",
+      "summary": "Here's what the NFL playoff picture looks like after Week 13 of the regular season.",
+      "published": "Mon, 07 Dec 2026 23:40:06 -0500",
+      "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": []
     },
     {
-      "title": "Testing shows Eagles QB Jalen Hurts' blood clots have decreased, agent says",
-      "url": "https://www.espn.com/nfl/story/_/id/50716959/agent-eagles-jalen-hurts-making-positive-progress-recovery",
-      "summary": "Eagles quarterback Jalen Hurts is making positive progress in his recovery from blood clots, his agent said Monday.",
-      "published": "2026-12-07T23:16:01Z",
-      "source": "ESPN NFL",
+      "title": "2026-27 NFL Playoff Odds: Which Teams Are Favored To Make The Playoffs?",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-playoffs-odds",
+      "summary": "See the latest NFL playoff odds after Week 13.",
+      "published": "Mon, 07 Dec 2026 23:38:44 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "NFL Week 13 All-Stars: Justin Jefferson, Micah Parsons Are Playing Elite Football Again",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-week-13-all-stars-justin-jefferson-micah-parsons-brock-purdy-49ers-eagles-packers-vikings",
+      "summary": "Our weekly roundup of the league's best has some familiar faces stepping up amid quiet seasons.",
+      "published": "Mon, 07 Dec 2026 23:29:13 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026 NFL Power Rankings Week 14: The NFC Is On A Different Level This Season",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14",
+      "summary": "The AFC might be more wide open, but the NFC is far more dominant as this week's power rankings show.",
+      "published": "Mon, 07 Dec 2026 23:25:09 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Cowboys Defense Finds New Low: 3 Takeaways From The Seahawks' Win Over Dallas",
+      "url": "https://www.foxsports.com/stories/nfl/dallas-cowboys-vs-seattle-seahawks-nfl-takeaways-december-7-2026",
+      "summary": "The Cowboys couldn't stop the Seahawks on Monday night. Here are Eric Williams' takeaways from Seattle's win over Dallas.",
+      "published": "Mon, 07 Dec 2026 23:15:56 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "The Bengals Offense Isn't Built For The Playoffs: Inside Cincy's Offensive Woes",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-week-13-plays-stood-out-inside-bengals-offense-struggles",
+      "summary": "Here's a sneak peak into what has been plaguing the Bengals offense, according to Steven Ruiz.",
+      "published": "Mon, 07 Dec 2026 23:12:55 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CIN"
+      ]
+    },
+    {
+      "title": "NFL Best & Worst: From Shedeur Sanders' Surge To Trevor Lawrence's Slide",
+      "url": "https://www.foxsports.com/stories/nfl/browns-qb-shedeur-sanders-breakout-jaguars-qb-trevor-lawrence-breakdown",
+      "summary": "Week 13 superlatives: A week to remember for Shedeur Sanders and Brock Purdy; forgettable outings for Trevor Lawrence and Jayden Daniels.",
+      "published": "Mon, 07 Dec 2026 23:12:53 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026-27 Super Bowl Odds: 49ers Pull Ahead, Bills Slip After Loss To Patriots",
+      "url": "https://www.foxsports.com/stories/nfl/2026-super-bowl-odds",
+      "summary": "San Francisco is the clear favorite after Buffalo's loss in New England. See the latest Super Bowl odds after Week 13.",
+      "published": "Mon, 07 Dec 2026 23:08:50 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "NE",
+        "SF"
+      ]
+    },
+    {
+      "title": "Same Old Bills? Why Gronk & Jules Think This Buffalo Team Isn't Different From Past Years",
+      "url": "https://www.foxsports.com/stories/nfl/same-old-bills-why-gronk-jules-think-buffalo-team-isnt-different-past-years",
+      "summary": "The Bills are 10-2, but Julian Edelman and Rob Gronkowski still see trouble brewing in Buffalo.",
+      "published": "Mon, 07 Dec 2026 22:11:49 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF"
+      ]
+    },
+    {
+      "title": "Colin Cowherd Says Shedeur Sanders Outplayed Joe Burrow In Browns' Win",
+      "url": "https://www.foxsports.com/stories/the-herd-with-colin-cowherd/colin-cowherd-not-overlooking-shedeur-sanders-browns-starting-qb",
+      "summary": "Shedeur Sanders showed why Colin Cowherd came away convinced the second-year quarterback can compete with the league's best after Cleveland's win over Cincinnati on Sunday.",
+      "published": "Mon, 07 Dec 2026 20:50:33 -0500",
+      "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "qb",
+      "teams": [
+        "CLE"
+      ]
+    },
+    {
+      "title": "Big Bets Report: Bettor Turns 5 Bucks Into $15k On 13-Leg Parlay",
+      "url": "https://www.foxsports.com/stories/nfl/big-bets-report-bettor-turns-5-bucks-15k-13-leg-parlay",
+      "summary": "Patrick Everson breaks down how five bucks turned into $15k and how one bettor banked $76k on a 10-leg parlay. Here's the latest in big bets.",
+      "published": "Mon, 07 Dec 2026 18:37:33 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Jalen Hurts Injury Update: Eagles QB's Blood Clots Decreasing, Agent Confirms",
+      "url": "https://www.foxsports.com/stories/nfl/eagles-jalen-hurts-is-making-progress-in-his-recovery-from-blood-clots-his-agent-says",
+      "summary": "Jalen Hurts' agent says the Philadelphia Eagles quarterback has made \u201cpositive progress in his recovery\" from blood clots.",
+      "published": "Mon, 07 Dec 2026 18:15:52 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
       "teams": [
         "PHI"
       ]
     },
     {
-      "title": "Commanders' Dan Quinn: QB Jayden Daniels' MRI on ankle comes back clean",
-      "url": "https://www.espn.com/nfl/story/_/id/50716323/commanders-qb-daniels-mri-ankle-comes-back-clean",
-      "summary": "The MRI on Commanders QB Jayden Daniels' injured ankle came back clean, and the plan is for him to practice this week and prepare to play vs. the Texans.",
-      "published": "2026-12-07T20:49:53Z",
-      "source": "ESPN NFL",
+      "title": "Lions HC Dan Campbell Provides Updates On Jahmyr Gibbs, Penei Sewell",
+      "url": "https://www.foxsports.com/stories/nfl/lions-all-pro-tackle-penei-sewell-carted-off-against-falcons",
+      "summary": "The Lions got encouraging news Monday, with Penei Sewell possibly back in six weeks and Jahmyr Gibbs avoiding a serious ankle injury.",
+      "published": "Mon, 07 Dec 2026 16:47:33 -0500",
+      "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
-      "teams": [
-        "HOU",
-        "WAS"
-      ]
-    },
-    {
-      "title": "Justin Tucker likely to remain Chiefs' kicker, Andy Reid says",
-      "url": "https://www.espn.com/nfl/story/_/id/50715994/justin-tucker-likely-remain-chiefs-kicker-andy-reid-says",
-      "summary": "Chiefs coach Andy Reid said Monday \"there's a good chance\" kicker Justin Tucker will continue to handle the kicking duties for Sunday's game against the Bengals.",
-      "published": "2026-12-07T19:43:13Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CIN",
-        "KC"
-      ]
-    },
-    {
-      "title": "Lions OT Sewell (knee) has 'chance' to return in 6 weeks; RB Gibbs (ankle) 'sore'",
-      "url": "https://www.espn.com/nfl/story/_/id/50715988/lions-ot-sewell-knee-chance-return-six-weeks",
-      "summary": "Lions left tackle Penei Sewell (knee) has a \"chance\" to return in six weeks while running back Jahmyr Gibbs is \"sore,\" coach Dan Campbell said Monday.",
-      "published": "2026-12-07T20:06:05Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
       "teams": [
         "DET"
       ]
     },
     {
-      "title": "Rams' McVay expects Garrett to play against 49ers despite hamstring injury",
-      "url": "https://www.espn.com/nfl/story/_/id/50715337/rams-sean-mcvay-expects-myles-garrett-play-vs-49ers",
-      "summary": "Rams outside linebacker Myles Garrett (hamstring) is expected to play on Sunday against the San Francisco 49ers, coach Sean McVay said.",
-      "published": "2026-12-07T18:15:55Z",
-      "source": "ESPN NFL",
+      "title": "Dolphins QB Malik Willis To Return To Practice After Missing Four Games On IR",
+      "url": "https://www.foxsports.com/stories/nfl/dolphins-may-get-qb-malik-willis-back-this-week-as-recovery-from-core-injury-continues",
+      "summary": "The Miami Dolphins are considering quarterback Malik Willis's return to the field",
+      "published": "Mon, 07 Dec 2026 16:20:12 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "MIA"
+      ]
+    },
+    {
+      "title": "Dan Quinn's Update On Commanders QB Jayden Daniels After Ankle Injury vs. Titans",
+      "url": "https://www.foxsports.com/stories/nfl/dan-quinns-update-commanders-qb-jayden-daniels-after-ankle-injury-vs-titans",
+      "summary": "Washington Commanders head coach Dan Quinn provided an update on quarterback Jayden Daniels after his ankle injury against the Tennessee Titans.",
+      "published": "Mon, 07 Dec 2026 15:31:26 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "TEN",
+        "WAS"
+      ]
+    },
+    {
+      "title": "2026-27 NFL Odds Week 14: Lines, Spreads, Results For All 15 Games",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-odds-week-14-lines-spreads-results-all-15-games",
+      "summary": "Check out the odds for all 15 NFL Week 14 games, including Vikings-Patriots on Thursday.",
+      "published": "Mon, 07 Dec 2026 14:45:23 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "MIN",
+        "NE"
+      ]
+    },
+    {
+      "title": "Falcons' Michael Penix Jr. Expected To Miss Week 14 With Shoulder Injury",
+      "url": "https://www.foxsports.com/stories/nfl/penix-will-miss-at-least-1-game-with-shoulder-injury-as-dalton-is-expected-to-take-over-for-falcons",
+      "summary": "The Atlanta Falcons will be without quarterback Michael Penix Jr. for at least one week as they take a five-game losing streak into next Sunday\u2019s game at Cleveland.",
+      "published": "Mon, 07 Dec 2026 14:30:13 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "ATL"
+      ]
+    },
+    {
+      "title": "Davante Adams Likely Out Again For Rams; Myles Garrett On Track To Play vs. 49ers",
+      "url": "https://www.foxsports.com/stories/nfl/rams-wr-davante-adams-likely-to-miss-7th-straight-game-de-myles-garrett-remains-on-track-to-play",
+      "summary": "Receiver Davante Adams will not return to practice this week with the Los Angeles Rams, and he will almost certainly miss his seventh straight game this weekend at San Francisco.",
+      "published": "Mon, 07 Dec 2026 14:18:12 -0500",
+      "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
@@ -115,42 +249,278 @@
       ]
     },
     {
-      "title": "Falcons rule out Michael Penix Jr. (shoulder) for Week 14",
-      "url": "https://www.espn.com/nfl/story/_/id/50715286/falcons-rule-michael-penix-jr-shoulder-week-14",
-      "summary": "Quarterback Michael Penix Jr. has been ruled out for the Falcons' Week 14 game at Cleveland because of an injury to his throwing shoulder.",
-      "published": "2026-12-07T18:36:34Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "ATL"
-      ]
-    },
-    {
-      "title": "Bo Nix flies in Broncos linemen's youth coaches for Sunday's win",
-      "url": "https://www.espn.com/nfl/story/_/id/50714953/bo-nix-denver-broncos-linemen-youth-coaches",
-      "summary": "The linemen believed they were being interviewed for the team's website -- but their QB was finding out which coach meant the most to them.",
-      "published": "2026-12-07T17:58:28Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "DEN"
-      ]
-    },
-    {
-      "title": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
-      "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
-      "summary": "The Chargers have fired offensive coordinator Mike McDaniel, the team announced Monday.",
-      "published": "2026-12-07T22:18:15Z",
-      "source": "ESPN NFL",
+      "title": "Chargers Reportedly Fire Offensive Coordinator Mike McDaniel",
+      "url": "https://www.foxsports.com/stories/nfl/los-angeles-chargers-mike-mcdaniel-fired",
+      "summary": "The Los Angeles Chargers have fired offensive coordinator Mike McDaniel.",
+      "published": "Mon, 07 Dec 2026 12:35:29 -0500",
+      "source": "FOX Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
         "LAC"
+      ]
+    },
+    {
+      "title": "Monday Morning NFL Top 10 Rankings: Bears Break Into Top 2; AFC North Pair Moves In",
+      "url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-13-2026",
+      "summary": "The Bears continue moving up, while the AFC North had two teams move in. Here's Bucky Brooks' top-10 teams.",
+      "published": "Mon, 07 Dec 2026 09:34:09 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CHI"
+      ]
+    },
+    {
+      "title": "Bears QB Caleb Williams Shows NFC Dominance Over AFC; How Patriots Upset Bills",
+      "url": "https://www.foxsports.com/stories/nfl/how-patriots-upset-bills-caleb-williams-showed-nfc-better-than-afc",
+      "summary": "What the Bears' blowout reveals about conference supremacy, how the Patriots stunned Buffalo, and why two young QBs might be built to last.",
+      "published": "Mon, 07 Dec 2026 09:12:53 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "BUF",
+        "CHI",
+        "NE"
+      ]
+    },
+    {
+      "title": "NFL, CFB Weekend Recap: Upsets Swing The Pendulum Back To The Books",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-cfb-weekend-recap-upsets-swing-pendulum-back-books",
+      "summary": "After a brutal November, sportsbooks got some relief in NFL Week 13. Patrick Everson has the weekend betting recap.",
+      "published": "Mon, 07 Dec 2026 08:51:59 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "How To Bet Today's Best Games: Cowboys at Seahawks \u2014 Dec. 7",
+      "url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-cowboys-seahawks-dec-7",
+      "summary": "Check out what to know and how to bet the NFL Week 13 Monday night game.",
+      "published": "Mon, 07 Dec 2026 08:33:20 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "After 36-10 loss, Jerry Jones adamant Cowboys won't make coaching change in season",
+      "url": "https://www.espn.com/nfl/story/_/id/50720240/jones-adamant-cowboys-make-coaching-change-season",
+      "summary": "Fresh off Monday's 36-10 loss to the Seattle Seahawks that dropped Brian Schottenheimer 's record to 12-18-1, Dallas Cowboys owner and general manager Jerry Jones defiantly told reporters that he would not make a coaching change with four games remaining.",
+      "published": "2026-12-08T07:08:20Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
+      "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
+      "summary": "JSN has 1,377 receiving yards through 12 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
+      "published": "2026-12-08T05:00:13Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Sam Darnold, Seahawks' offense have impressive showing against Cowboys",
+      "url": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
+      "summary": "Seattle's defense stifles Dak Prescott and Dallas' offense, and QB Sam Darnold steps up in a dominant win.",
+      "published": "2026-12-08T06:34:52Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Seahawks poke fun at Cowboys after MNF win to headline NFL Week 13 trolls",
+      "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls",
+      "summary": "NFL teams remained petty in Week 13, led by posts from the Seattle Seahawks aimed at the Dallas Cowboys.",
+      "published": "2026-12-08T04:50:05Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys",
+      "url": "http://www.espn.com/nfl/recap?gameId=401873108",
+      "summary": "\u2014 Zach Charbonnet rushed for 111 yards and two touchdowns, and Seattle forced three turnovers by Dallas quarterback Dak Prescott as the Seahawks routed the Cowboys 36-10 on Monday night.",
+      "published": "2026-12-08T04:22:31Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Mariah Carey, John Legend, Lainey Wilson added to Super Bowl LXI lineup",
+      "url": "https://www.espn.com/nfl/story/_/id/50718972/super-bowl-lxi-adds-mariah-carey-john-legend-lainey-wilson",
+      "summary": "Mariah Carey will return to sing the national anthem at the Super Bowl in February, with John Legend and Lainey Wilson rounding out the pregame lineup.",
+      "published": "2026-12-08T03:36:35Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
+      "url": "https://www.espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
+      "summary": "What's next for Jalen Hurts, his blood clot recovery and the Eagles' timeline?",
+      "published": "2026-12-08T03:25:08Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "PHI"
+      ]
+    },
+    {
+      "title": "2027 NFL Draft order, full list of first-round picks: Cowboys loss gives Jets three picks in top 12",
+      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
+      "summary": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 12",
+      "published": "Tue, 08 Dec 2026 04:55:23 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "LAC",
+        "MIA",
+        "NYJ"
+      ]
+    },
+    {
+      "title": "Six lessons learned, NFL Week 13: Brock Purdy is MVP, Broncos find WR1, Bengals have glaring defensive problem",
+      "url": "https://www.cbssports.com/nfl/news/six-lessons-learned-nfl-week-13-brock-purdy-mvp-broncos-find-wr1/",
+      "summary": "Plus, why Mason Rudolph might actually be a better fit for the Steelers than Aaron Rodgers",
+      "published": "Tue, 08 Dec 2026 04:46:22 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CIN",
+        "DEN",
+        "PIT"
+      ]
+    },
+    {
+      "title": "NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed",
+      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
+      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+      "published": "Tue, 08 Dec 2026 04:20:03 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DEN",
+        "KC",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Week 13 grades for every team: Cowboys get failing Monday night grade, 49ers and Bears both earn 'A-'",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
+      "summary": "It was an ugly week for the Bengals",
+      "published": "Tue, 08 Dec 2026 04:10:20 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CHI",
+        "CIN",
+        "DAL",
+        "SF"
+      ]
+    },
+    {
+      "title": "Cowboys vs. Seahawks odds, picks, player props: Expert's NFL Week 13 best bets for Monday Night Football",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-picks-player-props-experts-nfl-week-13-best-bets-for-monday-night-football/",
+      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 13",
+      "published": "Tue, 08 Dec 2026 00:55:26 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Cowboys vs. Seahawks odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 13",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-monday-night-football-first-touchdown-scorer-picks-predictions-nfl-week-13/",
+      "summary": "Here are our top picks for first touchdown prediction markets for Cowboys vs. Seahawks on Monday Night Football in NFL Week 13",
+      "published": "Tue, 08 Dec 2026 00:35:13 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Cowboys vs. Seahawks odds, prediction, betting preview, start time: Monday Night Football picks, best bets",
+      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets/",
+      "summary": "Best bets and betting preview for Cowboys vs. Seahawks on Monday Night Football",
+      "published": "Tue, 08 Dec 2026 00:06:31 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
+      ]
+    },
+    {
+      "title": "Week 13 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Cowboys-Seahawks",
+      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-cowboys-seahawks/",
+      "summary": "Top Week 13 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "published": "Mon, 07 Dec 2026 23:59:22 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DAL",
+        "SEA"
       ]
     },
     {
@@ -193,24 +563,10 @@
       "teams": []
     },
     {
-      "title": "Cowboys vs. Seahawks odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 13",
-      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-monday-night-football-first-touchdown-scorer-picks-predictions-nfl-week-13/",
-      "summary": "Here are our top picks for first touchdown prediction markets for Cowboys vs. Seahawks on Monday Night Football in NFL Week 13",
-      "published": "Mon, 07 Dec 2026 22:19:59 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
       "title": "Seahawks vs. Cowboys on 'MNF': Who will come out on top as Seattle, Dallas aim to bounce back",
       "url": "https://www.cbssports.com/nfl/news/seahawks-vs-cowboys-how-to-watch-odds-preview-prediction/",
       "summary": "Plus, how to watch, a full preview and a prediction before the \"Monday Night Football\" matchup",
-      "published": "Mon, 07 Dec 2026 22:09:47 +0000",
+      "published": "Mon, 07 Dec 2026 23:25:02 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -408,21 +764,6 @@
       ]
     },
     {
-      "title": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
-      "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/",
-      "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-      "published": "Mon, 07 Dec 2026 12:45:58 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "BUF",
-        "DEN",
-        "KC"
-      ]
-    },
-    {
       "title": "Has being the NFL's highest-paid kicker changed Cowboys' Brandon Aubrey? Why Dallas doesn't think so",
       "url": "https://www.cbssports.com/nfl/news/has-being-nfls-highest-paid-kicker-changed-cowboys-brandon-aubrey/",
       "summary": "Aubrey's six missed field goals are one shy of his career high from 2024, but there's belief in Aubrey's mentality amid field goal team's struggles",
@@ -452,21 +793,6 @@
       ]
     },
     {
-      "title": "Week 13 grades for every team: Bengals get failing grade, 49ers and Bears both earn 'A-'",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
-      "summary": "It was an ugly week for the Bengals",
-      "published": "Mon, 07 Dec 2026 14:11:12 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "CIN",
-        "SF"
-      ]
-    },
-    {
       "title": "NFL odds, picks: Brinson's NFL Week 13 best bets, player props, anytime TD scorers for Sunday's matchups",
       "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-nfl-week-13-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/",
       "summary": "Back road favorites Detroit and Washington, take Minnesota to roll at home and get value on Bijan Robinson and Josh Jacobs",
@@ -476,65 +802,6 @@
       "trust": "NETWORK",
       "category": "game",
       "teams": []
-    },
-    {
-      "title": "2027 NFL Draft order, full list of first-round picks: Titans win drops them to third, Eagles slide into Top 10",
-      "url": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-full-list-of-first-round-picks-chargers-hold-no-1-pick/",
-      "summary": "The Chargers and Dolphins are locked in a battle for the top overall pick, while the Jets hold three selections inside the top 13",
-      "published": "Mon, 07 Dec 2026 04:29:51 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "LAC",
-        "MIA",
-        "NYJ",
-        "PHI",
-        "TEN"
-      ]
-    },
-    {
-      "title": "Justin Jefferson answers critics with 219-yard masterpiece in Vikings' win: 'I feel like myself again'",
-      "url": "https://www.cbssports.com/nfl/news/justin-jefferson-stats-vikings-panthers-2026/",
-      "summary": "Justin Jefferson erupted for 13 catches, 219 yards and a touchdown, leading the Vikings past the Panthers and reminding the NFL why he's one of the league's most feared receivers",
-      "published": "Mon, 07 Dec 2026 03:03:22 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CAR",
-        "MIN"
-      ]
-    },
-    {
-      "title": "Week 13 overreactions: Shedeur Sanders the Browns' answer at QB? Packers playoff-bound?",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-overreactions-shedeur-sanders-browns-packers/",
-      "summary": "Plus, the temperature rises on one hot-seat coach",
-      "published": "Mon, 07 Dec 2026 14:43:26 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CLE",
-        "GB"
-      ]
-    },
-    {
-      "title": "Chargers, Dolphins eliminated from NFL playoffs: Biggest offseason questions for both teams",
-      "url": "https://www.cbssports.com/nfl/news/chargers-dolphins-eliminated-nfl-playoffs-offseason-questions-nfl-draft/",
-      "summary": "Miami knew it was in for a tough season, but Los Angeles was the NFL's biggest disappointment",
-      "published": "Mon, 07 Dec 2026 01:45:35 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "LAC",
-        "MIA"
-      ]
     }
   ],
   "reporters": []
