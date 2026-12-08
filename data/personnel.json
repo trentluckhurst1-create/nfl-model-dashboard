@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
   "status": "PARTIAL",
-  "updated_at_utc": "2026-12-08T08:33:38.903191+00:00",
+  "updated_at_utc": "2026-12-08T20:51:15.966411+00:00",
   "source": "ESPN_PUBLIC_TEAM_ENDPOINTS",
   "coverage": {
     "rosters": 32,
@@ -49,7 +49,7 @@
   ],
   "teams": {
     "ARI": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "5151948",
@@ -746,7 +746,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/22/depthcharts"
     },
     "ATL": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4568510",
@@ -1387,7 +1387,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/1/depthcharts"
     },
     "BAL": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4690013",
@@ -2044,7 +2044,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/33/depthcharts"
     },
     "BUF": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "3918298",
@@ -2637,7 +2637,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/2/depthcharts"
     },
     "CAR": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4678008",
@@ -3302,7 +3302,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/29/depthcharts"
     },
     "CHI": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4243315",
@@ -3991,7 +3991,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/3/depthcharts"
     },
     "CIN": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4879478",
@@ -4584,7 +4584,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/4/depthcharts"
     },
     "CLE": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4597310",
@@ -4963,14 +4963,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4251125.png"
         },
         {
-          "id": "4876017",
-          "name": "Carson Schwesinger",
-          "position": "LB",
-          "jersey": "49",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4876017.png"
-        },
-        {
           "id": "4035505",
           "name": "Daniel Thomas",
           "position": "S",
@@ -5083,6 +5075,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4565859.png"
         },
         {
+          "id": "4876017",
+          "name": "Carson Schwesinger",
+          "position": "LB",
+          "jersey": "49",
+          "status": "Day-To-Day",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4876017.png"
+        },
+        {
           "id": "4374280",
           "name": "Edefuan Ulofoshio",
           "position": "LB",
@@ -5113,6 +5113,14 @@
           "jersey": "",
           "status": "Practice Squad",
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035817.png"
+        },
+        {
+          "id": "4426689",
+          "name": "Ulysses Bentley IV",
+          "position": "RB",
+          "jersey": "",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426689.png"
         },
         {
           "id": "5160391",
@@ -5171,6 +5179,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/college-football/players/full/4690083.png"
         },
         {
+          "id": "3116724",
+          "name": "Germaine Pratt",
+          "position": "LB",
+          "jersey": "",
+          "status": "Practice Squad",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116724.png"
+        },
+        {
           "id": "4683129",
           "name": "Khordae Sydnor",
           "position": "DE",
@@ -5217,7 +5233,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/5/depthcharts"
     },
     "DAL": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4426663",
@@ -5842,7 +5858,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/6/depthcharts"
     },
     "DEN": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4383440",
@@ -6491,7 +6507,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/7/depthcharts"
     },
     "DET": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4241217",
@@ -7196,7 +7212,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/8/depthcharts"
     },
     "GB": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4242390",
@@ -7861,7 +7877,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/9/depthcharts"
     },
     "HOU": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4362732",
@@ -8558,7 +8574,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/34/depthcharts"
     },
     "IND": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "5153650",
@@ -9191,7 +9207,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/11/depthcharts"
     },
     "JAX": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "2576336",
@@ -9880,7 +9896,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/30/depthcharts"
     },
     "KC": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4912218",
@@ -10553,7 +10569,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/12/depthcharts"
     },
     "LAC": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4683487",
@@ -11210,7 +11226,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/24/depthcharts"
     },
     "LA": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4360797",
@@ -11605,6 +11621,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875196.png"
         },
         {
+          "id": "4240545",
+          "name": "Bryce Baringer",
+          "position": "P",
+          "jersey": "",
+          "status": "Active",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240545.png"
+        },
+        {
           "id": "2575907",
           "name": "Joe Cardona",
           "position": "LS",
@@ -11907,7 +11931,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/14/depthcharts"
     },
     "LV": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4603186",
@@ -12524,7 +12548,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/13/depthcharts"
     },
     "MIA": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4685246",
@@ -13149,7 +13173,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/15/depthcharts"
     },
     "MIN": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4708049",
@@ -13520,14 +13544,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4565190.png"
         },
         {
-          "id": "3133487",
-          "name": "Andrew Van Ginkel",
-          "position": "LB",
-          "jersey": "43",
-          "status": "Active",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3133487.png"
-        },
-        {
           "id": "16772",
           "name": "Kyle Van Noy",
           "position": "LB",
@@ -13664,6 +13680,14 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428421.png"
         },
         {
+          "id": "3133487",
+          "name": "Andrew Van Ginkel",
+          "position": "LB",
+          "jersey": "43",
+          "status": "Day-To-Day",
+          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3133487.png"
+        },
+        {
           "id": "4705513",
           "name": "Da'Veawn Armstead",
           "position": "CB",
@@ -13798,7 +13822,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/16/depthcharts"
     },
     "NE": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4362890",
@@ -14439,7 +14463,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/17/depthcharts"
     },
     "NO": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4685260",
@@ -15064,7 +15088,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/18/depthcharts"
     },
     "NYG": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4570296",
@@ -15643,14 +15667,6 @@
           "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360516.png"
         },
         {
-          "id": "4240545",
-          "name": "Bryce Baringer",
-          "position": "P",
-          "jersey": "",
-          "status": "Practice Squad",
-          "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240545.png"
-        },
-        {
           "id": "5393270",
           "name": "Grant Finley",
           "position": "FB",
@@ -15745,7 +15761,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/19/depthcharts"
     },
     "NYJ": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4685247",
@@ -16394,7 +16410,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/20/depthcharts"
     },
     "PHI": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "3929630",
@@ -17011,7 +17027,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/21/depthcharts"
     },
     "PIT": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4714771",
@@ -17660,7 +17676,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/23/depthcharts"
     },
     "SEA": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4576297",
@@ -18333,7 +18349,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/26/depthcharts"
     },
     "SF": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "15818",
@@ -19030,7 +19046,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/25/depthcharts"
     },
     "TB": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4429251",
@@ -19607,7 +19623,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/27/depthcharts"
     },
     "TEN": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "4883647",
@@ -20264,7 +20280,7 @@
       "depth_endpoint": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/10/depthcharts"
     },
     "WAS": {
-      "as_of": "2026-12-08T08:33:38.903191+00:00",
+      "as_of": "2026-12-08T20:51:15.966411+00:00",
       "roster": [
         {
           "id": "3115922",
