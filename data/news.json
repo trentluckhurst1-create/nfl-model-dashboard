@@ -1,25 +1,140 @@
 {
-  "updated_at_utc": "2026-12-09T05:06:15.338519+00:00",
-  "checked_at_utc": "2026-12-09T05:06:15.338519+00:00",
+  "updated_at_utc": "2026-12-09T18:53:45.989019+00:00",
+  "checked_at_utc": "2026-12-09T18:53:45.989019+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 9,
+      "items": 3,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 29
+      "items": 32
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 18,
+      "items": 20,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
+    {
+      "title": "2026-27 NFL Odds Week 14: Lines, Spreads, Results For All 15 Games",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-odds-week-14-lines-spreads-results-all-15-games",
+      "summary": "Check out the odds for all 15 NFL Week 14 games, including Vikings-Patriots on Thursday.",
+      "published": "Wed, 09 Dec 2026 13:39:10 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "MIN",
+        "NE"
+      ]
+    },
+    {
+      "title": "Texans Make Rough Injury Decision On Veteran RB David Montgomery",
+      "url": "https://www.foxsports.com/stories/nfl/david-montgomery-injury-news-texans-running-backs",
+      "summary": "The Houston Texans announced that they've placed veteran running back David Montgomery on injured reserve.",
+      "published": "Wed, 09 Dec 2026 13:24:06 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "HOU"
+      ]
+    },
+    {
+      "title": "Why Can't Everyone Embrace The New Patrick Mahomes?",
+      "url": "https://www.foxsports.com/stories/nfl/why-cant-everyone-embrace-new-patrick-mahomes",
+      "summary": "People still expect Patrick Mahomes to be a hybrid of Tom Brady and Peyton Manning, but at age 31, he\u2019s actually a better QB than ever.",
+      "published": "Wed, 09 Dec 2026 12:28:59 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": []
+    },
+    {
+      "title": "Seahawks Reportedly Sign RB Joe Mixon Following Jadarian Price's Knee Injury",
+      "url": "https://www.foxsports.com/stories/nfl/seattle-seahawks-joe-mixon-signing-practice-squad",
+      "summary": "The Seahawks have added to their backfield depth after losing Jadarian Price for the season.",
+      "published": "Wed, 09 Dec 2026 10:32:34 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA"
+      ]
+    },
+    {
+      "title": "2026 NFL AFC, NFC Title Odds: Bills, 49ers Still On Top",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-afc-nfc-title-odds",
+      "summary": "Heading into Week 13, both conference title races are heating up. See the latest odds.",
+      "published": "Wed, 09 Dec 2026 10:20:26 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "SF"
+      ]
+    },
+    {
+      "title": "2026 NFL Odds: Which Teams Are Favored To Vie For Super Bowl LXI?",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-which-teams-favored-vie-super-bowl-lxi",
+      "summary": "Books expect S.F. to be in the Super Bowl. Who will meet it there is up for debate. See the odds for the most likely SBLXI matchups.",
+      "published": "Wed, 09 Dec 2026 10:17:19 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026 NFL Comeback Player Of The Year Odds: Patrick Mahomes Clear Favorite",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-comeback-player-year",
+      "summary": "Patrick Mahomes extends his lead as the favorite for NFL Comeback Player of the Year. Here\u2019s how the odds shifted after Week 13.",
+      "published": "Wed, 09 Dec 2026 10:11:18 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026-27 NFL No. 1 Seed Odds: Who Can Challenge Bills, 49ers?",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-afc-nfc-no-1-seed-odds",
+      "summary": "The Bills and 49ers continue to lead the pack. See the latest NFL No. 1 seed odds heading into Week 14.",
+      "published": "Wed, 09 Dec 2026 10:04:53 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "SF"
+      ]
+    },
+    {
+      "title": "Favorite 'Dogs: Back Jets To Pull Upset Over Broncos",
+      "url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-jets-pull-upset-over-broncos",
+      "summary": "Will Hill is putting his money on the Jets to upset the Broncos in Week 14. Here's why.",
+      "published": "Wed, 09 Dec 2026 08:57:58 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DEN",
+        "NYJ"
+      ]
+    },
     {
       "title": "NFL, CFB Weekend Recap: Upsets Swing The Pendulum Back To The Books",
       "url": "https://www.foxsports.com/stories/nfl/nfl-cfb-weekend-recap-upsets-swing-pendulum-back-books",
@@ -153,195 +268,220 @@
       "teams": []
     },
     {
-      "title": "2026-27 NFL DPOY Odds: Houston's Will Anderson Jr. Favored",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-defensive-player-year-odds",
-      "summary": "Check out the latest odds for the 2026 NFL Defensive Player of the Year award.",
-      "published": "Tue, 08 Dec 2026 13:54:35 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "2026-27 NFL DROY Odds: Heavy Favorite David Bailey Separates From Field",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-defensive-rookie-year-odds",
-      "summary": "A young star in New York is running away with the race for Defensive Rookie of the Year. See who's at the top of the oddsboard.",
-      "published": "Tue, 08 Dec 2026 12:39:58 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Vikings Reportedly Dealt Crushing Andrew Van Ginkel Injury News",
-      "url": "https://www.foxsports.com/stories/nfl/andrew-van-ginkel-injury-news-update-vikings-schedule",
-      "summary": "Minnesota Vikings linebacker Andrew Van Ginkel will reportedly miss the rest of the season due to a shoulder injury.",
-      "published": "Tue, 08 Dec 2026 11:56:53 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Texans place RB David Montgomery on injured reserve with foot injury",
+      "url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+      "summary": "The Texans have placed running back David Montgomery on injured reserve, the team announced Wednesday.",
+      "published": "2026-12-09T17:53:28Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
       "teams": [
-        "MIN"
+        "HOU"
       ]
     },
     {
-      "title": "2026-27 NFL Odds: Which Teams Are Favored To Win Their Divisions After Week 13?",
-      "url": "https://www.foxsports.com/stories/nfl/2026-2027-nfl-odds-division-winner",
-      "summary": "Check out the latest NFL division odds, as a few surprises continue to unfurl with the regular season creeping toward its end.",
-      "published": "Tue, 08 Dec 2026 10:07:19 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Falcons put QB Michael Penix (shoulder) on IR, possibly ending his season",
+      "url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+      "summary": "Falcons quarterback Michael Penix Jr. was placed on injured reserve Wednesday because of the shoulder injury he suffered in Sunday's loss to the Lions.",
+      "published": "2026-12-09T18:12:05Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "ATL",
+        "DET"
+      ]
+    },
+    {
+      "title": "NFL Week 14 latest intel, buzz questions, news, fantasy tips: What we're hearing",
+      "url": "https://www.espn.com/nfl/story/_/id/50722406/week-14-buzz-fantasy-predictions-graziano-fowler-2026",
+      "summary": "Could we see retread coaching hires? Is there any concern in Buffalo? Are things back to normal in Pittsburgh? And which QB2s could get QB1 interest in 2027?",
+      "published": "2026-12-09T15:53:55Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": []
     },
     {
-      "title": "2026-27 NFL MVP Odds: Brock Purdy Passes Joe Burrow As Favorite",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-mvp-odds",
-      "summary": "The 49ers' QB is beginning to separate himself from the pack after a stellar Week 13 performance.",
-      "published": "Tue, 08 Dec 2026 09:32:37 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Ranking Falcons vs. Browns storylines: Shedeur Sanders vs. Kevin Stefanski, the 'prank call,' and more",
+      "url": "https://www.cbssports.com/nfl/news/ranking-falcons-browns-storylines-shedeur-sanders-kevin-stefanski-draft-prank-call/",
+      "summary": "Kevin Stefanski heads back to Cleveland to face a quarterback he reportedly doubted, while the Browns try to protect their postseason hopes behind Shedeur Sanders",
+      "published": "Wed, 09 Dec 2026 18:13:16 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "qb",
       "teams": [
-        "SF"
+        "ATL",
+        "CLE"
       ]
     },
     {
-      "title": "NFL Playoff Picture: AFC & NFC Seeds Heading Into Final Stretch",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-heading-final-month",
-      "summary": "Here's what the NFL playoff picture looks like after Week 13 of the regular season.",
-      "published": "Mon, 07 Dec 2026 23:40:06 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "2026-27 NFL Playoff Odds: Which Teams Are Favored To Make The Playoffs?",
-      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-playoffs-odds",
-      "summary": "See the latest NFL playoff odds after Week 13.",
-      "published": "Mon, 07 Dec 2026 23:38:44 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
-      "url": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
-      "summary": "With Jadarian Price out for the season, the Seahawks moved to reinforce their running back depth by signing veteran Joe Mixon to their practice squad, a source told ESPN on Tuesday.",
-      "published": "2026-12-09T02:00:47Z",
-      "source": "ESPN NFL",
+      "title": "Texans run struggles continue: RB David Montgomery to miss season with foot injury, per report",
+      "url": "https://www.cbssports.com/nfl/news/texans-rb-david-montgomery-miss-remainder-season-due-foot-injury/",
+      "summary": "Second-year back Woody Marks and Emari Demercado will lead Houston's backfield as the 5-7 Texans try to salvage their slim playoff hopes",
+      "published": "Wed, 09 Dec 2026 17:59:16 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "injury",
       "teams": [
+        "HOU"
+      ]
+    },
+    {
+      "title": "Mike Renner's 2027 NFL Draft Big Board: Ranking top 200 prospects before bowl season kicks off",
+      "url": "https://www.cbssports.com/nfl/draft/news/mike-renner-2027-nfl-draft-big-board-top-200-prospects-bowl-season/",
+      "summary": "Conference championships are in the books, and while Jeremiah Smith remains the top prospect, Renner's big board has major shakeups as a new QB enters the top 10.",
+      "published": "Wed, 09 Dec 2026 18:18:33 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": []
+    },
+    {
+      "title": "Predicting full 14-team NFL playoff field heading into Week 14: Steelers win AFC North, Seahawks sneak in",
+      "url": "https://www.cbssports.com/nfl/news/predicting-2026-nfl-playoff-field-week-14-steelers/",
+      "summary": "Here are the 14 teams projected to make the NFL playoffs this year",
+      "published": "Wed, 09 Dec 2026 17:26:00 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "PIT",
         "SEA"
       ]
     },
     {
-      "title": "Ex-Ravens star Haloti Ngata remembered as gentle giant at funeral service",
-      "url": "https://www.espn.com/nfl/story/_/id/50725879/ex-ravens-star-haloti-ngata-hailed-gentle-giant-funeral",
-      "summary": "Ray Lewis and Bo Jackson were among the hundreds of family, friends, former teammates and coaches who gathered to pay tribute to Haloti Ngata, who died Nov. 30 at age 42.",
-      "published": "2026-12-09T00:20:14Z",
-      "source": "ESPN NFL",
+      "title": "Bengals vs. Chiefs: Historic NFL trend favors Joe Burrow over Patrick Mahomes",
+      "url": "https://www.cbssports.com/nfl/news/bengals-vs-chiefs-nfl-joe-burrow-patrick-mahomes-2026/",
+      "summary": "Joe Burrow holds a 3-2 career edge over Patrick Mahomes and enters the Chiefs-Bengals Week 14 showdown with a remarkable historical trend in his favor",
+      "published": "Wed, 09 Dec 2026 15:56:30 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "BAL"
+        "CIN",
+        "KC"
       ]
     },
     {
-      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-      "published": "2026-12-08T22:33:38Z",
-      "source": "ESPN NFL",
+      "title": "Should we be worried about Josh Allen? Or are the Bills finally giving Superman some help?",
+      "url": "https://www.cbssports.com/nfl/news/should-worried-josh-allen-bills-finally-superman-help/",
+      "summary": "What Allen's previous slumps and Buffalo's defensive resurgence tell us about its Super Bowl chances",
+      "published": "Wed, 09 Dec 2026 16:11:10 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
-      "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
-      "summary": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
-      "published": "2026-12-08T23:41:20Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
       "teams": [
-        "CHI"
+        "BUF"
       ]
     },
     {
-      "title": "2026 NFL pass rush, run stop, blocking win rate rankings",
-      "url": "https://www.espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
-      "summary": "Our win rate metrics stack the NFL's top teams and players in run blocking, run stopping, pass protection and pass rushing.",
-      "published": "2026-12-08T17:11:44Z",
-      "source": "ESPN NFL",
+      "title": "NFL Week 14 QB Power Rankings: Brock Purdy is No. 1, but how far should Josh Allen fall?",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-qb-power-rankings-brock-purdy-josh-allen-2026/",
+      "summary": "Brock Purdy claims the No. 1 spot after a four-touchdown performance, while Shedeur Sanders surges 11 places and Josh Allen falls to the edge of the top 10",
+      "published": "Wed, 09 Dec 2026 15:07:01 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "game",
+      "category": "qb",
       "teams": []
     },
     {
-      "title": "Roethlisberger, Peterson, Gronkowski, Brown, Sherman advance in HOF voting",
-      "url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
-      "summary": "Ben Roethlisberger, Adrian Peterson, Rob Gronkowski, Antonio Brown and Richard Sherman -- all first-time eligible players -- were among 25 former players who advanced in the Pro Football Hall of Fame's revamped voting process.",
-      "published": "2026-12-08T20:16:50Z",
-      "source": "ESPN NFL",
+      "title": "Saints vs. Panthers NFL picks: New Orleans likely to join unwanted exclusive club Sunday on CBS",
+      "url": "https://www.cbssports.com/betting/news/saints-vs-panthers-nfl-picks-new-orleans-likely-to-join-unwanted-exclusive-club-sunday-on-cbs/",
+      "summary": "The Saints have trailed in 29 straight games ahead of visiting the Panthers Sunday on CBS",
+      "published": "Wed, 09 Dec 2026 14:44:57 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Vikings LB Andrew Van Ginkel (shoulder) out for season",
-      "url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
-      "summary": "Vikings linebacker Andrew Van Ginkel will miss the rest of the season with a shoulder injury that will require surgery.",
-      "published": "2026-12-08T18:21:43Z",
-      "source": "ESPN NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
       "teams": [
-        "MIN"
+        "CAR",
+        "NO"
       ]
     },
     {
-      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 13",
-      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "summary": "With Week 14 on deck, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
-      "published": "2026-12-08T18:39:21Z",
-      "source": "ESPN NFL",
+      "title": "NFL Week 14 upset alert: Patriots, Jets, Packers are three live home underdogs",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-upset-alert-patriots-jets-packers-2026/",
+      "summary": "Breaking down five potential NFL Week 14 upsets, including the Patriots against the Vikings and the Packers against the Bills",
+      "published": "Wed, 09 Dec 2026 15:10:43 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "GB",
+        "MIN",
+        "NE",
+        "NYJ"
+      ]
+    },
+    {
+      "title": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
+      "url": "https://www.cbssports.com/nba/news/celtics-spurs-advance-to-nba-cup-final-michigan-finds-new-focus-for-coaching-search/",
+      "summary": "Plus Pete Prisco's Week 14 NFL Power Rankings",
+      "published": "Wed, 09 Dec 2026 14:07:02 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": []
     },
     {
-      "title": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott",
-      "url": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
-      "summary": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
-      "published": "2026-12-08T18:53:39Z",
-      "source": "ESPN NFL",
+      "title": "NFL Week 14 picks, predictions, best bets: Packers further Josh Allen's slump, Jets stun Broncos",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-predictions-best-bets-packers-bills-jets-2026/",
+      "summary": "Tyler Sullivan picks every game on the Week 14 schedule, including five locks against the spread",
+      "published": "Wed, 09 Dec 2026 12:54:03 +0000",
+      "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "LA",
-        "LAC",
-        "SF"
+        "DEN",
+        "GB",
+        "NYJ"
+      ]
+    },
+    {
+      "title": "Prisco's Week 14 NFL picks: Vikings handle Patriots on 'TNF,' Packers upset Bills, more",
+      "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-14-nfl-picks-packers-bills-jaguars-steelers/",
+      "summary": "Pete Prisco reveals all of his Week 14 picks, including the Seahawks to roll over the Giants",
+      "published": "Wed, 09 Dec 2026 12:50:46 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "GB",
+        "MIN",
+        "NE",
+        "NYG",
+        "SEA"
+      ]
+    },
+    {
+      "title": "AFC playoff picture: Ranking wild card contenders as Patriots earn statement win, Texans tumble",
+      "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-ranking-wild-card-contenders-patriots-texans-steelers/",
+      "summary": "After Week 14, the postseason bubble is shrinking, and New England and Houston are moving in opposite directions",
+      "published": "Wed, 09 Dec 2026 14:36:01 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU",
+        "NE"
       ]
     },
     {
@@ -598,144 +738,6 @@
         "DEN",
         "KC",
         "SEA"
-      ]
-    },
-    {
-      "title": "Week 13 grades for every team: Cowboys get failing Monday night grade, 49ers and Bears both earn 'A-'",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-grades-for-all-32-teams-bengals-fail-49ers-bears-bills/",
-      "summary": "It was an ugly week for the Bengals",
-      "published": "Tue, 08 Dec 2026 04:10:20 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "CHI",
-        "CIN",
-        "DAL",
-        "SF"
-      ]
-    },
-    {
-      "title": "Cowboys vs. Seahawks odds, picks, player props: Expert's NFL Week 13 best bets for Monday Night Football",
-      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-picks-player-props-experts-nfl-week-13-best-bets-for-monday-night-football/",
-      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Monday Night Football in NFL Week 13",
-      "published": "Tue, 08 Dec 2026 00:55:26 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Cowboys vs. Seahawks odds: Monday Night Football first touchdown scorer picks, predictions for NFL Week 13",
-      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-monday-night-football-first-touchdown-scorer-picks-predictions-nfl-week-13/",
-      "summary": "Here are our top picks for first touchdown prediction markets for Cowboys vs. Seahawks on Monday Night Football in NFL Week 13",
-      "published": "Tue, 08 Dec 2026 00:35:13 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Cowboys vs. Seahawks odds, prediction, betting preview, start time: Monday Night Football picks, best bets",
-      "url": "https://www.cbssports.com/betting/news/cowboys-vs-seahawks-odds-prediction-betting-preview-start-time-monday-night-football-picks-best-bets/",
-      "summary": "Best bets and betting preview for Cowboys vs. Seahawks on Monday Night Football",
-      "published": "Tue, 08 Dec 2026 00:06:31 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Week 13 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Cowboys-Seahawks",
-      "url": "https://www.cbssports.com/betting/news/week-13-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-cowboys-seahawks/",
-      "summary": "Top Week 13 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "published": "Mon, 07 Dec 2026 23:59:22 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Cowboys' Joey Porter Jr. to shadow Seahawks' Jaxon Smith-Njigba on 'MNF?'",
-      "url": "https://www.cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes/",
-      "summary": "Porter Jr. hasn't chased down an individual wide receiver this season in Dallas, but the NFL's best wide receiver might demand it",
-      "published": "Mon, 07 Dec 2026 22:39:27 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Jalen Hurts health update: Eagles QB sees decrease in blood clots as independent review of events is underway",
-      "url": "https://www.cbssports.com/nfl/news/jalen-hurts-health-update-eagles-decrease-blood-clots-independent-review-underway/",
-      "summary": "Hurts last played for Philadelphia in Week 5 against the Jaguars",
-      "published": "Mon, 07 Dec 2026 22:28:42 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "JAX",
-        "PHI"
-      ]
-    },
-    {
-      "title": "Austin Simmons set to declare for NFL Draft: Missouri star QB projects as potential first-round pick",
-      "url": "https://www.cbssports.com/college-football/news/austin-simmons-nfl-draft-missouri-qb-first-round-pick/",
-      "summary": "Simmons initially re-signed to stay at Mizzou for 2027, but is now headed off to the NFL as a potential top pick",
-      "published": "Mon, 07 Dec 2026 22:27:53 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
-      "teams": []
-    },
-    {
-      "title": "Seahawks vs. Cowboys on 'MNF': Who will come out on top as Seattle, Dallas aim to bounce back",
-      "url": "https://www.cbssports.com/nfl/news/seahawks-vs-cowboys-how-to-watch-odds-preview-prediction/",
-      "summary": "Plus, how to watch, a full preview and a prediction before the \"Monday Night Football\" matchup",
-      "published": "Mon, 07 Dec 2026 23:25:02 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "DAL",
-        "SEA"
-      ]
-    },
-    {
-      "title": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
-      "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans/",
-      "summary": "Daniels got hurt on the Commanders' second play from scrimmage on Sunday",
-      "published": "Mon, 07 Dec 2026 20:25:49 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "WAS"
       ]
     }
   ],
