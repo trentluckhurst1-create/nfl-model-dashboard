@@ -1,12 +1,12 @@
 {
-  "updated_at_utc": "2026-12-08T20:41:35.328475+00:00",
-  "checked_at_utc": "2026-12-08T20:41:35.328475+00:00",
+  "updated_at_utc": "2026-12-09T05:06:15.338519+00:00",
+  "checked_at_utc": "2026-12-09T05:06:15.338519+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 2,
+      "items": 9,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
@@ -15,11 +15,95 @@
     },
     "FOX Sports NFL": {
       "ok": true,
-      "items": 22,
+      "items": 18,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
+    {
+      "title": "NFL, CFB Weekend Recap: Upsets Swing The Pendulum Back To The Books",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-cfb-weekend-recap-upsets-swing-pendulum-back-books",
+      "summary": "After a brutal November, sportsbooks got some relief in NFL Week 13. Patrick Everson has the weekend betting recap.",
+      "published": "Tue, 08 Dec 2026 20:53:40 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "What Caleb Williams Must Do Next In His Ascension To Becoming An Elite QB",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-week-13-qb-notebook-caleb-williams-bo-nix-shedeur-sanders-joe-burrow",
+      "summary": "Steven Ruiz empties his QB notebook from Week 13, headlined by Caleb Williams and Bo Nix.",
+      "published": "Tue, 08 Dec 2026 20:40:25 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": []
+    },
+    {
+      "title": "Mahomes Mountain Week 14: Brock Purdy Reclaims The Throne, Joe Milton Tumbles",
+      "url": "https://www.foxsports.com/stories/nfl/mahomes-mountain-week-14-brock-purdy-claims-throne-trevor-lawrence-tumbles",
+      "summary": "Nick Wright\u2019s quarterback hierarchy saw a handful of names tumble this week but one name stayed at the top of the mountain.",
+      "published": "Tue, 08 Dec 2026 20:09:08 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": []
+    },
+    {
+      "title": "NFL Head Coach Hot Seat Rankings: Is Brian Schottenheimer The Most In Trouble?",
+      "url": "https://www.foxsports.com/stories/nfl/nfl-head-coach-hot-seat-rankings-brian-schottenheimer-cowboys-nick-sirianni-eagles-mike-mccarthy-steelers",
+      "summary": "NFL sources don't expect as many head coach firings as there were last season, but there are 10 coaches who know their seats are getting a little warm.",
+      "published": "Tue, 08 Dec 2026 20:01:38 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Herd Hierarchy: Bills Tumble, Steelers & Vikings Enter Top 10; Who Is No. 1?",
+      "url": "https://www.foxsports.com/stories/nfl/herd-hierarchy-week-14",
+      "summary": "After a 26-24 loss to the New England Patriots, Buffalo plummeted from No. 3 to No. 9 in Cowherd's latest Herd Hierarchy, with Cowherd declaring that \"the offense is broken.\"",
+      "published": "Tue, 08 Dec 2026 16:51:07 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "BUF",
+        "MIN",
+        "NE",
+        "PIT"
+      ]
+    },
+    {
+      "title": "It's The Year Of The Backup Quarterback, And Cardinals' Kedon Slovis Personified It",
+      "url": "https://www.foxsports.com/stories/nfl/backup-quarterback-cardinals-kedon-slovis",
+      "summary": "Is it the Year of the Backup QB? We believe so, and Kedon Slovis is the latest example for why that's the case. Here's more on his surprising journey.",
+      "published": "Tue, 08 Dec 2026 16:25:44 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "ARI"
+      ]
+    },
+    {
+      "title": "2026-27 NFL OROY Odds: Carnell Tate Passes Mendoza After Historic Performance",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-offensive-rookie-year-odds",
+      "summary": "A historic Week 13 performance shook up the NFL Offensive Rookie of the Year race. See who tops the latest oddsboard after Week 13.",
+      "published": "Tue, 08 Dec 2026 15:39:27 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
     {
       "title": "Jerry Jones Confirms Brian Schottenheimer Will Coach Rest Of Cowboys' 2026 Season",
       "url": "https://www.foxsports.com/stories/nfl/jerry-jones-insists-that-brian-schottenheimer-will-finish-the-season-for-the-fading-cowboys",
@@ -150,141 +234,53 @@
       "teams": []
     },
     {
-      "title": "NFL Week 13 All-Stars: Justin Jefferson, Micah Parsons Are Playing Elite Football Again",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-week-13-all-stars-justin-jefferson-micah-parsons-brock-purdy-49ers-eagles-packers-vikings",
-      "summary": "Our weekly roundup of the league's best has some familiar faces stepping up amid quiet seasons.",
-      "published": "Mon, 07 Dec 2026 23:29:13 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Source: Seahawks adding Joe Mixon to practice squad to bolster backfield depth",
+      "url": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
+      "summary": "With Jadarian Price out for the season, the Seahawks moved to reinforce their running back depth by signing veteran Joe Mixon to their practice squad, a source told ESPN on Tuesday.",
+      "published": "2026-12-09T02:00:47Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "2026 NFL Power Rankings Week 14: The NFC Is On A Different Level This Season",
-      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-14",
-      "summary": "The AFC might be more wide open, but the NFC is far more dominant as this week's power rankings show.",
-      "published": "Mon, 07 Dec 2026 23:25:09 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Cowboys Defense Finds New Low: 3 Takeaways From The Seahawks' Win Over Dallas",
-      "url": "https://www.foxsports.com/stories/nfl/dallas-cowboys-vs-seattle-seahawks-nfl-takeaways-december-7-2026",
-      "summary": "The Cowboys couldn't stop the Seahawks on Monday night. Here are Eric Williams' takeaways from Seattle's win over Dallas.",
-      "published": "Mon, 07 Dec 2026 23:15:56 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
+      "category": "injury",
       "teams": [
-        "DAL",
         "SEA"
       ]
     },
     {
-      "title": "The Bengals Offense Isn't Built For The Playoffs: Inside Cincy's Offensive Woes",
-      "url": "https://www.foxsports.com/stories/nfl/nfl-week-13-plays-stood-out-inside-bengals-offense-struggles",
-      "summary": "Here's a sneak peak into what has been plaguing the Bengals offense, according to Steven Ruiz.",
-      "published": "Mon, 07 Dec 2026 23:12:55 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Ex-Ravens star Haloti Ngata remembered as gentle giant at funeral service",
+      "url": "https://www.espn.com/nfl/story/_/id/50725879/ex-ravens-star-haloti-ngata-hailed-gentle-giant-funeral",
+      "summary": "Ray Lewis and Bo Jackson were among the hundreds of family, friends, former teammates and coaches who gathered to pay tribute to Haloti Ngata, who died Nov. 30 at age 42.",
+      "published": "2026-12-09T00:20:14Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": [
-        "CIN"
+        "BAL"
       ]
     },
     {
-      "title": "NFL Best & Worst: From Shedeur Sanders' Surge To Trevor Lawrence's Slide",
-      "url": "https://www.foxsports.com/stories/nfl/browns-qb-shedeur-sanders-breakout-jaguars-qb-trevor-lawrence-breakdown",
-      "summary": "Week 13 superlatives: A week to remember for Shedeur Sanders and Brock Purdy; forgettable outings for Trevor Lawrence and Jayden Daniels.",
-      "published": "Mon, 07 Dec 2026 23:12:53 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "2026-27 Super Bowl Odds: 49ers Pull Ahead, Bills Slip After Loss To Patriots",
-      "url": "https://www.foxsports.com/stories/nfl/2026-super-bowl-odds",
-      "summary": "San Francisco is the clear favorite after Buffalo's loss in New England. See the latest Super Bowl odds after Week 13.",
-      "published": "Mon, 07 Dec 2026 23:08:50 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "BUF",
-        "NE",
-        "SF"
-      ]
-    },
-    {
-      "title": "Same Old Bills? Why Gronk & Jules Think This Buffalo Team Isn't Different From Past Years",
-      "url": "https://www.foxsports.com/stories/nfl/same-old-bills-why-gronk-jules-think-buffalo-team-isnt-different-past-years",
-      "summary": "The Bills are 10-2, but Julian Edelman and Rob Gronkowski still see trouble brewing in Buffalo.",
-      "published": "Mon, 07 Dec 2026 22:11:49 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "BUF"
-      ]
-    },
-    {
-      "title": "Colin Cowherd Says Shedeur Sanders Outplayed Joe Burrow In Browns' Win",
-      "url": "https://www.foxsports.com/stories/the-herd-with-colin-cowherd/colin-cowherd-not-overlooking-shedeur-sanders-browns-starting-qb",
-      "summary": "Shedeur Sanders showed why Colin Cowherd came away convinced the second-year quarterback can compete with the league's best after Cleveland's win over Cincinnati on Sunday.",
-      "published": "Mon, 07 Dec 2026 20:50:33 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "qb",
-      "teams": [
-        "CLE"
-      ]
-    },
-    {
-      "title": "Big Bets Report: Bettor Turns 5 Bucks Into $15k On 13-Leg Parlay",
-      "url": "https://www.foxsports.com/stories/nfl/big-bets-report-bettor-turns-5-bucks-15k-13-leg-parlay",
-      "summary": "Patrick Everson breaks down how five bucks turned into $15k and how one bettor banked $76k on a 10-leg parlay. Here's the latest in big bets.",
-      "published": "Mon, 07 Dec 2026 18:37:33 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
+      "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
+      "summary": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+      "published": "2026-12-08T22:33:38Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
       "teams": []
     },
     {
-      "title": "Jalen Hurts Injury Update: Eagles QB's Blood Clots Decreasing, Agent Confirms",
-      "url": "https://www.foxsports.com/stories/nfl/eagles-jalen-hurts-is-making-progress-in-his-recovery-from-blood-clots-his-agent-says",
-      "summary": "Jalen Hurts' agent says the Philadelphia Eagles quarterback has made \u201cpositive progress in his recovery\" from blood clots.",
-      "published": "Mon, 07 Dec 2026 18:15:52 -0500",
-      "source": "FOX Sports NFL",
+      "title": "Bears cut ex-starting CB Tyrique Stevenson after recent decrease in playing time",
+      "url": "https://www.espn.com/nfl/story/_/id/50725312/sources-bears-cutting-former-starting-cb-tyrique-stevenson",
+      "summary": "The Bears waived veteran cornerback Tyrique Stevenson on Tuesday.",
+      "published": "2026-12-08T23:41:20Z",
+      "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
-      "category": "injury",
+      "category": "transaction",
       "teams": [
-        "PHI"
-      ]
-    },
-    {
-      "title": "Lions HC Dan Campbell Provides Updates On Jahmyr Gibbs, Penei Sewell",
-      "url": "https://www.foxsports.com/stories/nfl/lions-all-pro-tackle-penei-sewell-carted-off-against-falcons",
-      "summary": "The Lions got encouraging news Monday, with Penei Sewell possibly back in six weeks and Jahmyr Gibbs avoiding a serious ankle injury.",
-      "published": "Mon, 07 Dec 2026 16:47:33 -0500",
-      "source": "FOX Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": [
-        "DET"
+        "CHI"
       ]
     },
     {
@@ -310,10 +306,75 @@
       "teams": []
     },
     {
+      "title": "Vikings LB Andrew Van Ginkel (shoulder) out for season",
+      "url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
+      "summary": "Vikings linebacker Andrew Van Ginkel will miss the rest of the season with a shoulder injury that will require surgery.",
+      "published": "2026-12-08T18:21:43Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "MIN"
+      ]
+    },
+    {
+      "title": "2026 NFL playoff picture: Chances to make it, risers and fallers after Week 13",
+      "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+      "summary": "With Week 14 on deck, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+      "published": "2026-12-08T18:39:21Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Seven things Solak thinks for NFL Week 14: Takes on Justin Herbert, Dak Prescott",
+      "url": "https://www.espn.com/nfl/story/_/id/50716537/week-14-seven-things-solak-thinks-chargers-cowboys",
+      "summary": "Kick off Week 14 with takes on the Chargers' next steps after firing Mike McDaniel, just how bad things are getting in Dallas, a great Rams-49ers matchup and more.",
+      "published": "2026-12-08T18:53:39Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "LA",
+        "LAC",
+        "SF"
+      ]
+    },
+    {
+      "title": "Seahawks sign Joe Mixon to practice squad amid need for running back help, per report",
+      "url": "https://www.cbssports.com/nfl/news/seahawks-sign-joe-mixon-practice-squad-report/",
+      "summary": "Mixon has not played in the NFL since 2024 due to a degenerative foot issue",
+      "published": "Wed, 09 Dec 2026 01:23:35 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "SEA"
+      ]
+    },
+    {
+      "title": "Bears release former second-round pick cornerback Tyrique Stevenson, per report",
+      "url": "https://www.cbssports.com/nfl/news/bears-release-former-second-round-pick-cornerback-tyrique-stevenson/",
+      "summary": "The move comes after Stevenson was benched in Sunday's win over Jacksonville",
+      "published": "Tue, 08 Dec 2026 22:37:15 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "CHI"
+      ]
+    },
+    {
       "title": "Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season",
       "url": "https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/",
       "summary": "New England has put together a secret sauce to beating Buffalo that no one else in the NFL has been able to replicate",
-      "published": "Tue, 08 Dec 2026 20:30:50 +0000",
+      "published": "Tue, 08 Dec 2026 22:54:35 +0000",
       "source": "CBS Sports NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -675,30 +736,6 @@
       "category": "injury",
       "teams": [
         "WAS"
-      ]
-    },
-    {
-      "title": "Which NFL coaches will be fired this offseason? Predicting which teams will move on after 2026 season ends",
-      "url": "https://www.cbssports.com/nfl/news/which-nfl-coaches-fired-offseason-predicting-teams-move-after-2026-season/",
-      "summary": "As the end of the season nears, 'Black Monday' could bring plenty of change across the league.",
-      "published": "Mon, 07 Dec 2026 20:14:28 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": []
-    },
-    {
-      "title": "Will Chargers fire Jim Harbaugh? Why Mike McDaniel's ouster as OC might save coach's job during lost season",
-      "url": "https://www.cbssports.com/nfl/news/will-chargers-fire-jim-harbaugh-mike-mcdaniels-ouster-oc-save-coach-job-lost-season/",
-      "summary": "After Harbaugh fired McDaniel, all eyes are on his own job security",
-      "published": "Mon, 07 Dec 2026 19:31:59 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "game",
-      "teams": [
-        "LAC"
       ]
     }
   ],
