@@ -1,31 +1,398 @@
 {
-  "updated_at_utc": "2026-12-11T17:03:29.202711+00:00",
-  "checked_at_utc": "2026-12-11T17:03:54.373171+00:00",
+  "updated_at_utc": "2026-12-12T08:42:19.768045+00:00",
+  "checked_at_utc": "2026-12-12T08:42:19.768045+00:00",
   "policy": "CURATED_NETWORK_SOURCES_ONLY",
   "model_input": false,
   "sources": {
     "ESPN NFL": {
       "ok": true,
-      "items": 1,
+      "items": 15,
       "feed": "ESPN_NOW_API_NFL_FILTERED"
     },
     "CBS Sports NFL": {
       "ok": true,
-      "items": 29
+      "items": 31
     },
     "FOX Sports NFL": {
-      "ok": false,
-      "items": 0,
-      "error": "ReadTimeout",
+      "ok": true,
+      "items": 14,
       "feed": "FOX_OFFICIAL_NFL_RSS"
     }
   },
   "items": [
     {
-      "title": "Source: LB Bobby Wagner signs to Lions' active roster, will play vs. Titans",
+      "title": "Lions Reportedly Extend Sam LaPorta On $76M Deal; Where Does He Rank Among TEs?",
+      "url": "https://www.foxsports.com/stories/nfl/lions-sam-laporta-extension-details-contract-tight-end-contracts",
+      "summary": "The Detroit Lions have reportedly extended Sam LaPorta on a $76 million deal. Here's where LaPorta ranks among tight ends in salary.",
+      "published": "Fri, 11 Dec 2026 16:10:06 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "DET"
+      ]
+    },
+    {
+      "title": "Rams Coach Sean McVay Gives Myles Garrett Injury Update Ahead Of 49ers Clash",
+      "url": "https://www.foxsports.com/stories/nfl/myles-garrett-injury-news-update-sean-mcvay-presser-rams-49ers",
+      "summary": "Los Angeles Rams head coach Sean McVay gave an injury update on superstar pass rusher Myles Garrett.",
+      "published": "Fri, 11 Dec 2026 15:30:24 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "LA",
+        "SF"
+      ]
+    },
+    {
+      "title": "Will Bill Belichick Return To NFL? Insiders Think It's Possible & Share Landing Spots",
+      "url": "https://www.foxsports.com/stories/nfl/bill-belichick-nfl-head-coach-rumors-cowboys-buccaneers-texans",
+      "summary": "Is Bill Belichick a legitimate head coach candidate this offseason? Some around the NFL think he might be.",
+      "published": "Fri, 11 Dec 2026 15:12:25 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "Bills Rule Out NFL QB Hits Leader Greg Rousseau Against Packers",
+      "url": "https://www.foxsports.com/stories/nfl/buffalo-bills-injury-green-bay-packers-week-14",
+      "summary": "The Buffalo Bills have ruled out Greg Rousseau from playing against the Green Bay Packers on Sunday night because of a knee injury.",
+      "published": "Fri, 11 Dec 2026 15:12:13 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "BUF",
+        "GB"
+      ]
+    },
+    {
+      "title": "From Grasshopper To Bell Cow: How Rams' Blake Corum Has Emerged As A Top RB This Season",
+      "url": "https://www.foxsports.com/stories/nfl/blake-corum-rams-running-back",
+      "summary": "Blake Corum seized the opportunity to leads the Los Angeles Rams' rushing offense in his third season.",
+      "published": "Fri, 11 Dec 2026 14:03:45 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "LA"
+      ]
+    },
+    {
+      "title": "How Every Joe Burrow-Patrick Mahomes Matchup Has Gone Between Bengals, Chiefs",
+      "url": "https://www.foxsports.com/stories/nfl/joe-burrow-patrick-mahomes-bengals-chiefs-matchups-history",
+      "summary": "Here's how each of the five meetings between Joe Burrow and the Cincinnati Bengals and Patrick Mahomes and the Kansas City Chiefs have gone.",
+      "published": "Fri, 11 Dec 2026 14:01:56 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CIN",
+        "KC"
+      ]
+    },
+    {
+      "title": "Falcons Announce Another Extension, This Time For Kicker Jake Moody",
+      "url": "https://www.foxsports.com/stories/nfl/atlanta-falcons-contract-extensions-jake-moody-kicker-nick-folk",
+      "summary": "The Atlanta Falcons have signed kicker Jake Moody to a two-year contract extension a month after bringing him aboard.",
+      "published": "Fri, 11 Dec 2026 13:16:24 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "ATL"
+      ]
+    },
+    {
+      "title": "2026-27 NFL Odds Week 14: Lines, Spreads, Results For All 15 Games",
+      "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-odds-week-14-lines-spreads-results-all-15-games",
+      "summary": "Check out the odds for all 15 NFL Week 14 games, including Vikings-Patriots on Thursday.",
+      "published": "Fri, 11 Dec 2026 11:55:12 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "MIN",
+        "NE"
+      ]
+    },
+    {
+      "title": "Undercooked Cutlets: 3 Takeaways As Vikings Stifle Tommy DeVito, Patriots In Win",
+      "url": "https://www.foxsports.com/stories/nfl/vikings-patriots-takeaways-kirk-cousins-tommy-devito",
+      "summary": "The Vikings took down the Patriots as both QBs struggled on Thursday night. Here's what we learned from Minnesota's win.",
+      "published": "Thu, 10 Dec 2026 23:43:29 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "MIN",
+        "NE"
+      ]
+    },
+    {
+      "title": "Tom Brady: Coaches, Not Analytics, Should Be Accountable For Game Decisions",
+      "url": "https://www.foxsports.com/stories/nfl/tom-brady-coaches-not-analytics-should-accountable-game-decisions",
+      "summary": "Tom Brady has heard the analytics debate plenty of times, and he knows exactly where the responsibility belongs.",
+      "published": "Thu, 10 Dec 2026 22:23:51 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2027 NFL Draft QB Power Rankings: Is Austin Simmons No. 1 Despite 14 Career Starts?",
+      "url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-qb-power-rankings-austin-simmons-no-1-despite-14-career-starts",
+      "summary": "Austin Simmons declaring for the draft has shaken up the 2027 QB class. Rob Rang sorts the 15 best draft-eligible prospects into tiers.",
+      "published": "Thu, 10 Dec 2026 21:07:20 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": []
+    },
+    {
+      "title": "Would A Loss To The Chiefs End The Bengals' Super Bowl Hopes?",
+      "url": "https://www.foxsports.com/stories/nfl/would-loss-chiefs-end-bengals-super-bowl-hopes",
+      "summary": "The \"First Things First\" crew breaks down why Sunday's clash is so pivotal in the race for AFC supremacy.",
+      "published": "Thu, 10 Dec 2026 18:30:54 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CIN",
+        "KC"
+      ]
+    },
+    {
+      "title": "Sammy's Sportsbook Whispers: Can Anyone Fathom A Georgia CFP Defeat?",
+      "url": "https://www.foxsports.com/stories/college-football/sammys-sportsbook-whispers-can-anyone-fathom-georgia-cfp-defeat",
+      "summary": "Georgia or the field? That's the only question being whispered among Sammy P and his sources.",
+      "published": "Thu, 10 Dec 2026 17:15:47 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": []
+    },
+    {
+      "title": "2026 NFL Coach Of The Year Odds: Kyle Shanahan Favored Over Monken, Harbaugh",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-coach-of-the-year-odds",
+      "summary": "Kyle Shanahan is pulling away in the NFL Coach of the Year race after beating John Harbaugh\u2019s Giants. See the latest odds.",
+      "published": "Thu, 10 Dec 2026 16:57:08 -0500",
+      "source": "FOX Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "NYG"
+      ]
+    },
+    {
+      "title": "Can the Seahawks' run game hit its stride with Zach Charbonnet?",
+      "url": "https://www.espn.com/nfl/story/_/id/50747520/seahawks-running-back-zach-charbonnet-week-14",
+      "summary": "With the return of OL Quenton Nelson, Charbonnet had a career performance vs. Dallas. Can the run game success continue for Seattle?",
+      "published": "2026-12-11T23:27:34Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "SEA"
+      ]
+    },
+    {
+      "title": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
+      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+      "published": "2026-12-11T21:34:16Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "GB",
+        "SF"
+      ]
+    },
+    {
+      "title": "Lions keeping TE Sam LaPorta with 4-year, $76M extension",
+      "url": "https://www.espn.com/nfl/story/_/id/50754728/lions-te-sam-laporta-reach-4-year-76m-extension",
+      "summary": "After being unable to reach an agreement through the first part of the 2026 season, the Lions on Friday signed tight end Sam LaPorta to a four-year extension that is worth $76 million.",
+      "published": "2026-12-11T23:45:30Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "DET"
+      ]
+    },
+    {
+      "title": "Dallas Cowboys cheerleaders file trademark for Christmas day uniforms",
+      "url": "https://www.espn.com/nfl/story/_/id/50754368/dallas-cowboys-cheerleaders-christmas-uniforms-trademark",
+      "summary": "The Cowboys cheerleaders began wearing the uniforms as early as 2012.",
+      "published": "2026-12-11T21:18:26Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "DAL"
+      ]
+    },
+    {
+      "title": "Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good'",
+      "url": "https://www.espn.com/nfl/story/_/id/50754623/lions-rb-jahmyr-gibbs-returns-practice-feels-really-good",
+      "summary": "Lions RB Jahmyr Gibbs, who had not practiced all week due to an ankle injury, says he \"felt really good\" after returning to practice Friday.",
+      "published": "2026-12-11T22:02:48Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "DET"
+      ]
+    },
+    {
+      "title": "Texans' Blake Fisher using assault accusation as 'learning experience'",
+      "url": "https://www.espn.com/nfl/story/_/id/50754455/texans-blake-fisher-using-assault-accusation-learning-experience",
+      "summary": "Texans OT Blake Fisher, who has been accused of assault after walking into a group he had argued with, said he's using the situation as a \"learning experience.\"",
+      "published": "2026-12-11T21:18:26Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "HOU"
+      ]
+    },
+    {
+      "title": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins",
+      "url": "https://www.espn.com/nfl/story/_/id/50754421/bears-list-dandre-swift-questionable-vs-dolphins",
+      "summary": "Bears running back D'Andre Swift is listed as questionable to play against the Dolphins after being a limited participant in practice all week. Nickel cornerback Kyler Gordon will make his return after missing the past three games.",
+      "published": "2026-12-11T20:55:59Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "CHI",
+        "MIA"
+      ]
+    },
+    {
+      "title": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+      "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+      "summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+      "published": "2026-12-11T21:00:18Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "KC"
+      ]
+    },
+    {
+      "title": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
+      "url": "https://www.espn.com/nfl/story/_/id/50753785/ravens-de-trey-hendrickson-elbow-vs-buccaneers",
+      "summary": "The Ravens will be without Trey Hendrickson on Sunday against the Bucs as he deals with an elbow injury.",
+      "published": "2026-12-11T20:11:56Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "BAL",
+        "TB"
+      ]
+    },
+    {
+      "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+      "url": "https://www.espn.com/nfl/story/_/id/50753779/bills-olb-greg-rousseau-knee-ruled-snf-vs-packers",
+      "summary": "Bills OLB Greg Rousseau has been ruled out for Sunday night's match against the Packers with a knee injury.",
+      "published": "2026-12-11T19:49:00Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "BUF",
+        "GB"
+      ]
+    },
+    {
+      "title": "Steelers vs. Jaguars: Where to watch 'Monday Night Football'",
+      "url": "https://www.espn.com/nfl/story/_/id/50753729/steelers-vs-jaguars-watch-monday-night-football-week-14",
+      "summary": "Here's what to know about the Week 14 matchup.",
+      "published": "2026-12-11T18:57:48Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "JAX",
+        "PIT"
+      ]
+    },
+    {
+      "title": "Browns rule out Quinshon Judkins (concussion) vs. Falcons",
+      "url": "https://www.espn.com/nfl/story/_/id/50753617/browns-rule-quinshon-judkins-concussion-vs-falcons",
+      "summary": "Browns leading rusher Quinshon Judkins, who has 522 yards and 4 TDs this season, will not play vs. the Falcons on Sunday as he recovers from a concussion.",
+      "published": "2026-12-11T18:47:11Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "ATL",
+        "CLE"
+      ]
+    },
+    {
+      "title": "Sources: Jaxson Dart's return highly unlikely this season",
+      "url": "https://www.espn.com/nfl/story/_/id/50753108/jaxson-dart-return-highly-unlikely-season",
+      "summary": "New York Giants quarterback Jaxson Dart's return this season is highly unlikely, multiple sources told ESPN.",
+      "published": "2026-12-11T19:15:59Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "qb",
+      "teams": [
+        "NYG"
+      ]
+    },
+    {
+      "title": "Falcons sign K Jake Moody to 2-year extension",
+      "url": "https://www.espn.com/nfl/story/_/id/50752803/falcons-sign-k-jake-moody-2-year-extension",
+      "summary": "The Falcons have signed kicker Jake Moody to a two-year extension. Moody joined the team in November.",
+      "published": "2026-12-11T17:15:48Z",
+      "source": "ESPN NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "ATL"
+      ]
+    },
+    {
+      "title": "LB Bobby Wagner joins Lions' active roster, to play vs. Titans",
       "url": "https://www.espn.com/nfl/story/_/id/50752239/source-lions-sign-lb-bobby-wagner-active-roster",
-      "summary": "Veteran linebacker Bobby Wagner has signed to the Lions' active roster and will play in Sunday's game against the Titans, a source tells the NFL Network.",
-      "published": "2026-12-11T16:11:48Z",
+      "summary": "Veteran linebacker Bobby Wagner has been added to the Lions' active roster and will play in Sunday's game against the Titans.",
+      "published": "2026-12-11T18:00:39Z",
       "source": "ESPN NFL",
       "source_type": "publisher",
       "trust": "NETWORK",
@@ -33,6 +400,61 @@
       "teams": [
         "DET",
         "TEN"
+      ]
+    },
+    {
+      "title": "NFL Week 14 injury report: Lions' Jahmyr Gibbs, Rams' Myles Garrett both questionable",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injury-report-lions-jahmyr-gibbs-rams-myles-garrett/",
+      "summary": "The Lions will be without Penei Sewell and could also be missing Jahmyr Gibbs, while Myles Garrett, Josh Jacobs and other NFL stars enter Week 14 with uncertain availability",
+      "published": "Sat, 12 Dec 2026 01:36:31 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "DET",
+        "LA"
+      ]
+    },
+    {
+      "title": "Lions extend Pro Bowler Sam LaPorta on a massive contract, making him one of highest paid TEs",
+      "url": "https://www.cbssports.com/nfl/news/lions-extend-tight-end-sam-laporta-on-a-massive-contract/",
+      "summary": "LaPorta gets paid in the final year of his contract after voicing his displeasure about his lack of financial security in October",
+      "published": "Fri, 11 Dec 2026 21:17:19 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "transaction",
+      "teams": [
+        "DET"
+      ]
+    },
+    {
+      "title": "Why nonexistent run games threaten to derail playoff hopes for Bengals and Packers",
+      "url": "https://www.cbssports.com/nfl/news/bengals-packers-nonexistent-run-games-threaten-to-derail-playoff-hopes/",
+      "summary": "As the playoffs come closer, the Bengals and Packers might need to find different pitches to throw",
+      "published": "Fri, 11 Dec 2026 17:31:25 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "game",
+      "teams": [
+        "CIN",
+        "GB"
+      ]
+    },
+    {
+      "title": "Inside J.J. McCarthy's tumultuous Vikings tenure: Frostbite, immaturity concerns and a Giants reset",
+      "url": "https://www.cbssports.com/nfl/news/j-j-mccarthy-vikings-tenure-new-york-giants-qb/",
+      "summary": "A new report details the frostbite, injuries, weight loss and fractured relationships that marked McCarthy's turbulent Vikings tenure before he found a fresh start with the Giants",
+      "published": "Fri, 11 Dec 2026 17:18:43 +0000",
+      "source": "CBS Sports NFL",
+      "source_type": "publisher",
+      "trust": "NETWORK",
+      "category": "injury",
+      "teams": [
+        "MIN",
+        "NYG"
       ]
     },
     {
@@ -402,28 +824,6 @@
       "source_type": "publisher",
       "trust": "NETWORK",
       "category": "game",
-      "teams": []
-    },
-    {
-      "title": "NFL Week 14 injuries: Updates on Jahmyr Gibbs, Joe Burrow, Cam Skattebo, Carnell Tate, more",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-14-injuries-update-on-jahmyr-gibbs-joe-burrow-cam-skattebo-more/",
-      "summary": "A complete rundown of every team's current injury situation",
-      "published": "Thu, 10 Dec 2026 00:43:20 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "injury",
-      "teams": []
-    },
-    {
-      "title": "Tyreek Hill suspended by NFL for rest of 2026 season for violating personal conduct policy",
-      "url": "https://www.cbssports.com/nfl/news/tyreek-hill-suspended-nfl-for-2026-season-violating-personal-conduct-policy/",
-      "summary": "Hill can sign with someone, but he cannot participate in any team activity until after the conclusion of the postseason",
-      "published": "Wed, 09 Dec 2026 21:38:48 +0000",
-      "source": "CBS Sports NFL",
-      "source_type": "publisher",
-      "trust": "NETWORK",
-      "category": "transaction",
       "teams": []
     }
   ],
